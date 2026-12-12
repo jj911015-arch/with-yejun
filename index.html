@@ -3182,7 +3182,7 @@ function wordScopeInfo() {
 function wordScopeName(scope, info) {
   if (scope === 'all') return '전체 범위';
   if (scope === 'wrong') return '오답만';
-  return info ? '누적 ' + info.n + '일차' : '누적 학습';
+  return info ? '누적 Unit ' + info.n : '누적 학습';
 }
 function scopeWords(scope) {
   if (scope === 'all') return curriculumWords().list.slice();
@@ -3281,7 +3281,7 @@ function renderWords() {
           '<button class="btn btn-primary" data-wmove="1">다음 ▶</button>' +
         '</div>' +
         '<div class="flash-count">' + (wState.idx + 1) + ' / ' + arr.length + ' · ' + esc(w.cat) +
-          (wState.scope === 'cum' ? ' · 누적 ' + (info ? info.n + '일차' : '범위') : '') + '</div>';
+          (wState.scope === 'cum' ? ' · 누적 Unit ' + (info ? info.n : '-') : '') + '</div>';
     }
   } else {
     const qcount = Math.min(10, arr.length);
@@ -3291,7 +3291,7 @@ function renderWords() {
         '<div class="card-head"><h3>4지선다 퀴즈</h3><span class="badge">' + esc(wordScopeName(wState.scope, info)) + ' · ' + arr.length + '개</span></div>' +
         '<p style="font-size:12.5px;color:var(--ink-2);line-height:1.65">' +
           (wState.scope === 'cum'
-            ? '누적 ' + (info ? info.n + '일차' : '학습') + '까지 배운 단어로만 문제와 보기를 만들어요. '
+            ? '누적 ' + (info ? 'Unit ' + info.n : '학습') + '까지 배운 단어로만 문제와 보기를 만들어요. '
             : wState.scope === 'wrong'
               ? '틀린 단어만 모아 다시 풀어요. 맞히면 오답노트에서 빠져요. '
               : '뜻 맞추기와 발음기호 맞추기를 섞어서 낼 수 있어요. ') +
