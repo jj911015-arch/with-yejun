@@ -1,6 +1,6 @@
 # with예준
 
-예준과 함께하는 토익스피킹(IH 목표) 영어 학습 + 데일리 루틴·냉장고 관리 웹앱입니다.
+예준과 함께하는 그래머 인 유즈(Grammar in Use) 영어 학습 + 데일리 루틴·냉장고 관리 웹앱입니다. 유닛 1부터 하루 한 유닛씩 예문을 정독하고 소리 내어 말하며 공부합니다.
 
 - 실행 주소: https://jj911015-arch.github.io/with-yejun/
 - 설치 없이 브라우저에서 바로 열리고, 휴대폰에서는 "홈 화면에 추가"로 앱처럼 쓸 수 있습니다.
@@ -11,7 +11,7 @@
 | 파일 | 설명 |
 | --- | --- |
 | `index.html` | 앱 전체 (HTML·CSS·JS 한 파일) |
-| `english-curriculum.json` | 토익스피킹 IM1~2 · IM3 · IH 3단계 학습 커리큘럼 |
+| `english-curriculum.json` | 그래머 인 유즈 3단계 학습 커리큘럼 (1단계 Unit 1~8 · 2단계 Unit 9~16 · 3단계 Unit 17~24) |
 | `manifest.json` | 홈 화면 추가(PWA) 설정 |
 | `demo-diet.json`, `demo-fridge.json`, `seed-weight.json` | 식단·냉장고·체중 초기 데이터 (비어 있는 상태로 시작) |
 | `assets/` | 아이콘과 캐릭터 이미지 |

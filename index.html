@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#EFF6FF">
-<meta name="description" content="예준과 함께하는 토익스피킹 IH 목표 영어 학습 + 데일리 루틴·냉장고 관리.">
+<meta name="description" content="예준과 함께하는 그래머 인 유즈(Grammar in Use) Unit 1~24 예문 정독·말하기 학습 + 데일리 루틴·냉장고 관리.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -158,7 +158,7 @@ main{flex:1 0 auto;padding-bottom:calc(var(--tab-h) + 26px + env(safe-area-inset
 .seg button{flex:1;min-height:38px;border-radius:9px;font-size:13px;font-weight:600;color:var(--ink-2);transition:.15s}
 .seg button.active{background:var(--primary);color:#fff;box-shadow:0 3px 9px rgba(37,99,235,.22)}
 
-/* 공부 탭 상단 서브탭 — 오늘의 학습 / 토익스피킹 로드맵 */
+/* 공부 탭 상단 서브탭 — 오늘의 학습 / 그래머 인 유즈 로드맵 */
 .seg.study-top{gap:5px;padding:5px}
 .seg.study-top button{min-height:42px;font-size:13.5px;letter-spacing:.1px}
 /* 그 아래 하위 이동(오늘·발음·단어·표현)은 한 단계 가볍게 */
@@ -772,7 +772,7 @@ input[type="number"].field-num:focus{outline:2px solid #BFDBFE;outline-offset:1p
 .menu-card .empty{padding:14px 6px}
 .menu-hint{font-size:10.5px;color:var(--ink-2);margin-top:-2px;margin-bottom:9px;line-height:1.5}
 
-/* ---------- 🎯 토익스피킹 로드맵 ---------- */
+/* ---------- 📘 그래머 인 유즈 로드맵 ---------- */
 .n3-dday{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--accent-soft);color:var(--accent);flex:none}
 .n3-bar{display:block;height:5px;border-radius:99px;background:#E5E7EB;margin:7px 0 6px;overflow:hidden}
 .n3-bar.wide{height:7px;margin:6px 0 2px}
@@ -839,7 +839,7 @@ input[type="number"].field-num:focus{outline:2px solid #BFDBFE;outline-offset:1p
 .n3-dst b{display:block;font-size:14px;font-weight:800;letter-spacing:-.3px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .n3-dst span{display:block;font-size:9.5px;color:var(--ink-3);margin-top:1px;line-height:1.3}
 .n3-ed-l{display:block;font-size:11px;font-weight:700;color:var(--ink-2);margin:12px 0 5px}
-/* ---------- 📖 오늘의 학습 — IM1~2 · IM3 · IH 매일 맞춤 ---------- */
+/* ---------- 📖 오늘의 학습 — Unit 1~24 매일 한 유닛 ---------- */
 .ds-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 /* 오늘의 학습 날짜 이동 — 루틴 탭과 같은 형태 */
 .ds-daynav{padding:9px 11px}
@@ -981,8 +981,8 @@ input[type="number"].field-num:focus{outline:2px solid #BFDBFE;outline-offset:1p
     <section class="view" id="view-routine" aria-label="데일리 루틴"></section>
     <section class="view" id="view-fridge" aria-label="냉장고"></section>
     <section class="view" id="view-studytoday" aria-label="오늘의 학습"></section>
-    <section class="view" id="view-n3" aria-label="토익스피킹 로드맵"></section>
-    <section class="view" id="view-pron" aria-label="발음과 파트별 템플릿"></section>
+    <section class="view" id="view-n3" aria-label="그래머 인 유즈 로드맵"></section>
+    <section class="view" id="view-pron" aria-label="발음과 말하기 템플릿"></section>
     <section class="view" id="view-words" aria-label="단어와 표현"></section>
     <section class="view" id="view-gram" aria-label="패턴과 실전 표현"></section>
     <section class="view" id="view-review" aria-label="복습"></section>
@@ -1020,9 +1020,9 @@ input[type="number"].field-num:focus{outline:2px solid #BFDBFE;outline-offset:1p
 <script>
 /* ===== 학습 데이터 ===== */
 /* ============================================================
-   with예준 — 학습 데이터 (토익스피킹 IH 목표 · 영어)
-   외부 의존성 없음. 단어·패턴·문제는 english-curriculum.json에서,
-   화면 틀(발음 규칙·파트 템플릿·실전 문장·실전 퀴즈·일기 템플릿)은 이 파일에 담습니다.
+   with예준 — 학습 데이터 (그래머 인 유즈 Grammar in Use · 영어)
+   외부 의존성 없음. 유닛별 예문·표현·연습문제는 english-curriculum.json에서,
+   화면 틀(발음 규칙·표현 템플릿·실전 문장·실전 퀴즈·일기 템플릿)은 이 파일에 담습니다.
    ============================================================ */
 
 /* ---------------- 발음 · 연음 규칙 ---------------- */
@@ -1034,7 +1034,7 @@ const PRON_RULES = [
   },
   {
     id: 'p2', t: '축약 (Contraction)', tag: "I'd · I'm · can't",
-    sum: "I would는 I'd, I am은 I'm, cannot은 can't로 줄여 말합니다. 스피킹에서는 축약형이 자연스러워요.",
+    sum: "I would는 I'd, I am은 I'm, cannot은 can't로 줄여 말합니다. 회화에서는 축약형이 자연스러워요.",
     ex: "I'd like to order", say: "I'd like to order", ko: "I would like to order의 축약형."
   },
   {
@@ -1099,7 +1099,7 @@ const PART_CARDS = [
   },
   {
     p: 'Part 5', t: '의견 제시', goal: '주제에 대해 의견 + 이유 + 사례로 답하기',
-    tip: '의견 → 이유 → 사례 → 정리 4단 구조로 말하면 IH 답변이 됩니다. 30초를 넘겨도 괜찮아요.',
+    tip: '의견 → 이유 → 사례 → 정리 4단 구조로 말하면 길게 말하기가 됩니다. 30초를 넘겨도 괜찮아요.',
     tpl: [
       { en: 'In my opinion, working from home is better.', ko: '제 생각에는 재택근무가 더 나아요.', note: '의견 시작' },
       { en: 'The main reason is that it saves time.', ko: '주된 이유는 시간을 아낄 수 있다는 거예요.', note: '이유 붙이기' },
@@ -1136,7 +1136,7 @@ const PRON_QUIZ = [
   { id:'pq24', main:'March 15th', sub:'자연스러운 읽기는?', options:['March fifteenth','March fifteen','March the fifteen','fifteenth March'], answer:0, exp:'날짜는 서수로 읽습니다: March fifteenth.', speak:'March fifteenth' }
 ];
 
-/* ---------------- 스피킹 핵심 패턴 (패턴 탭) ---------------- */
+/* ---------------- 말하기 핵심 표현 (표현 탭) ---------------- */
 const GRAMMAR = [
   { id:'g1', key:'This picture shows ~', title:'사진 묘사 시작', tag:'Part 1 · This picture shows a busy street.',
     sum:'사진 전체를 한 문장으로 요약하며 시작합니다. 첫 문장을 외워 두면 Part 1이 훨씬 편해져요.',
@@ -1315,7 +1315,7 @@ const DIARY_TEMPLATES = [
 const CHECK_ITEMS = [
   {key:'pron',  label:'발음 워밍업',        hint:'연음·강세 5문제', icon:'A'},
   {key:'words', label:'오늘의 단어 5개',    hint:'핵심 어휘 퀴즈',   icon:'W'},
-  {key:'talk',  label:'스피킹 1문장',       hint:'소리 내어 말해보기', icon:'S'}
+  {key:'talk',  label:'말하기 1문장',       hint:'소리 내어 말해보기', icon:'S'}
 ];
 
 /* ---------------- 데일리 루틴 ----------------
@@ -1328,11 +1328,11 @@ const ROUTINE_DEFAULT_ITEMS = [
   { id:'water',      label:'물 2L 마시기', icon:'💧' },
   { id:'diary',      label:'일기쓰기',      icon:'✏️' }
 ];
-/* 토익스피킹 플랜의 '평일 퇴근 후 루틴'을 한 번에 더할 수 있는 프리셋 */
+/* 영어 공부 플랜의 '평일 퇴근 후 루틴'을 한 번에 더할 수 있는 프리셋 */
 const ROUTINE_EN_ITEMS = [
   { id:'en-pron', label:'발음·연음 5분', icon:'🔊' },
-  { id:'en-voca', label:'단어 15개 소리 내어 읽기', icon:'📚' },
-  { id:'en-speak', label:'스피킹 패턴 2개 + 문제풀이', icon:'📝' }
+  { id:'en-voca', label:'핵심 표현 12개 소리 내어 읽기', icon:'📚' },
+  { id:'en-speak', label:'유닛 예문 정독 + 문제풀이', icon:'📝' }
 ];
 /* 루틴의 '영어 공부' 항목 — 프리셋 3종(en-pron·en-voca·en-speak)이거나
    이름에 영어·발음·단어·패턴·스피킹이 들어간 항목. '📖 오늘의 학습'을 목표까지 끝내면
@@ -1391,6 +1391,9 @@ function rubyHTML(text) {
 
 /* ---------------- 저장소 ---------------- */
 const KEY = 'demo-yejun-english-v1';
+/* english-curriculum.json 구성 버전 — 값이 바뀌면 오늘의 학습 일차를 1일차부터 다시 셉니다.
+   (그래머 인 유즈 개편처럼 유닛·표현 id가 전부 바뀔 때 지난 일차 기록이 섞이지 않게) */
+const DAILY_CURR_VER = 2;
 function defaultState() {
   return {
     v: 1,
@@ -1405,7 +1408,7 @@ function defaultState() {
     diet: { goals: null, days: {}, seedVersion: 0, syncedAt: '' },
     weight: { profile: null, entries: {}, doses: [], seedVersion: 0, syncedAt: '' },
     n3: { checks: {}, days: {}, stageDone: {}, labels: {} },
-    daily: { days: {} },
+    daily: { days: {}, curr: DAILY_CURR_VER },
     streak: 0
   };
 }
@@ -1428,6 +1431,9 @@ function normalizeState(raw) {
     daily: normalizeDaily(p.daily),
     streak: Number(p.streak) || 0
   };
+  /* 커러큘럼이 통째로 바뀌면(그래머 인 유즈 개편) 예전 일차 기록은 새 유닛과 맞지 않으므로
+     오늘의 학습 일차를 1일차부터 다시 셉니다. 로드맵 체크·일기·오답 기록은 그대로 둡니다. */
+  if (s.daily.curr !== DAILY_CURR_VER) s.daily = { days: {}, assigned: {}, curr: DAILY_CURR_VER };
   ['pron', 'word', 'sent'].forEach(k => { if (!Array.isArray(s.star[k])) s.star[k] = []; });
   ['pron', 'word', 'sent', 'exam', 'daily'].forEach(k => {
     let w = s.wrong[k];
@@ -1454,7 +1460,7 @@ function normalizeState(raw) {
 /* 오늘의 학습 기록 — 날짜별·단계별 단어/패턴 체크와 문제 완료 여부 */
 function normalizeDaily(raw) {
   const r = raw && typeof raw === 'object' ? raw : {};
-  const out = { days: {} };
+  const out = { days: {}, curr: Number(r.curr) || 0 };
   const keepMap = function (o) {
     const m = {};
     if (o && typeof o === 'object') Object.keys(o).forEach(function (id) { if (o[id]) m[String(id).slice(0, 24)] = true; });
@@ -2203,13 +2209,14 @@ function renderHome() {
     '</div></div>';
 }
 
-/* ---------------- 📖 오늘의 학습 — 토익스피킹 3단계 맞춤 ----------------
-   날짜에 맞는 단계(IM1~2 → IM3 → IH)의 단어 15개 · 스피킹 패턴 2개 · 실전 문제 10개를 매일 새로 냅니다.
-   단어·패턴·문제를 채우면 🎯 토익스피킹 로드맵의 오늘 체크가 자동으로 채워집니다. */
+/* ---------------- 📖 오늘의 학습 — 그래머 인 유즈 3단계 맞춤 ----------------
+   날짜에 맞는 단계(1단계 Unit 1~8 → 2단계 Unit 9~16 → 3단계 Unit 17~24)의
+   유닛 예문 9개 · 핵심 표현 12개 · 연습문제 10개를 매일 새로 냅니다.
+   예문·표현·문제를 채우면 📘 그래머 인 유즈 로드맵의 오늘 체크가 자동으로 채워집니다. */
 const DAILY_STAGES = [
-  { id: 'im12', label: 'IM1~2', name: 'IM1~2 기초 다지기', from: '2026-11-01', to: '2026-12-31' },
-  { id: 'im3', label: 'IM3', name: 'IM3 상황 대처', from: '2027-01-01', to: '2027-02-28' },
-  { id: 'ih', label: 'IH', name: 'IH 의견·프리토킹', from: '2027-03-01', to: '2027-07-31' }
+  { id: 'im12', label: '1단계', name: 'Unit 1~8 · 현재·과거 시제 기초', from: '2026-12-01', to: '2027-01-31' },
+  { id: 'im3', label: '2단계', name: 'Unit 9~16 · 과거·현재완료·조동사', from: '2027-02-01', to: '2027-04-30' },
+  { id: 'ih', label: '3단계', name: 'Unit 17~24 · 미래·조동사·전치사 핵심', from: '2027-05-01', to: '2027-07-31' }
 ];
 let CURR = null;          /* english-curriculum.json */
 let currFailed = false;
@@ -2218,7 +2225,7 @@ let currLoading = false;
 function loadCurriculum() {
   if (CURR || currLoading) return;
   currLoading = true;
-  fetch('./english-curriculum.json?v=1', { cache: 'no-store' })
+  fetch('./english-curriculum.json?v=2', { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (j) {
       if (!j || !j.stages || !j.stages.im12 || !j.stages.im3 || !j.stages.ih) throw new Error('bad');
@@ -2354,7 +2361,7 @@ function dailyPickStage(sid) {
   d.stage = sid;
   save();
   renderStudyToday();
-  toast(dailyStageMeta(sid).label + ' 단계 문제로 바꿨어요');
+  toast(dailyStageMeta(sid).label + ' 문제로 바꿨어요');
 }
 /* 오늘 목표를 모두 채운 날 표시 — 다음 날 일차가 하나 올라갑니다. */
 function dailyMarkDone() {
@@ -2501,7 +2508,7 @@ function dailySpread(pool, count, seed) {
   return out;
 }
 let dailyQuizCache = { key: '', list: null };
-/* 오늘의 10문제 — 1일차는 그 날 배운 단어 15개·패턴 2개만,
+/* 오늘의 10문제 — 1일차는 그 날 배운 표현 12개·규칙 2개만,
    2일차부터는 새로 배운 것 위주 + 이전 누적 범위 복습. */
 function dailyQuestions(c, sid, n) {
   const key = sid + '#' + n + '#' + dailyK();
@@ -2675,7 +2682,7 @@ function toggleAllDailyWords() {
   });
   save();
   afterDailyChange();
-  toast(allOn ? '단어 체크를 모두 풀었어요' : '오늘의 단어 15개 확인 완료 ✓');
+  toast(allOn ? '단어 체크를 모두 풀었어요' : '오늘의 핵심 표현 ' + g.set.words.length + '개 확인 완료 ✓');
 }
 function toggleDailyGram(id) {
   const g = dailyGoalState();
@@ -2748,27 +2755,27 @@ function dailyHomeHTML() {
   return '<button class="hm-ds" data-goto="studytoday" aria-label="오늘의 학습 열기">' +
     '<span class="r"><b>📖 오늘의 학습 · ' + esc(g.set.label + ' ' + g.set.n + '일차') + '</b><span>' + g.pct + '%</span></span>' +
     '<span class="ds-bar"><i class="' + (g.all ? 'full' : '') + '" style="width:' + g.pct + '%"></i></span>' +
-    '<span class="g"><span>단어 ' + g.words + '/' + g.set.words.length + '</span><span>패턴 ' + g.gram + '/' + g.set.grammar.length + '</span><span>문제 ' + g.quiz + '/' + g.quizTotal + '</span></span>' +
+    '<span class="g"><span>표현 ' + g.words + '/' + g.set.words.length + '</span><span>규칙 ' + g.gram + '/' + g.set.grammar.length + '</span><span>문제 ' + g.quiz + '/' + g.quizTotal + '</span></span>' +
   '</button>';
 }
-/* 홈 대시보드의 🎯 로드맵 오늘 진행률 한 줄 */
+/* 홈 대시보드의 📘 로드맵 오늘 진행률 한 줄 */
 function n3HomeHTML() {
   const k = dkey();
   const st = n3DayStat(k);
   const stage = n3Active().stage;
   const diaryOn = !!n3DayChecks(k).diary;
-  return '<button class="hm-ds" data-goto="n3" aria-label="토익스피킹 로드맵 열기">' +
-    '<span class="r"><b>🎯 토익스피킹 로드맵 · ' + esc(stage.no) + '</b><span>' + st.pct + '%</span></span>' +
+  return '<button class="hm-ds" data-goto="n3" aria-label="그래머 인 유즈 로드맵 열기">' +
+    '<span class="r"><b>📘 그래머 인 유즈 로드맵 · ' + esc(stage.no) + '</b><span>' + st.pct + '%</span></span>' +
     '<span class="ds-bar"><i class="' + (st.total && st.done === st.total ? 'full' : '') + '" style="width:' + st.pct + '%"></i></span>' +
     '<span class="g"><span>오늘 체크 ' + st.done + '/' + st.total + '</span><span>일기 ' + (diaryOn ? '완료 ✓' : '아직') + '</span></span>' +
   '</button>';
 }
 function dailyLoadingHTML() {
   return '<div class="card">' +
-    '<div class="card-head"><h3>📖 오늘의 학습</h3><span class="sub">IM1~2 · IM3 · IH 맞춤</span></div>' +
+    '<div class="card-head"><h3>📖 오늘의 학습</h3><span class="sub">Unit 1~24 · 예문 정독 · 말하기</span></div>' +
     '<p class="ds-empty">' + (currFailed
       ? '학습 커리큘럼을 불러오지 못했어요. 잠깐 뒤 다시 시도해 주세요.'
-      : '토익스피킹 커리큘럼을 불러오는 중이에요…') + '</p>' +
+      : '그래머 인 유즈 커리큘럼을 불러오는 중이에요…') + '</p>' +
     (currFailed ? '<div class="ds-load"><button class="btn btn-primary" data-dretry="1">다시 불러오기</button></div>' : '') +
     '</div>';
 }
@@ -2853,32 +2860,32 @@ function dailyStudyHTML() {
         '<em>' + g.pct + '<small>%</small></em></div>' +
       '<span class="ds-bar"><i class="' + (g.all ? 'full' : '') + '" style="width:' + g.pct + '%"></i></span>' +
       '<div class="ds-goals">' +
-        '<span class="ds-goal' + (g.wordsAll ? ' on' : '') + '">단어 <b>' + g.words + '</b>/' + set.words.length + '</span>' +
-        '<span class="ds-goal' + (g.gramAll ? ' on' : '') + '">패턴 <b>' + g.gram + '</b>/' + set.grammar.length + '</span>' +
+        '<span class="ds-goal' + (g.wordsAll ? ' on' : '') + '">표현 <b>' + g.words + '</b>/' + set.words.length + '</span>' +
+        '<span class="ds-goal' + (g.gramAll ? ' on' : '') + '">규칙 <b>' + g.gram + '</b>/' + set.grammar.length + '</span>' +
         '<span class="ds-goal' + (g.quizAll ? ' on' : '') + '">문제 <b>' + g.quiz + '</b>/' + g.quizTotal + '</span>' +
       '</div>' +
-      '<p class="ds-note">여기서 목표를 채우면 <b>🎯 토익스피킹 로드맵</b>의 ' + (dayIsToday ? '오늘' : '그날') + ' 체크가 자동으로 채워져요. 한 줄 일기도 저장하면 로드맵 체크가 함께 채워져요.' +
+      '<p class="ds-note">여기서 목표를 채우면 <b>📘 그래머 인 유즈 로드맵</b>의 ' + (dayIsToday ? '오늘' : '그날') + ' 체크가 자동으로 채워져요. 한 줄 일기도 저장하면 로드맵 체크가 함께 채워져요.' +
         (routineStudyItems().length ? ' 오늘의 학습을 목표까지 끝내면 <b>루틴의 영어 공부</b> 항목도 함께 체크돼요.' : '') + '</p>' +
     '</div>' +
 
-    '<div class="ds-sec"><span class="no">1</span><h2>' + dayWord + ' 단어·표현</h2>' +
+    '<div class="ds-sec"><span class="no">1</span><h2>' + dayWord + ' 핵심 표현</h2>' +
       '<span class="cnt' + (g.wordsAll ? ' done' : '') + '">' + g.words + ' / ' + set.words.length + '</span></div>' +
     '<div class="card tight"><div class="ds-words">' + wordRows + '</div>' +
-      '<button class="ds-more" data-dwall="1">' + (g.wordsAll ? '단어 체크 모두 풀기' : set.words.length + '개 모두 확인했어요') + '</button>' +
+      '<button class="ds-more" data-dwall="1">' + (g.wordsAll ? '표현 체크 모두 풀기' : set.words.length + '개 모두 확인했어요') + '</button>' +
     '</div>' +
 
-    '<div class="ds-sec"><span class="no">2</span><h2>' + dayWord + ' 스피킹 패턴</h2>' +
+    '<div class="ds-sec"><span class="no">2</span><h2>' + dayWord + ' 규칙·예문</h2>' +
       '<span class="cnt' + (g.gramAll ? ' done' : '') + '">' + g.gram + ' / ' + set.grammar.length + '</span></div>' +
     '<div class="card tight">' + gramCards + '</div>' +
 
-    '<div class="ds-sec"><span class="no">3</span><h2>' + dayWord + ' 맞춤 문제</h2>' +
+    '<div class="ds-sec"><span class="no">3</span><h2>' + dayWord + ' 연습문제</h2>' +
       '<span class="cnt' + (g.quizAll ? ' done' : '') + '">' + g.quiz + ' / ' + g.quizTotal + '</span></div>' +
     '<div class="card">' +
-      '<div class="ds-scope">누적 <b>' + set.scope.days + '일차</b> 기준 · 배운 단어 <b>' + set.scope.words +
-        '개</b> · 패턴 <b>' + set.scope.grammar + '개</b>에서 출제' +
+      '<div class="ds-scope">누적 <b>' + set.scope.days + '일차</b> 기준 · 배운 표현 <b>' + set.scope.words +
+        '개</b> · 규칙 <b>' + set.scope.grammar + '개</b>에서 출제' +
         '<span>' + (set.n > 1
-          ? dayWord + ' 새 단어 ' + set.words.length + '개 · 패턴 ' + set.grammar.length + '개 위주 + 이전 복습 ' + reviewMix + '문제'
-          : '아직 배우지 않은 단어·패턴은 나오지 않아요') + '</span></div>' +
+          ? dayWord + ' 새 표현 ' + set.words.length + '개 · 규칙 ' + set.grammar.length + '개 위주 + 이전 복습 ' + reviewMix + '문제'
+          : '아직 배우지 않은 표현·규칙은 나오지 않아요') + '</span></div>' +
       '<div class="ds-quizbar"><span class="ds-bar"><i class="' + (g.quizAll ? 'full' : '') + '" style="width:' + (g.quiz / g.quizTotal * 100) + '%"></i></span>' +
         '<b>' + g.quiz + '/' + g.quizTotal + '</b></div>' +
       '<div class="ds-quizfoot"><button class="btn btn-primary" data-dqstart="1">' + (g.by.quizDone ? '다시 풀기' : '10문제 풀기') + '</button></div>' +
@@ -2894,7 +2901,7 @@ function renderStudyToday() {
   if (!host) return;
   host.innerHTML = '<div class="view-inner">' + studyTopNav() + studyNav() + dailyStudyHTML() + '</div>';
 }
-/* ---------------- 공부 › 토익스피킹 로드맵 (오늘의 학습에서 분리한 화면) ---------------- */
+/* ---------------- 공부 › 그래머 인 유즈 로드맵 (오늘의 학습에서 분리한 화면) ---------------- */
 function renderN3() {
   const host = $('#view-n3');
   if (!host) return;
@@ -2945,7 +2952,7 @@ function openSentence(id, isRoutine) {
       '<button class="mini-btn ' + (starred ? 'on' : '') + '" data-starsent="' + s.id + '">★ ' + (starred ? '저장됨' : '저장') + '</button>' +
     '</div>' +
     '<div class="q-foot"><button class="btn btn-primary btn-block" data-talk-done="1">' + (isRoutine ? '소리 내어 말했어요 · 루틴 완료' : '소리 내어 말했어요') + '</button></div>' +
-    '<p style="text-align:center;font-size:11.5px;color:var(--ink-3);margin-top:10px">입으로 한 번 말하면 오늘의 스피킹 학습이 기록돼요.</p>'
+    '<p style="text-align:center;font-size:11.5px;color:var(--ink-3);margin-top:10px">입으로 한 번 말하면 오늘의 말하기 학습이 기록돼요.</p>'
   );
 }
 
@@ -3263,9 +3270,9 @@ function examHTML() {
   const vocab = EXAM.filter(function (q) { return q.kind === 'vocab'; }).length;
   const expr = EXAM.filter(function (q) { return q.kind === 'expr'; }).length;
   return '<div class="card">' +
-      '<div class="card-head"><h3>실전 미니 퀴즈</h3><span class="badge gold">' + EXAM.length + '문항</span></div>' +
+      '<div class="card-head"><h3>말하기 미니 퀴즈</h3><span class="badge gold">' + EXAM.length + '문항</span></div>' +
       '<p style="font-size:12.5px;color:var(--ink-2);line-height:1.65">' +
-        '실제 시험처럼 어휘·표현(빈칸 채우기 ' + vocab + '문항)과 상황별 표현(알맞은 말 고르기 ' + expr + '문항)으로 나눠 풀 수 있어요. ' +
+        '어휘·표현(빈칸 채우기 ' + vocab + '문항)과 상황별 표현(알맞은 말 고르기 ' + expr + '문항)으로 나눠 풀 수 있어요. ' +
         '틀린 문제는 복습 탭에 자동으로 기록됩니다.</p>' +
       '<div style="display:flex;flex-direction:column;gap:8px;margin-top:13px">' +
         '<button class="btn btn-primary btn-block" data-exam="all">전체 12문제 풀기</button>' +
@@ -3277,17 +3284,17 @@ function examHTML() {
       '<div class="stat"><b>' + S.stats.answered + '</b><span>누적 푼 문제</span></div>' +
       '<div class="stat"><b>' + acc + '%</b><span>정답률</span></div>' +
     '</div>' +
-    '<div class="card tight"><div class="card-head" style="margin-bottom:6px"><h3>시험 구성 메모</h3></div>' +
+    '<div class="card tight"><div class="card-head" style="margin-bottom:6px"><h3>공부 구성 메모</h3></div>' +
       '<p style="font-size:12px;color:var(--ink-2);line-height:1.7">' +
-        '토익스피킹은 Part 1~5, 약 20분 동안 11문항을 말합니다. Part 1·2는 준비 3초·답변 15~30초, Part 3~5는 준비 15~45초·답변 30~60초예요. ' +
-        '문항별 시간 감각을 익히면 IH에 한 걸음 가까워집니다.</p>' +
+        '그래머 인 유즈는 왼쪽 페이지 설명을 읽고 오른쪽 연습문제로 확인하는 교재입니다. 하루에 유닛 하나씩, ① 설명과 예문 9개를 소리 내어 정독하고 ② 핵심 표현 12개를 말하며 익힌 뒤 ③ 연습문제 10문항으로 확인하면 24일이면 한 바퀴입니다. ' +
+        '외운 문장은 그날 한 줄 일기에 하나 넣어 보세요.</p>' +
     '</div>';
 }
 function renderGram() {
   const host = $('#view-gram');
   let body = '';
   if (gTab === 'gram') {
-    body = '<div class="section-title"><h2>스피킹 핵심 패턴 ' + GRAMMAR.length + '개</h2><span class="hint">Part 1~5 템플릿</span></div>' + gramListHTML();
+    body = '<div class="section-title"><h2>말하기 핵심 표현 ' + GRAMMAR.length + '개</h2><span class="hint">회화 표현 · 예문 템플릿</span></div>' + gramListHTML();
   } else if (gTab === 'sent') {
     body = sentListHTML();
   } else {
@@ -3459,7 +3466,7 @@ function renderReview() {
           '백업 파일에는 학습일·즐겨찾기·오답 기록과 <b>루틴·냉장고·식단 기록</b>이 함께 담깁니다. 브라우저 데이터를 지우기 전에 내려받아 두세요.<br>' +
           '<b>피클 동기화 가져오기</b>는 일요일에 받은 <b>sync-bundle.json</b>으로 체중·식단·냉장고만 병합합니다. 루틴·일기는 그대로 둡니다.</p>' +
       '</div>' +
-      '<p class="foot-note">with예준 · 토익스피킹 IH 목표 · 매일 영어 한 줄<br>외부 연결 없이 이 파일만으로 동작합니다.</p>' +
+      '<p class="foot-note">with예준 · 그래머 인 유즈 Unit 1~24 · 매일 영어 한 줄<br>외부 연결 없이 이 파일만으로 동작합니다.</p>' +
     '</div>';
 }
 
@@ -3893,7 +3900,7 @@ function saveDiary() {
     const rd = routineDay(diaryDraft.date, true);
     if (!rd.checks.diary) { rd.checks.diary = true; save(); }
   }
-  /* 영어 일기를 저장하면 그 날 🎯 토익스피킹 로드맵의 '한 줄 일기' 체크도 함께 채웁니다 */
+  /* 영어 일기를 저장하면 그 날 📘 그래머 인 유즈 로드맵의 '한 줄 일기' 체크도 함께 채웁니다 */
   const n3Filled = n3DiaryAuto(diaryDraft.date);
   markStudy('diary');
   closeSheet();
@@ -7387,42 +7394,42 @@ function onMenuClick(e) {
 }
 
 
-/* ---------------- 🎯 토익스피킹 IH 로드맵 ----------------
+/* ---------------- 📘 그래머 인 유즈 로드맵 ----------------
    두 카드로 나눠 보여줍니다.
    ① 전체 일정 타임라인 — 단계별 기간·목표·하루 권장량을 한눈에.
       큰 단계는 하루 체크가 아니라 날짜 경과(%)와 [단계 완료] 표시로 관리합니다.
    ② 매일 공부량 체크 — 날짜별 체크리스트(평일 3개 · 주말 3개).
       체크는 이 기기에 저장되고 복습 탭의 JSON 백업에도 함께 담깁니다. */
-const N3_EXAM_DATE = '2027-04-30';   /* IH 목표 완성 시점(개인 목표) · 시험 접수 일정은 공식 사이트에서 확인 */
+const N3_EXAM_DATE = '2027-07-31';   /* 3단계(Unit 24)를 마치는 목표일(개인 목표) */
 const N3_STAGES = [
   {
-    id: 's1', no: '1단계', name: 'IM1~2 기초', period: '2026.11~12', from: '2026-11-01', to: '2026-12-31',
-    books: '짧은 문장 만들기 + 발음·연음 기초',
-    day: '하루 약 40분 · 단어 15개 + 패턴 2개',
+    id: 's1', no: '1단계', name: 'Unit 1~8 현재 시제', period: '2026.12~2027.01', from: '2026-12-01', to: '2027-01-31',
+    books: 'am/is/are부터 I do vs I am doing까지 — 지금과 평소 말하기',
+    day: '하루 약 40분 · 유닛 예문 9개 + 핵심 표현 12개',
     tasks: [
-      { key: 'voca', t: '단어·표현 15개 소리 내어 읽기', s: '발음기호 확인 → 예문까지 읽기' },
-      { key: 'gram', t: '스피킹 패턴 2개 + 실전 문제 10개', s: '패턴으로 내 문장 하나 만들기' },
+      { key: 'voca', t: '핵심 표현 12개 소리 내어 읽기', s: '발음기호 확인 → 예문까지 읽기' },
+      { key: 'gram', t: '유닛 예문 9개 정독 + 연습문제 10문항', s: '한 문장씩 끊어 세 번 따라 말하기' },
       { key: 'diary', t: '영어 한 줄 일기', s: '오늘 배운 표현 하나 넣어서' }
     ]
   },
   {
-    id: 's2', no: '2단계', name: 'IM3 상황 대처', period: '2027.01~02', from: '2027-01-01', to: '2027-02-28',
-    books: '상황별 표현 + Part 2·3 집중',
-    day: '하루 약 50분 · 단어 15개 + 패턴 2개 + Part 3 일정 설명 1회',
+    id: 's2', no: '2단계', name: 'Unit 9~16 과거·완료', period: '2027.02~04', from: '2027-02-01', to: '2027-04-30',
+    books: 'have got · was/were · 과거시제 · 현재완료 · for/since',
+    day: '하루 약 45분 · 유닛 예문 9개 + 핵심 표현 12개 + 연습문제 10문항',
     tasks: [
-      { key: 'voca', t: '단어·표현 15개 소리 내어 읽기', s: '모르는 단어는 예문째로 외우기' },
-      { key: 'gram', t: '패턴 2개 + 실전 문제 10개', s: '이유 붙이기(because)까지 말해 보기' },
-      { key: 'diary', t: '영어 한 줄 일기', s: '오늘 있었던 일 + 이유 한 문장' }
+      { key: 'voca', t: '핵심 표현 12개 소리 내어 읽기', s: '과거형·과거분사는 소리로 익히기' },
+      { key: 'gram', t: '유닛 예문 9개 정독 + 연습문제 10문항', s: '예문을 현재·과거로 바꿔 말해 보기' },
+      { key: 'diary', t: '영어 한 줄 일기', s: '어제 한 일을 과거시제로 한 문장' }
     ]
   },
   {
-    id: 's3', no: '3단계', name: 'IH 의견·프리토킹', period: '2027.03~04', from: '2027-03-01', to: '2027-04-30',
-    books: 'Part 5 의견 제시 + 실전 모의 20분',
-    day: '하루 약 1시간 · 단어 15개 + 패턴 2개 + 30초 답변 1회',
+    id: 's3', no: '3단계', name: 'Unit 17~24 미래·조동사', period: '2027.05~07', from: '2027-05-01', to: '2027-07-31',
+    books: 'going to/will · can · must · should · there is · 관사 · 전치사 · to/-ing',
+    day: '하루 약 45분 · 유닛 예문 9개 + 핵심 표현 12개 + 연습문제 10문항',
     tasks: [
-      { key: 'voca', t: '단어·표현 15개 소리 내어 읽기', s: '의견·비교 표현 위주로' },
-      { key: 'gram', t: '패턴 2개 + Part 5 답변 30초', s: '의견 → 이유 → 사례 → 정리 4단으로' },
-      { key: 'diary', t: '영어 한 줄 일기', s: '오늘 의견을 하나 영어로 정리' }
+      { key: 'voca', t: '핵심 표현 12개 소리 내어 읽기', s: '조동사·전치사는 문장째로' },
+      { key: 'gram', t: '유닛 예문 9개 정독 + 연습문제 10문항', s: '내 상황으로 문장 하나 바꿔 말하기' },
+      { key: 'diary', t: '영어 한 줄 일기', s: '오늘 배운 조동사로 계획 한 문장' }
     ]
   }
 ];
@@ -7667,7 +7674,7 @@ function n3RoadInner() {
     '</div>';
   }).join('');
 
-  return '<div class="card-head"><h3>🎯 토익스피킹 IH 로드맵</h3>' +
+  return '<div class="card-head"><h3>📘 그래머 인 유즈 로드맵</h3>' +
       '<span class="n3-dday">' + ddayTxt + '</span></div>' +
     '<div class="n3-ov">' +
       '<div class="cur"><b>' + esc(act.stage.no) + '</b><span>지금 단계</span></div>' +
@@ -7675,7 +7682,7 @@ function n3RoadInner() {
       '<div><b>' + ddayTxt + '</b><span>목표일까지</span></div>' +
     '</div>' +
     '<div class="n3-tl">' + rows + '</div>' +
-    '<p class="menu-eff">큰 단계는 <b>날짜 경과·완료 표시</b>로 보고, 매일의 분량은 아래 <b>매일 공부량 체크</b>에서 체크해요. 목표일은 개인 목표(2027년 4월 말)이고, 실제 시험 일정은 <b>공식 사이트의 접수 일정</b>을 확인하세요.</p>';
+    '<p class="menu-eff">큰 단계는 <b>날짜 경과·완료 표시</b>로 보고, 매일의 분량은 아래 <b>매일 공부량 체크</b>에서 체크해요. 유닛 하나를 하루에 끝내면 24일이면 한 바퀴이고, 복습과 밀린 날을 위해 단계마다 두 달 남짓 잡았어요.</p>';
 }
 
 /* ---------- ② 매일 공부량 체크 ---------- */
@@ -7728,7 +7735,7 @@ function n3DailyInner() {
       '<div><b>' + n3StudyDays() + '일</b><span>누적 학습일</span></div>' +
       '<div><b>' + n3Streak() + '일</b><span>연속 학습</span></div>' +
     '</div>' +
-    '<p class="menu-eff">📖 오늘의 학습에서 단어·패턴·문제를 채우면 <b>① 단어</b>·<b>② 패턴/문제</b>가, 한 줄 일기를 저장하면 <b>③ 일기</b>가 자동으로 체크돼요. 체크는 이 기기에 저장되고 복습 탭의 JSON 백업에도 함께 담깁니다.</p>';
+    '<p class="menu-eff">📖 오늘의 학습에서 핵심 표현·규칙·문제를 채우면 <b>① 핵심 표현</b>·<b>② 예문·문제</b>가, 한 줄 일기를 저장하면 <b>③ 일기</b>가 자동으로 체크돼요. 체크는 이 기기에 저장되고 복습 탭의 JSON 백업에도 함께 담깁니다.</p>';
 }
 function n3BlockHTML() {
   return '<div class="vcols"><div class="vcol">' +
@@ -7889,14 +7896,14 @@ function fcAct(act) {
    (currentTab 은 위에서 선언) */
 const TABS = { home: renderHome, studytoday: renderStudyToday, n3: renderN3, routine: renderRoutine, fridge: renderFridge, pron: renderPron, words: renderWords, gram: renderGram, review: renderReview };
 const STUDY_TABS = ['studytoday', 'n3', 'pron', 'words', 'gram'];
-/* 공부 탭 맨 위 서브탭: 오늘의 학습(오늘·발음·단어·실전 표현) / 토익스피킹 로드맵 */
+/* 공부 탭 맨 위 서브탭: 오늘의 학습(오늘·발음·단어·표현) / 그래머 인 유즈 로드맵 */
 function studyTopNav() {
   const jlpt = currentTab === 'n3';
   return '<div class="seg study-top" role="tablist" aria-label="공부 영역">' +
     '<button role="tab" aria-selected="' + (jlpt ? 'false' : 'true') + '" class="' + (jlpt ? '' : 'active') + '"' +
       ' data-goto="studytoday">📖 오늘의 학습</button>' +
     '<button role="tab" aria-selected="' + (jlpt ? 'true' : 'false') + '" class="' + (jlpt ? 'active' : '') + '"' +
-      ' data-goto="n3">🎯 토익스피킹 로드맵</button>' +
+      ' data-goto="n3">📘 그래머 인 유즈 로드맵</button>' +
   '</div>';
 }
 function studyNav() {
@@ -8404,7 +8411,7 @@ function init() {
   document.querySelector('main').addEventListener('click', function (e) {
     const g = e.target.closest ? e.target.closest('[data-goto]') : null;
     if (!g) return;
-    if (currentTab === 'home' || currentTab === 'studytoday' || currentTab === 'n3') return; /* 홈·오늘의 학습·토익스피킹 로드맵은 자체 핸들러가 처리 */
+    if (currentTab === 'home' || currentTab === 'studytoday' || currentTab === 'n3') return; /* 홈·오늘의 학습·그래머 인 유즈 로드맵은 자체 핸들러가 처리 */
     switchTab(g.dataset.goto);
   });
   $('#view-pron').addEventListener('click', onPronClick);
