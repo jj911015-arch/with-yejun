@@ -2132,16 +2132,19 @@ function toggleRoutineToday(id) {
     toast('✓ ' + name);
   }
 }
-/* 홈 물 한 잔 추가: 언제나 오늘 기록 */
-function homeWaterAdd() {
+/* 홈 물 기록: 언제나 오늘 기록. dir(1/-1)만큼 기본 단위(step)를 더하거나 뺍니다. */
+function homeWaterAdd(dir) {
   const g = dietGoals();
-  const step = Number(g.waterStepMl) || 500;
+  const step = Number(g.waterStepMl) || 200;
   const day = dietDay(dkey(), true);
-  day.water = Math.round((day.water + step) * 10) / 10;
+  const up = !(Number(dir) < 0);
+  const next = Math.max(0, Math.round((day.water + (up ? step : -step)) * 10) / 10);
+  if (next === day.water) { toast('더 줄일 수 없어요'); return; }
+  day.water = next;
   day.edited = true;
   save();
   renderHome();
-  toast('💧 물 ' + num1(day.water) + ' mL (+' + step + ')');
+  toast('💧 물 ' + num1(day.water) + ' mL (' + (up ? '+' : '-') + step + ')');
 }
 /* 홈 운동 완료 토글: 언제나 오늘 기록 */
 function toggleWorkoutToday(id) {
@@ -2198,7 +2201,7 @@ function renderHome() {
   const dday = ds.days[k];
   const dt = dietTotals(dday);
   const water = dday ? dday.water : 0;
-  const step = Number(g.waterStepMl) || 500;
+  const step = Number(g.waterStepMl) || 200;
   const kcalMax = Math.max(g.calories * 1.2, dt.kcal * 1.05, 1);
   const proMax = Math.max(g.protein[1] * 1.25, dt.protein * 1.05, 1);
   const sugMax = Math.max(g.sugar * 1.25, dt.sugar * 1.05, 1);
@@ -2272,7 +2275,8 @@ function renderHome() {
             { state: dt.sugar > g.sugar ? 'over' : 'ok', zone: [0, g.sugar / sugMax * 100] }) +
         '</div>' +
         '<div class="hm-water">💧 <b>' + num1(water) + '</b><small>mL</small><span class="sp"></span>' +
-          '<button class="btn btn-sm btn-primary" data-hwater="1">+' + step + 'mL</button></div>' +
+          '<button class="btn btn-sm" data-hwater="-1" aria-label="물 ' + step + 'mL 줄이기">-' + step + 'mL</button>' +
+          '<button class="btn btn-sm btn-primary" data-hwater="1" aria-label="물 ' + step + 'mL 추가">+' + step + 'mL</button></div>' +
         homeMenuLineHTML() +
         homeWeightLineHTML() +
       '</div>' +
@@ -5868,7 +5872,7 @@ const DIET_MEALS = [
   { k: 'snack',     l: '간식', e: '🍪' }
 ];
 /* sugar: 하루 당류 상한(g) — 총 에너지의 10% 미만(1,250kcal에서 다 30g)을 기본값으로 둡니다. */
-const DIET_GOALS_DEFAULT = { calories: 1250, carbs: [130, 150], protein: [65, 80], fat: [35, 45], sugar: 30, waterStepMl: 500 };
+const DIET_GOALS_DEFAULT = { calories: 1250, carbs: [130, 150], protein: [65, 80], fat: [35, 45], sugar: 30, waterStepMl: 200 };
 const DIET_SEED_KEY = 'demo-yejun-diet_seed_version';
 let dietDate = dkey();
 let routineSub = 'routine';   /* 루틴 탭 안의 서브 화면: routine | diet */
@@ -5955,9 +5959,15 @@ function normalizeDiet(raw) {
   const oldDefault = goals.calories === 1700 && goals.carbs[0] === 190 && goals.carbs[1] === 220 &&
     goals.protein[0] === 80 && goals.protein[1] === 100 && goals.fat[0] === 50 && goals.fat[1] === 65;
   if (!d.goalsEdited && oldDefault) goals = normalizeDietGoals(null);
+  /* 수분 기본 단위를 500mL → 200mL로 바꾸면서(2026-12-13), 예전 단위가 이 기기에 남아 있으면 한 번만 새 기본값으로 옮깁니다.
+     단위는 목표 수정 화면에서 바꿀 수 없으므로 저장된 500은 예전 기본값입니다. */
+  if (!d.waterStepMig200) {
+    if (goals.waterStepMl === 500) goals.waterStepMl = DIET_GOALS_DEFAULT.waterStepMl;
+  }
   return {
     goals: goals,
     goalsEdited: !!d.goalsEdited,
+    waterStepMig200: true,
     days: days,
     seedVersion: Number(d.seedVersion) || 0,
     syncedAt: typeof d.syncedAt === 'string' ? d.syncedAt : ''
@@ -6196,9 +6206,9 @@ function dietViewHTML() {
   const dt = parseDkey(dietDate);
   const wd = ['일', '월', '화', '수', '목', '금', '토'];
   const isToday = dietDate === dkey();
-  const step = Number(g.waterStepMl) || 500;
+  const step = Number(g.waterStepMl) || 200;
   const synced = ds.syncedAt ? new Date(ds.syncedAt) : null;
-  const cups = Math.floor(day.water / 500);
+  const cups = Math.floor(day.water / step);
   return '<div class="view-inner">' +
     routineSubNav() +
     '<div class="card">' +
@@ -6253,7 +6263,7 @@ function dietViewHTML() {
 /* 날짜 바뀔 때 화면에 남은 메모를 먼저 저장하기 위한 자리 (루틴 메모와 같은 방식) */
 function dietShiftWater(dir) {
   const g = dietGoals();
-  const step = Number(g.waterStepMl) || 500;
+  const step = Number(g.waterStepMl) || 200;
   const day = dietDay(dietDate, true);
   const next = Math.max(0, Math.round((day.water + dir * step) * 10) / 10);
   if (next === day.water) { toast('더 줄일 수 없어요'); return; }
@@ -8179,7 +8189,8 @@ function onHomeClick(e) {
   if (t.closest('[data-buddy-img]')) { nextBuddy(); return; }
   const hr = t.closest('[data-hrtoggle]');
   if (hr) { toggleRoutineToday(hr.dataset.hrtoggle); return; }
-  if (t.closest('[data-hwater]')) { homeWaterAdd(); return; }
+  const hwtr = t.closest('[data-hwater]');
+  if (hwtr) { homeWaterAdd(Number(hwtr.dataset.hwater) || 1); return; }
   const hw = t.closest('[data-hwo]');
   if (hw) { toggleWorkoutToday(hw.dataset.hwo); return; }
   const chk = t.closest('[data-check]');
