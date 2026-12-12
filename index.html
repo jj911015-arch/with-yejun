@@ -1535,7 +1535,7 @@ function normalizeDaily(raw) {
           words: keepMap(b.words),
           gram: keepMap(b.gram),
           quizDone: !!b.quizDone,
-          quizOk: Math.max(0, Math.min(10, Number(b.quizOk) || 0))
+          quizOk: Math.max(0, Math.min(999, Number(b.quizOk) || 0))
         };
       });
       out.days[k] = day;
@@ -2515,7 +2515,8 @@ function dailyPick4(correct, cands, seed) {
   return { options: list, answer: list.indexOf(correct) };
 }
 /* 오늘의 Exercises 문제 — 발음기호·뜻 고르기 문제는 내지 않습니다.
-   커리큘럼의 그 유닛 Exercises 문항을 먼저 내고, 모자라면 이전 유닛 Exercises로 복습을 채웁니다. */
+   커리큘럼의 그 유닛 Exercises 문항은 개수 제한 없이 전부 내고,
+   이전 유닛 Exercises 복습은 10문항까지만 더합니다. */
 /* 최근 복습 범위 — 142유닛 전체를 매번 훑지 않도록 최근 14유닛만 복습에 넣습니다. */
 function dailyScopeRecent(c, n, back) {
   const ds = (c && c.days) || [];
@@ -2565,25 +2566,28 @@ function dailyExerciseNo(q) {
   const m = /q(\d+)$/.exec(String((q && q.id) || ''));
   return m ? Number(m[1]) : 0;
 }
-/* 오늘의 10문제 — 그 유닛의 Exercises 문항을 먼저(앞에) 내고,
-   모자라면 최근 14유닛 Exercises에서 골고루 복습을 채웁니다. */
+/* 오늘의 Exercises — 그 유닛의 Exercises 문항을 하나도 빼지 않고 전부 내고,
+   최근 14유닛 Exercises에서 복습을 10문항까지만 더합니다. */
+const DAILY_REVIEW_MAX = 10;
 function dailyQuestions(c, sid, n) {
   const key = sid + '#' + n + '#' + dailyK();
   if (dailyQuizCache.key === key && dailyQuizCache.list) return dailyQuizCache.list;
   const all = (c && c.questions) || [];
-  const own = dailyShuffle(all.filter(function (q) { return q.day === n; }), key + '#own').slice(0, 10);
+  /* 유닛 실제 문제는 상한 없이 전부 (예: 6문장이면 6문항, 25문장이면 25문항) */
+  const own = dailyShuffle(all.filter(function (q) { return q.day === n; }), key + '#own');
   const out = own.map(function (q) { return Object.assign({}, q); });
-  const need = Math.max(0, 10 - out.length);
-  if (need) {
+  const reviewList = [];
+  {
     const recent = all.filter(function (q) { return q.day < n && q.day >= n - 14; });
     const older = all.filter(function (q) { return q.day < n && q.day < n - 14; });
     const pool = dailyShuffle(recent, key + '#rv1').concat(dailyShuffle(older, key + '#rv2'));
-    dailySpread(pool, need, key + '#rv').forEach(function (q) {
+    dailySpread(pool, DAILY_REVIEW_MAX, key + '#rv').forEach(function (q) {
       const copy = Object.assign({}, q);
       copy.review = true;
-      out.push(copy);
+      reviewList.push(copy);
     });
   }
+  reviewList.forEach(function (q) { out.push(q); });
   const wmap = dailyWordMap(c);
   const gmap = dailyGrammarMap(c);
   out.forEach(function (q) {
@@ -2631,7 +2635,7 @@ function dailyGoalState() {
   const gDone = set.grammar.filter(function (g) { return by.gram[g.id]; }).length;
   const qTotal = set.quiz.length || 10;
   const qDone = by.quizDone ? qTotal : 0;
-  const pct = Math.round(((wDone / (set.words.length || 15)) + (gDone / (set.grammar.length || 2)) + (qDone / (qTotal || 10))) / 3 * 100);
+  const pct = Math.round(((wDone / (set.words.length || 15)) + (gDone / (set.grammar.length || 2)) + (qDone / (qTotal || 1))) / 3 * 100);
   return {
     set: set, by: by, words: wDone, gram: gDone, quiz: qDone, quizTotal: qTotal,
     wordsAll: wDone >= set.words.length, gramAll: gDone >= set.grammar.length, quizAll: qDone >= qTotal,
@@ -2661,7 +2665,7 @@ function startDailyQuiz() {
   if (!set) { toast('문제를 아직 불러오지 못했어요'); return; }
   const byQuizDone = dailyBy(set.stage, false).quizDone;
   startQuiz({
-    title: (dailyIsToday() ? 'Exercises 10문제 · ' : '이 날의 Exercises 10문제 · ') + 'Unit ' + set.n + (byQuizDone ? ' (다시 풀기)' : ''),
+    title: (dailyIsToday() ? 'Exercises ' : '이 날의 Exercises ') + set.quiz.length + '문제 · Unit ' + set.n + (byQuizDone ? ' (다시 풀기)' : ''),
     items: dailyQuizItems(set),
     onDone: function () {
       const ok = Q.ok;
@@ -2679,7 +2683,7 @@ function startDailyQuiz() {
 }
 /* ── Exercises 연습 — 그 유닛의 Exercises 문제만 풀기 ───────────────────
    mode 'unit'  : 이 유닛 Exercises만 (진도 체크는 그대로, 연습만)
-   mode 'daily' : 이 유닛 Exercises + 이전 유닛 복습 10문항 (오늘의 학습 진도에 기록) */
+   mode 'daily' : 이 유닛 Exercises 전체 + 이전 유닛 복습 10문항 (오늘의 학습 진도에 기록) */
 function startExerciseQuiz(mode, mark) {
   const set = dailySet();
   if (!set) { toast('문제를 아직 불러오지 못했어요'); return; }
@@ -2934,7 +2938,7 @@ function dailyStudyHTML() {
           : 'Unit ' + set.n + ' Exercises ' + set.quiz.length + '문항') + '</span></div>' +
       '<div class="ds-quizbar"><span class="ds-bar"><i class="' + (g.quizAll ? 'full' : '') + '" style="width:' + (g.quiz / g.quizTotal * 100) + '%"></i></span>' +
         '<b>' + g.quiz + '/' + g.quizTotal + '</b></div>' +
-      '<div class="ds-quizfoot"><button class="btn btn-primary" data-dqstart="1">' + (g.by.quizDone ? '다시 풀기' : 'Exercises 10문제 풀기') + '</button>' +
+      '<div class="ds-quizfoot"><button class="btn btn-primary" data-dqstart="1">' + (g.by.quizDone ? '다시 풀기' : 'Exercises ' + set.quiz.length + '문제 풀기') + '</button>' +
         (reviewMix > 0 ? '<button class="btn" data-exquiz="unit">이 유닛만 (' + (set.quiz.length - reviewMix) + ')</button>' : '') + '</div>' +
       (g.by.quizDone ? '<p class="ds-score">지난 점수 ' + g.by.quizOk + ' / ' + g.quizTotal + ' · 틀린 문제는 복습 탭 오답노트에 저장됐어요.</p>'
         : '<p class="ds-score">풀면 바로 채점하고 해설을 보여줘요. 틀린 문제는 복습 탭 오답노트에 자동 저장됩니다.</p>') +
@@ -3043,7 +3047,7 @@ function renderExercises() {
         '<em>' + unitQuiz.length + '<small>문항</small></em></div>' +
       '<p class="ds-note">이 유닛의 Exercises 문항이에요. 번호를 누르면 정답과 해설이 펼쳐지고, <b>🔊 문장 듣기</b>로 완성된 문장을 들을 수 있어요.</p>' +
       '<div class="ds-quizfoot"><button class="btn btn-primary" data-exquiz="unit">이 유닛 Exercises 풀기 (' + unitQuiz.length + ')</button>' +
-        '<button class="btn" data-exquiz="daily">10문제 (복습 포함)</button></div>' +
+        '<button class="btn" data-exquiz="daily">전체 풀기 (' + g.quizTotal + '문제·복습 포함)</button></div>' +
     '</div>' +
     '<div class="ds-sec"><span class="no">✎</span><h2>Unit ' + unit + ' Exercises</h2>' +
       '<span class="cnt' + (g.quizAll ? ' done' : '') + '">' + unitQuiz.length + '문항</span></div>' +
