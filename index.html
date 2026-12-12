@@ -2982,15 +2982,15 @@ function dailyStudyHTML() {
         (routineStudyItems().length ? ' 오늘의 학습을 목표까지 끝내면 <b>루틴의 영어 공부</b> 항목도 함께 체크돼요.' : '') + '</p>' +
     '</div>' +
 
-    '<div class="ds-sec"><span class="no">1</span><h2>' + dayWord + ' 표현·예문</h2>' +
+    '<div class="ds-sec"><span class="no">1</span><h2>' + dayWord + ' 규칙·예문</h2>' +
+      '<span class="cnt' + (g.gramAll ? ' done' : '') + '">' + g.gram + ' / ' + set.grammar.length + '</span></div>' +
+    '<div class="card tight">' + gramCards + '</div>' +
+
+    '<div class="ds-sec"><span class="no">2</span><h2>' + dayWord + ' 표현·예문</h2>' +
       '<span class="cnt' + (g.wordsAll ? ' done' : '') + '">' + g.words + ' / ' + set.words.length + '</span></div>' +
     '<div class="card tight"><div class="ds-words">' + wordRows + '</div>' +
       '<button class="ds-more" data-dwall="1">' + (g.wordsAll ? '표현 체크 모두 풀기' : set.words.length + '개 모두 확인했어요') + '</button>' +
     '</div>' +
-
-    '<div class="ds-sec"><span class="no">2</span><h2>' + dayWord + ' 규칙·예문</h2>' +
-      '<span class="cnt' + (g.gramAll ? ' done' : '') + '">' + g.gram + ' / ' + set.grammar.length + '</span></div>' +
-    '<div class="card tight">' + gramCards + '</div>' +
 
     '<div class="ds-sec"><span class="no">3</span><h2>Exercises 연습</h2>' +
       '<span class="cnt' + (g.quizAll ? ' done' : '') + '">' + g.quiz + ' / ' + g.quizTotal + '</span></div>' +

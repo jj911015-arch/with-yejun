@@ -14,7 +14,7 @@ for n in range(lo,hi+1):
     for i,g in enumerate(u['grammar'],1):
         print('g%d) %s :: %s'%(i,g['key'],g.get('tag','')))
         print('   sum: '+g.get('sum',''))
-        for en,ch,ko in g['ex'][:4]:
+        for en,ch,ko in g['ex'][:2]:
             print('   - %s | %s | %s'%(en,ch,ko))
     print('   qs: '+' / '.join(q[3][:60] for q in u['questions']))
     print()
