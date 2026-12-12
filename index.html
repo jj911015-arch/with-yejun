@@ -2423,7 +2423,7 @@ function openUnitJump() {
     for (let n = pt.from; n <= pt.to; n++) {
       const dd = days[n - 1];
       h += '<button class="uj-u' + (n === cur ? ' cur' : '') + (done[n] ? ' done' : '') + '" data-dunitgo="' + n + '"' +
-        ' aria-label="Unit ' + n + ' ' + esc(dd ? dd.title : '') + '">' +
+        ' aria-label="Unit ' + n + ' ' + esc(shortUnitTitle(dd)) + '">' +
         '<b>' + n + '</b><span>' + esc(shortUnitTitle(dd)) + '</span>' + (done[n] ? '<i aria-hidden="true">✓</i>' : '') + '</button>';
     }
     h += '</div></div>';
@@ -2966,7 +2966,7 @@ function dailyStudyHTML() {
     '<div class="ds-sec"><span class="no">3</span><h2>' + dayWord + ' 연습문제</h2>' +
       '<span class="cnt' + (g.quizAll ? ' done' : '') + '">' + g.quiz + ' / ' + g.quizTotal + '</span></div>' +
     '<div class="card">' +
-      '<div class="ds-scope">누적 <b>Unit ' + set.scope.days + '</b>까지 · 배운 표현 <b>' + set.scope.words +
+      '<div class="ds-scope">누적 <b>' + set.scope.days + '유닛</b>까지 · 배운 표현 <b>' + set.scope.words +
         '개</b> · 규칙 <b>' + set.scope.grammar + '개</b>에서 출제' +
         '<span>' + (set.n > 1
           ? dayWord + ' 새 표현 ' + set.words.length + '개 · 규칙 ' + set.grammar.length + '개 위주 + 이전 복습 ' + reviewMix + '문제'
