@@ -1,7 +1,72 @@
 {
-  "version": 2,
-  "updatedAt": "2026-11-29",
-  "seedDisabled": true,
-  "note": "with예준 공유 냉장고 목록은 비어 있습니다. 재료는 앱의 냉장고 탭에서 직접 넣습니다.",
-  "items": []
+  "version": 3,
+  "updatedAt": "2026-12-12",
+  "note": "홍주리 님의 냉장고 재료 목록 (2026-12-12 채팅 등록)",
+  "items": [
+    {
+      "id": "fridge-yopro-1",
+      "name": "요프로 요거트",
+      "en": "YoPRO Protein Yogurt",
+      "place": "fridge",
+      "qty": "1개 (150g)",
+      "memo": "설탕무첨가 플레인 기준",
+      "src": "seed",
+      "nutri": {
+        "kcal": 84,
+        "carb": 6,
+        "protein": 15,
+        "fat": 0,
+        "serving": "1컵(150g)"
+      }
+    },
+    {
+      "id": "fridge-danbaegi-3",
+      "name": "단백이 구운맛",
+      "en": "Baked Egg White Snack",
+      "place": "fridge",
+      "qty": "3개",
+      "memo": "가농바이오 단백이 구운맛 (개당 64g)",
+      "src": "seed",
+      "nutri": {
+        "kcal": 30,
+        "carb": 0,
+        "protein": 7,
+        "fat": 0,
+        "serving": "1개(64g)"
+      }
+    },
+    {
+      "id": "fridge-pepsizero-16",
+      "name": "펩시제로 190ml",
+      "en": "Pepsi Zero Sugar",
+      "place": "fridge",
+      "qty": "16개",
+      "memo": "제로칼로리 탄산음료",
+      "src": "seed",
+      "nutri": {
+        "kcal": 0,
+        "carb": 0,
+        "protein": 0,
+        "fat": 0,
+        "serving": "1캔(190ml)"
+      }
+    },
+    {
+      "id": "fridge-stevia-tomato",
+      "name": "스테비아 토마토",
+      "en": "Stevia Cherry Tomatoes",
+      "place": "fridge",
+      "qty": "500g",
+      "memo": "간식·샐러드용",
+      "src": "seed",
+      "nutri": {
+        "kcal": 18,
+        "carb": 4,
+        "protein": 0.9,
+        "fat": 0.2,
+        "serving": "100g",
+        "est": true
+      }
+    }
+  ]
 }
