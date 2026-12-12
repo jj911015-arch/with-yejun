@@ -8672,6 +8672,12 @@ function lockVerify(pin) {
   }
   return Promise.resolve(lockFnva(text) === LOCK_HASH_FNV);
 }
+function lockSetAppBlocked(on) {
+  const app = document.querySelector('.app');
+  if (!app) return;
+  if (on) { app.setAttribute('aria-hidden', 'true'); app.setAttribute('inert', ''); }
+  else { app.removeAttribute('aria-hidden'); app.removeAttribute('inert'); }
+}
 function lockDraw() {
   $$('#lockDots i').forEach(function (d, i) { d.classList.toggle('on', i < lockState.buf.length); });
 }
@@ -8685,6 +8691,7 @@ function lockWrong() {
 function lockOpen() {
   try { sessionStorage.setItem(LOCK_STORE_KEY, '1'); } catch (e) {}
   document.body.classList.remove('locked');
+  lockSetAppBlocked(false);
   const scr = $('#lockScreen');
   if (scr) {
     scr.classList.add('out');
@@ -8714,9 +8721,10 @@ function initLock() {
   if (!scr) return;
   let unlocked = false;
   try { unlocked = sessionStorage.getItem(LOCK_STORE_KEY) === '1'; } catch (e) {}
-  if (unlocked) { scr.style.display = 'none'; document.body.classList.remove('locked'); return; }
+  if (unlocked) { scr.style.display = 'none'; document.body.classList.remove('locked'); lockSetAppBlocked(false); return; }
   scr.style.display = '';
   document.body.classList.add('locked');
+  lockSetAppBlocked(true);
   $$('#lockPad button[data-lockkey]').forEach(function (b) {
     b.addEventListener('click', function () { lockPress(b.getAttribute('data-lockkey')); });
   });
