@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "When ___ that bag?", ["did you buy", "have you bought", "do you buy", "were you buying"], 0, "When으로 시점을 물을 때는 단순과거 did you buy입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "How long ___ here?", ["have you worked", "did you work", "do you work", "are you working"], 0, "지금까지 이어진 기간을 묻는 How long은 현재완료와 짝입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: ___ ?  B: Yes, I came last summer.", ["Have you been here before", "Did you be here before", "Are you here before", "Have you come here last summer"], 0, "지금까지의 경험을 묻는 Have you been here before가 자연스럽습니다. last summer는 대답에서 단순과거로 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "so far 의 뜻은?", ["지금까지", "지난주", "이전에", "요즘 들어"], 0, "so far = 지금까지. We've had three tests so far처럼 현재완료와 함께 씁니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I've broken my arm. — How ___ ?", ["did it happen", "has it happened", "does it happen", "it happened"], 0, "일어난 일을 자세히 묻는 말이라 단순과거 did it happen입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: I've lost my wallet.  B: ___ ?", ["Where did you lose it", "Where have you lost it", "Where do you lose it", "Where you lost it"], 0, "잃어버린 장소를 묻는 구체적인 질문이라 단순과거 Where did you lose it입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: ___ to Jeju?  B: Yes, I went there last year.", ["Have you ever been", "Did you ever go", "Have you ever gone last year", "Were you ever"], 0, "경험을 묻고 이어서 last year의 일을 단순과거로 말하는 흐름이라 Have you ever been이 알맞습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "hospital 의 뜻은?", ["병원", "사고", "소식", "선물"], 0, "hospital = 병원. be in hospital은 '입원해 있다'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "The ground is wet. It ___ .", ["'s been raining", "rains", "rained", "is rain"], 0, "비가 그쳤어도 땅이 젖은 결과가 지금 보이므로 's been raining입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: You look tired. ___ ?  B: Yes, I've been working all day.", ["Have you been working", "Do you work", "Did you work", "Are you work"], 0, "지금 피곤해 보이는 이유를 최근 계속한 일로 묻고 있으므로 Have you been working이 자연스럽습니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "현재완료 진행을 바르게 쓴 문장은?", ["She has been studying all evening.", "She has being studying all evening.", "She have been studying all evening.", "She has been study all evening."], 0, "현재완료 진행은 has/have been + -ing 형태입니다. 3인칭 단수는 has been studying입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "wet 의 뜻은?", ["젖은", "마른", "피곤한", "땀"], 0, "wet = 젖은. 반대말은 dry(마른)입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "She ___ ten emails this morning.", ["'s written", "'s been writing", "writes", "wrote"], 0, "몇 개를 썼다는 완성된 수량을 말하므로 현재완료 's written입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Have you finished the report?  B: ___ .", ["Yes, I've just finished it", "Yes, I've been finishing it", "Yes, I finish it", "Yes, I'm finishing it"], 0, "보고서를 끝냈다는 완료를 말하므로 I've just finished it입니다."),
    ("bunsho", "두 문장의 뜻 차이를 바르게 설명한 것을 고르세요", "g1", "I've been reading your book. 와 I've read your book. 의 차이는?", ["전자는 아직 읽는 중, 후자는 다 읽음", "전자는 다 읽음, 후자는 읽는 중", "둘 다 다 읽음", "둘 다 아직 안 읽음"], 0, "진행형은 읽는 활동이 이어지는 중, 완료형은 다 읽어 끝났다는 뜻입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "half 의 뜻은?", ["절반", "전체", "천장", "수건"], 0, "half = 절반. half of the book은 '책의 절반'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I ___ this car for six years.", ["'ve had", "'ve been having", "have", "am having"], 0, "have는 소유를 나타내는 상태동사라 've had를 씁니다. 've been having은 쓰지 않습니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "She ___ here since March.", ["'s been working", "'s worked", "works", "worked"], 0, "3월부터 계속 일해 온 행동이라 현재완료 진행 's been working이 자연스럽습니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: How long ___ that bike?  B: For about three years.", ["have you had", "have you been having", "do you have", "did you have"], 0, "소유 상태가 얼마나 이어졌는지 묻는 말이라 have you had입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "neighbour 의 뜻은?", ["이웃", "직장", "안경", "자전거"], 0, "neighbour = 이웃. 미국식 철자는 neighbor입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "When ___ learning English?", ["did you start", "have you started", "do you start", "were you starting"], 0, "시작한 때를 묻는 When 질문이라 단순과거 did you start입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "How long ___ English?", ["have you been learning", "did you learn", "do you learn", "are you learning"], 0, "기간을 묻는 How long에는 현재완료 진행 have you been learning이 짝입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: How long have you known him?  B: ___ .", ["Since childhood", "For childhood", "During childhood", "Ago childhood"], 0, "시작점(어린 시절)을 말하므로 Since childhood입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "since 의 뜻은?", ["~부터", "~동안", "~전에", "~까지"], 0, "since = ~부터. 시작점을 나타내며 현재완료와 함께 씁니다."),
   ],
  },
 ]

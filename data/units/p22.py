@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The bank is ___ the left.", ["on", "in", "at", "by"], 0, "방향을 말할 때는 on the left입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She's ___ bed with the flu.", ["in", "on", "at", "by"], 0, "누워 있는 상태는 in bed로 the 없이 씁니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "교통수단 전치사를 바르게 쓴 문장은?", ["I came here on foot.", "I came here by foot.", "I came here in foot.", "I came here at foot."], 0, "걸어서 오는 것은 on foot입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "seat belt 의 뜻은?", ["안전벨트", "주차장", "동물원", "택시"], 0, "seat belt = 안전벨트. put on a seat belt는 '안전벨트를 매다'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "They arrived ___ Seoul.", ["in", "at", "to", "into"], 0, "도시·나라에는 arrive in을 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She walked ___ the room.", ["into", "in", "at", "to"], 0, "밖에서 안으로 들어가는 동작이라 into입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "home을 바르게 쓴 문장은?", ["We got home late.", "We got to home late.", "We arrived to home late.", "We went home to late."], 0, "home은 to 없이 get home, go home으로 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "tunnel 의 뜻은?", ["터널", "복도", "계단", "입구"], 0, "tunnel = 터널. into the tunnel은 '터널 안으로'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I read a book ___ history.", ["on", "in", "at", "for"], 0, "주제를 나타내는 on입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He's ___ the phone.", ["on", "in", "at", "by"], 0, "통화 중은 on the phone입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "on의 쓰임이 바른 문장은?", ["She's on a diet.", "She's in a diet.", "She's at a diet.", "She's by a diet."], 0, "다이어트 중은 on a diet입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "mood 의 뜻은?", ["기분", "패션", "정치", "산업"], 0, "mood = 기분. in a good mood는 '기분이 좋은'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She sat ___ the window.", ["by", "on", "at", "in"], 0, "창가 옆이라는 위치는 by the window입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Please finish it ___ Friday.", ["by", "until", "in", "at"], 0, "완료 시점은 by Friday입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "by를 바르게 쓴 문장은?", ["He learned English by watching films.", "He learned English by watch films.", "He learned English by to watch films.", "He learned English with watching films."], 0, "by + -ing로 방법을 나타냅니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "coin 의 뜻은?", ["동전", "카드", "소포", "가로등"], 0, "coin = 동전. put a coin in the machine은 '기계에 동전을 넣다'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "an expert ___ Korean history", ["on", "to", "for", "with"], 0, "expert 뒤에는 on을 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "a lack ___ time", ["of", "for", "in", "on"], 0, "lack 뒤에는 of를 씁니다."),
    ("bunsho", "어법상 바른 표현을 고르세요", "g2", "명사 + 전치사가 바른 것은?", ["the effect of stress on health", "the effect of stress for health", "the effect of stress to health", "the effect of stress with health"], 0, "effect 뒤에는 on을 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "disadvantage 의 뜻은?", ["단점", "이점", "영향", "부족"], 0, "disadvantage = 단점. advantage의 반대말입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I'm worried ___ the exam.", ["about", "of", "with", "to"], 0, "걱정은 worried about입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She's angry ___ her brother.", ["with", "about", "of", "to"], 0, "사람에게 화가 난 것은 angry with입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "형용사 + 전치사가 바른 문장은?", ["He's proud of his son.", "He's proud with his son.", "He's proud about his son.", "He's proud to his son."], 0, "proud of가 맞는 짝입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "jealous 의 뜻은?", ["질투하는", "호기심 많은", "만족한", "속상한"], 0, "jealous = 질투하는. be jealous of는 '~을 부러워하다'입니다."),
   ],
  },
 ]

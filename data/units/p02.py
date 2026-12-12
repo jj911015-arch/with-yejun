@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "She ___ eats meat. She's a vegetarian.", ["never", "never is", "is never eat", "not never"], 0, "빈도부사 never는 일반동사 eats 앞에 놓습니다. be동사가 없으므로 is를 넣을 자리가 아닙니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "We ___ eat out on Fridays.", ["sometimes", "sometimes are", "are sometimes eat", "sometime"], 0, "일반동사 eat 앞에는 sometimes를 그대로 씁니다. sometime은 '언젠가'라는 뜻의 다른 말입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: ___ ?  B: Yes, but not very often.", ["Do you play tennis", "Are you play tennis", "You play tennis", "Does you play tennis"], 0, "일반동사 play의 의문문은 Do + 주어 + 동사원형입니다. Does는 3인칭 단수 주어에 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "habit 의 뜻은?", ["습관", "인구", "휴가", "약속"], 0, "habit = 습관. Reading before bed is a good habit처럼 씁니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I ___ with some friends until I find a place of my own.", ["'m living", "live", "lived", "am lived"], 0, "until I find a place는 임시 상황이라 현재진행 'm living이 자연스럽습니다. live는 오래 사는 곳을 말합니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: ___ the radio?  B: No, I'm not.", ["Are you listening to", "Do you listen to", "Are you listen to", "You are listening"], 0, "지금 듣고 있는지 묻고 있고 대답도 I'm not이므로 현재진행 의문문 Are you listening to입니다."),
    ("bunsho", "평소와 지금을 바르게 구분한 문장을 고르세요", "g2", "My parents ___ in London, but this month they ___ with us.", ["live / are staying", "are living / stay", "live / stay", "are living / are stayed"], 0, "오래 사는 곳은 단순현재 live, 이번 달만 머무는 일은 현재진행 are staying입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "temporary 의 뜻은?", ["일시적인", "영구적인", "조용한", "일반적인"], 0, "temporary = 일시적인. 반대말은 permanent(영구적인)입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "You ___ your keys. They're on the table.", ["'re always losing", "always lose", "always lost", "are always lost"], 0, "늘 반복되는 일에 대한 불평이라 always + 현재진행 're always losing이 어울립니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "상태동사를 바르게 쓴 문장은?", ["I want to go home now.", "I'm wanting to go home now.", "I wanting to go home now.", "I am want to go home now."], 0, "want는 상태동사라 진행형을 쓰지 않습니다. 지금의 감정도 I want로 말합니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: What's wrong?  B: ___ .", ["I don't understand this question", "I'm not understanding this question", "I not understand this question", "I don't understanding this question"], 0, "understand는 상태동사라 단순현재 부정 I don't understand를 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "prefer 의 뜻은?", ["더 좋아하다", "포함하다", "속하다", "잊다"], 0, "prefer = 더 좋아하다. prefer A to B는 'B보다 A를 더 좋아하다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I ___ to work yesterday. I was sick.", ["didn't go", "didn't went", "don't go", "not went"], 0, "과거 부정은 didn't + 동사원형이므로 didn't go입니다. didn't 뒤에 went를 쓰지 않습니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "___ him last week?", ["Did you see", "Did you saw", "Do you see", "Have you saw"], 0, "last week가 있으므로 Did + 주어 + 동사원형, Did you see입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: What ___ to your hand?  B: I burned it while cooking.", ["happened", "happens", "is happening", "has happened"], 0, "이미 일어나 끝난 일을 묻고 있으므로 단순과거 happened가 자연스럽습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "ago 의 뜻은?", ["~전에", "어젯밤", "곧", "동안"], 0, "ago = ~전에. two years ago처럼 기간 뒤에 붙여 씁니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I was walking home ___ I met him.", ["when", "while", "during", "until"], 0, "걷고 있던 중에 끼어든 일이므로 when입니다. while은 진행 중인 일에 붙입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "While she ___ , I read a book.", ["was cooking", "cooked", "cooks", "is cooking"], 0, "while 뒤에는 진행 중이던 일이 오므로 과거진행 was cooking입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: I called you at ten.  B: Sorry, ___ .", ["I was taking a shower", "I took a shower", "I take a shower", "I have taken a shower"], 0, "그 시각에 하고 있던 일을 말하므로 과거진행 I was taking입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "while 의 뜻은?", ["~하는 동안", "~전에", "~때문에", "~까지"], 0, "while = ~하는 동안. While she was cooking처럼 진행 중인 일과 함께 씁니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "___ ever been to Paris?", ["Have you", "Did you", "Are you", "Do you"], 0, "지금까지의 경험을 묻는 말은 Have you ever been입니다. Did you ever go도 가능하지만 ever been 형태는 Have와 짝입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "He hasn't come home ___ .", ["yet", "already", "just", "ever"], 0, "부정문에서 '아직'은 yet을 문장 끝에 씁니다. already는 긍정문에서 '이미'라는 뜻입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Is this your first time here?  B: No, ___ .", ["I've been here twice", "I was here twice", "I am here twice", "I've been here two times ago"], 0, "지금까지의 경험 횟수를 말하므로 현재완료 I've been here twice가 자연스럽습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "already 의 뜻은?", ["이미, 벌써", "아직", "방금", "최근에"], 0, "already = 이미, 벌써. 긍정문에서 I've already eaten처럼 씁니다."),
   ],
  },
 ]

@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "You ___ me! Why didn't you say anything?", ["could have told", "could tell", "can have told", "could told"], 0, "과거에 말해 줄 수도 있었는데 하지 않았다는 아쉬움이므로 could have told입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "She ___ the appointment. She often forgets things.", ["could have forgotten", "could forget", "can forget", "could have forget"], 0, "과거의 추측을 말하므로 could have + 과거분사 forgotten입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: I'm free tonight.  B: ___ .", ["We could watch a movie", "We could watching a movie", "We could to watch a movie", "We can watched a movie"], 0, "부드러운 제안은 could + 동사원형으로 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "realize 의 뜻은?", ["깨닫다", "후회하다", "시도하다", "제안하다"], 0, "realize = 깨닫다. I didn't realize는 '몰랐다'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "He ___ the bus. He's not here yet.", ["must have missed", "must miss", "must be missing", "must missed"], 0, "과거에 버스를 놓친 일을 강하게 추측하므로 must have missed입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "You ___ worried when I didn't call.", ["must have been", "must be", "must have be", "must been"], 0, "과거의 상태를 추측하므로 must have been입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: She's been working all day.  B: ___ .", ["She must be exhausted", "She must have exhausted", "She must exhausted", "She must be exhausting"], 0, "지금 지쳐 있을 것이라는 추측이라 must be exhausted입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "outside 의 뜻은?", ["밖에", "안에", "위에", "옆에"], 0, "outside = 밖에. It must be cold outside는 '밖이 추울 거예요'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "She ___ the train. She isn't here yet.", ["may have missed", "may miss", "may be missing", "may missed"], 0, "과거의 일에 대한 추측이라 may have missed입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I ___ my phone in the car.", ["might have left", "might leave", "might be leaving", "might left"], 0, "과거에 두고 내렸을지도 모른다는 추측이라 might have left입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Where's Tom?  B: ___ .", ["He might be in the garden", "He might in the garden", "He might to be in the garden", "He might be garden"], 0, "지금 어디 있는지 추측하므로 might be + 장소입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "likely 의 뜻은?", ["~할 것 같은", "~할 것 같지 않은", "가능성", "예보"], 0, "likely = ~할 것 같은. be likely to do 형태로 씁니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "It's late. We ___ go home.", ["may as well", "may well as", "as well may", "may as better"], 0, "어쩔 수 없는 상황에서 '~하는 편이 낫다'는 may as well입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: ___ use your phone?  B: Sure, go ahead.", ["May I", "May you", "Do I may", "Am I may"], 0, "상대의 허락을 구하는 말이라 May I use your phone?입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: There's no bus.  B: ___ .", ["We might as well walk", "We might as well to walk", "We might walk as well as", "We as well walk"], 0, "버스가 없으니 걷는 편이 낫다는 뜻이라 We might as well walk입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "polite 의 뜻은?", ["예의 바른", "격식 있는", "허락", "진실"], 0, "polite = 예의 바른. It's polite to say thank you처럼 씁니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "It's a secret. You ___ tell anyone.", ["mustn't", "don't have to", "needn't", "haven't to"], 0, "비밀이니 말하면 안 된다는 금지라 mustn't입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "You ___ worry. Everything is fine.", ["needn't", "mustn't", "don't need", "haven't"], 0, "걱정할 필요가 없다는 뜻이라 needn't입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Do I have to book a table?  B: ___ .", ["No, you don't have to", "No, you mustn't", "No, you needn't have", "No, you haven't to"], 0, "예약할 필요가 없다는 뜻이라 don't have to로 받습니다. mustn't는 금지라 뜻이 다릅니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "necessary 의 뜻은?", ["필요한", "의무", "규칙", "늦은"], 0, "necessary = 필요한. It's not necessary는 '필요 없다'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The train ___ arrive soon.", ["should", "should to", "is should", "should be arrive"], 0, "당연히 곧 도착할 것이라는 기대를 should + 동사원형으로 말합니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: I have a headache.  B: ___ .", ["You should get some rest", "You should to get some rest", "You should getting some rest", "You are should get some rest"], 0, "조언은 should + 동사원형입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Is she home yet?  B: ___ .", ["She should be home by now", "She should home by now", "She should being home by now", "She should to be home by now"], 0, "지금쯤 집에 있을 것이라는 기대라 should be home입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "advice 의 뜻은?", ["조언", "약", "의사", "소포"], 0, "advice = 조언(명사). 동사는 advise입니다."),
   ],
  },
 ]

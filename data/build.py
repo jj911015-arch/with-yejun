@@ -16,6 +16,12 @@ data/units/*.py 의 UNIT(또는 UNITS 리스트) 정의를 모아 english-curric
 """
 import json, os, sys, glob, importlib.util
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from exercises import EXERCISES  # 유닛별 Exercises 문장 연습문제 (발음·어휘 문제 대체)
+
+# 이 유닛들은 유닛 파일의 문제 대신 EXERCISES 의 문제만 씁니다 (책 Exercises 그대로).
+REPLACE_ALL_QUESTIONS = {1}
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "english-curriculum.json")
 TOTAL = 142
@@ -80,16 +86,22 @@ def build(allow_missing=False):
     problems = []
     for n in sorted(units):
         u = units[n]
+        # 발음·어휘(goi) 문제는 빼고, 그 자리에 Exercises 문장 연습문제를 넣습니다.
+        base_qs = [q for q in u["questions"] if q[0] != "goi" and "발음" not in q[1]]
+        if n in REPLACE_ALL_QUESTIONS:
+            unit_qs = list(EXERCISES.get(n, []))
+        else:
+            unit_qs = base_qs + list(EXERCISES.get(n, []))
         wid = "u%02dw" % n
         gid = "u%02dg" % n
         qid = "u%02dq" % n
-        nw, ng, nq = len(u["words"]), len(u["grammar"]), len(u["questions"])
+        nw, ng = len(u["words"]), len(u["grammar"])
         if not (6 <= nw <= 12):
             problems.append("unit %d: %d words (6~12)" % (n, nw))
         if not (1 <= ng <= 2):
             problems.append("unit %d: %d grammar (1~2)" % (n, ng))
-        if not (5 <= nq <= 10):
-            problems.append("unit %d: %d questions (5~10)" % (n, nq))
+        if not (5 <= len(unit_qs) <= 10):
+            problems.append("unit %d: %d questions (5~10)" % (n, len(unit_qs)))
         nex = sum(len(g["ex"]) for g in u["grammar"])
         if not (8 <= nex <= 14):
             problems.append("unit %d: %d examples (8~14)" % (n, nex))
@@ -112,8 +124,11 @@ def build(allow_missing=False):
             grammar.append({"id": iid, "key": g["key"], "title": g["title"],
                             "tag": g["tag"], "sum": g["sum"], "ex": exs})
             day_g.append(iid)
-        for i, q in enumerate(u["questions"], 1):
+        # 발음·어휘(goi) 문제는 빼고, 그 자리에 Exercises 문장 연습문제를 넣습니다.
+        for i, q in enumerate(unit_qs, 1):
             kind, sub, target, prompt, opts, ans, exp = q
+            if not sub.startswith("Exercises"):
+                sub = "Exercises %d.%d · %s" % (n, i, sub)
             if target.startswith("g"):
                 tg = {"t": "g", "id": "%s%s" % (gid, target[1:])}
             else:
@@ -126,10 +141,11 @@ def build(allow_missing=False):
                      "words": day_w, "grammar": day_g})
 
     out = {
-        "version": 4,
+        "version": 5,
         "note": ("with예준 그래머 인 유즈 중급(Grammar in Use Intermediate) 전체 142유닛 — "
                  "1일차 Unit 1부터 142일차 Unit 142까지 하루 한 유닛. 유닛마다 책 주제에 맞는 "
-                 "핵심 규칙 2개 · 정독용 예문 8~12개 · 핵심 표현 6~10개 · 연습문제 5~10문항."),
+                 "핵심 규칙 2개 · 정독용 예문 8~12개 · 핵심 표현 6~10개 · "
+                 "Exercises 문장 연습문제 5~10문항(발음기호·뜻 고르기 문제 없음)."),
         "total": len(days),
         "parts": [{"from": a, "to": b, "name": nm} for a, b, nm in PARTS],
         "stages": {

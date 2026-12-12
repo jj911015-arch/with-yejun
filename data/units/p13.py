@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Let me give you ___ advice.", ["a piece of", "a", "an", "many"], 0, "advice는 셀 수 없어서 a piece of advice로 양을 셉니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Can I have a glass ___ water?", ["of", "for", "with", "in"], 0, "a glass of water처럼 단위 + of + 명사 형태입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "셀 수 없는 명사를 바르게 쓴 문장은?", ["She has long hair.", "She has long hairs.", "She has a long hair.", "She has many long hair."], 0, "머리카락 전체를 말할 때는 hair를 셀 수 없이 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "piece 의 뜻은?", ["조각, 한 개", "덩어리", "막대", "잔"], 0, "piece = 조각, 한 개. a piece of advice는 '조언 하나'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He works as ___ engineer.", ["an", "a", "some", "the an"], 0, "engineer는 모음 소리로 시작하므로 an을 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "We waited ___ hour.", ["an", "a", "some", "many"], 0, "hour는 h를 발음하지 않아 모음 소리로 시작하므로 an hour입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: How often do you exercise?  B: ___ .", ["Three times a week", "Three times the week", "Three time a week", "A three times week"], 0, "기간당 횟수는 three times a week로 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "cheap 의 뜻은?", ["싼", "비싼", "아름다운", "시장"], 0, "cheap = 싼. 반대말은 expensive입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ sun rises in the east.", ["The", "A", "An", "Some"], 0, "세상에 하나뿐인 해에는 the를 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Can you turn off ___ light?", ["the", "a", "an", "some"], 0, "방 안의 특정한 불이므로 the light입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Where's the book?  B: ___ .", ["I put it on the table", "I put it on a table over there", "I put it on table", "I put it on some table"], 0, "이미 아는 책과 테이블이므로 the table이 자연스럽습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "moon 의 뜻은?", ["달", "해", "별", "구름"], 0, "moon = 달. the moon처럼 the를 붙여 씁니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I like ___ .", ["music", "a music", "the musics", "musics"], 0, "일반적으로 음악을 좋아한다고 할 때는 the 없이 music입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ are independent animals.", ["Cats", "The cats", "A cats", "Some cats"], 0, "고양이 전체를 총칭하므로 복수 Cats를 the 없이 씁니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Where do you live?  B: Near ___ .", ["the capital", "a capital", "capital", "some capital"], 0, "서울처럼 하나뿐인 수도는 the capital로 가리킵니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "capital 의 뜻은?", ["수도", "이름", "끝", "삶"], 0, "capital = 수도. the capital of Korea는 '한국의 수도'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I go to ___ at eleven.", ["bed", "the bed", "a bed", "beds"], 0, "잠자러 가는 것은 go to bed로 the를 쓰지 않습니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She went ___ early.", ["home", "to home", "the home", "a home"], 0, "go home은 굳어진 표현으로 to나 the를 쓰지 않습니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "본래 목적의 장소를 바르게 쓴 문장은?", ["He's in hospital.", "He's in the hospital building.", "He's in a hospital for visit.", "He's in hospitals."], 0, "환자로 입원 중이라는 뜻은 in hospital로 the 없이 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "patient 의 뜻은?", ["환자", "간호사", "감옥", "교회"], 0, "patient = 환자. 형용사로는 '참을성 있는'이라는 뜻도 있습니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ need care.", ["The old", "Old", "The olds", "An old"], 0, "the + 형용사로 '노인들'을 나타냅니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ get richer.", ["The rich", "Rich", "The riches", "A rich"], 0, "the rich는 '부유한 사람들'이라는 집단입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "집단을 나타내는 the를 바르게 쓴 문장은?", ["The French love good food.", "French love good food.", "The Frenches love good food.", "A French love good food."], 0, "국민 전체는 the + 국민 형용사로 the French입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "people 의 뜻은?", ["사람들", "세대", "시민", "사회"], 0, "people = 사람들. 복수 취급해서 People are waiting처럼 씁니다."),
   ],
  },
 ]

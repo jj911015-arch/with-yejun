@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I suggest ___ early.", ["booking", "to book", "book", "booked"], 0, "suggest 뒤에는 동명사 -ing가 옵니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She suggested ___ at six.", ["meeting", "to meet", "meet", "met"], 0, "suggest + -ing 형태로 '~하자고 제안하다'를 말합니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "suggest를 바르게 쓴 문장은?", ["I suggest taking a taxi.", "I suggest to take a taxi.", "I suggest you to take a taxi.", "I suggest take a taxi."], 0, "suggest 뒤에는 -ing나 that절이 오며, to부정사는 쓰지 않습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "vital 의 뜻은?", ["아주 중요한", "심각한", "필수적인", "전문의"], 0, "vital = 아주 중요한. It's vital that ... 형태로 씁니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "It's time you ___ to bed.", ["went", "go", "going", "will go"], 0, "It's time 뒤에서 '이제 ~할 때'를 말할 때는 과거형 went를 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "It's time ___ a change.", ["for", "to", "of", "at"], 0, "명사 앞에서는 It's time for + 명사 형태로 씁니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: It's almost nine.  B: ___ .", ["We'd better leave now", "We better leaving now", "We had better to leave now", "We'd better left now"], 0, "지금 떠나는 게 좋겠다는 충고라 We'd better leave입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "almost 의 뜻은?", ["거의", "전혀", "항상", "가끔"], 0, "almost = 거의. It's almost midnight는 '거의 자정이에요'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He said he ___ call me.", ["would", "will", "does", "is"], 0, "간접화법에서 will은 would로 바뀝니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Shall we meet at seven?  B: ___ .", ["That would be great", "That will be great tomorrow", "That would great", "That is would great"], 0, "부드럽게 동의하는 말이라 That would be great이 자연스럽습니다."),
    ("bunsho", "가장 공손한 부탁을 고르세요", "g1", "창문을 열어 달라는 부탁 중 가장 공손한 것은?", ["Would you mind opening the window?", "Open the window.", "You open the window.", "The window opens."], 0, "Would you mind -ing는 가장 공손한 부탁 표현입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "mind 의 뜻은?", ["꺼리다", "제안", "소금", "문"], 0, "mind = 꺼리다. Would you mind ...?는 '~해 주시겠어요?'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ to come to dinner?", ["Would you like", "Would you like that", "Do you like", "Are you like"], 0, "상대를 초대하는 말은 Would you like to + 동사원형입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: I'll carry this box.  B: Thanks, but ___ .", ["let me help you", "can I help you", "would you like help", "you help me"], 0, "상대를 돕겠다고 나서는 말이라 let me help you입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: ___ ?  B: Sure. What do you need?", ["Can I ask you a favor", "Can you ask me a favor", "Do I ask you a favor", "Am I ask you a favor"], 0, "부탁을 꺼내는 말은 Can I ask you a favor?입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "guest 의 뜻은?", ["손님", "부탁", "요청", "설탕"], 0, "guest = 손님. We have guests tonight은 '오늘 손님이 있다'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "If I ___ more time, I would travel.", ["had", "have", "will have", "am having"], 0, "현재 사실과 반대되는 가정이라 if절에 과거형 had를 씁니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "What ___ you do if you won the lottery?", ["would", "will", "do", "are"], 0, "가정의 결과는 would + 동사원형입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: I don't feel well.  B: ___ .", ["If I were you, I'd go home", "If I am you, I'll go home", "If I were you, I'll go home", "If I am you, I'd go home"], 0, "충고의 가정은 If I were you, I'd ... 형태로 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "afford 의 뜻은?", ["여유가 있다", "벌다", "저축하다", "상상하다"], 0, "afford = ~할 여유가 있다. can't afford a new car는 '새 차를 살 여유가 없다'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I wish I ___ swim.", ["could", "can", "will", "am"], 0, "지금 할 수 없는 것에 대한 아쉬움이라 I wish I could입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I wish it ___ so cold.", ["weren't", "isn't", "won't be", "not be"], 0, "지금 사실의 반대를 바라므로 I wish it weren't입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Do you know her name?  B: No. ___ .", ["I wish I knew", "I wish I know", "I wish I will know", "I wish I have known"], 0, "지금 모르는 것에 대한 아쉬움이라 I wish I knew입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "sea 의 뜻은?", ["바다", "하늘", "강", "호수"], 0, "sea = 바다. live near the sea는 '바다 근처에 살다'입니다."),
   ],
  },
 ]

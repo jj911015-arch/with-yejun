@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I ___ my hair cut at the salon.", ["got", "get", "did", "made"], 0, "get + 목적어 + 과거분사로 '~을 맡겨서 하다'를 말합니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I cut my hair ___ .", ["myself", "me", "mine", "my"], 0, "직접 했다는 것을 강조할 때는 myself를 붙입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Your hair looks nice.  B: Thanks, ___ .", ["I had it cut yesterday", "I had cut it yesterday", "I cut it by the salon", "I was cut it yesterday"], 0, "미용실에서 맡겨 자른 일이라 I had it cut이 자연스럽습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "roof 의 뜻은?", ["지붕", "손톱", "시력", "이발"], 0, "roof = 지붕. have the roof fixed는 '지붕을 수리하다'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "Tom said he ___ the work.", ["had finished", "has finished", "finishes", "will finish"], 0, "현재완료는 간접화법에서 과거완료 had finished로 옮깁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He ___ me that he was busy.", ["told", "said", "said to", "spoke"], 0, "말을 듣는 사람 me가 있으므로 told를 씁니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: What did she say?  B: ___ .", ["She said that she was leaving", "She said me that she was leaving", "She told that she was leaving", "She said to me that leaving"], 0, "말을 듣는 사람 없이 말할 때는 said that, told는 목적어가 필요합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "explain 의 뜻은?", ["설명하다", "대답하다", "언급하다", "믿다"], 0, "explain = 설명하다. explain something to somebody 형태로 씁니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "He told me ___ down.", ["to sit", "sit", "sitting", "that sit"], 0, "명령을 전할 때는 told somebody to + 동사원형입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "They told us ___ late.", ["not to be", "to not be", "don't be", "not be"], 0, "하지 말라는 명령은 told somebody not to + 동사원형입니다."),
    ("bunsho", "직접화법을 간접화법으로 바르게 바꾼 것을 고르세요", "g1", "\"Where do you live?\" →", ["He asked me where I lived.", "He asked me where did I live.", "He asked me where do I live.", "He asked me where I live?"], 0, "의문사 뒤에 주어 + 동사 순서로 바꾸고 do를 없애며 시제를 과거로 옮깁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "remind 의 뜻은?", ["상기시키다", "속삭이다", "소리치다", "명령하다"], 0, "remind = 상기시키다. remind somebody to do는 '~하라고 일러 주다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Who ___ this letter?", ["wrote", "did write", "does write", "written"], 0, "Who가 주어이므로 do 없이 Who wrote로 묻습니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "What ___ last night?", ["happened", "did happen", "happens", "was happened"], 0, "What이 주어인 의문문이라 What happened로 씁니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: ___ ?  B: Yes, two sugars, please.", ["Do you like coffee", "Are you like coffee", "You like coffee", "Does you like coffee"], 0, "일반동사 like의 의문문은 Do you like ...?입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "on time 의 뜻은?", ["제시간에", "시간이 없어", "때때로", "오랜만에"], 0, "on time = 제시간에. in time은 '때맞춰'라는 뜻으로 조금 다릅니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I don't know what ___ .", ["to do", "do", "doing", "should do it"], 0, "의문사 + to부정사로 '무엇을 할지'를 말합니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "Can you show me how ___ it?", ["to use", "use", "using", "do use"], 0, "how to + 동사원형으로 '어떻게 ~하는지'를 말합니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Excuse me, ___ ?  B: Go straight and turn left.", ["do you know where the bank is", "do you know where is the bank", "you know where the bank is", "do you know where the bank"], 0, "간접의문문은 where the bank is 순서입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "station 의 뜻은?", ["역", "화장실", "방향", "거리"], 0, "station = 역. train station은 '기차역'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I like coffee. — So ___ I.", ["do", "am", "have", "can"], 0, "앞 문장이 일반동사 현재형 like이므로 So do I입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I can't swim. — Neither ___ I.", ["can", "do", "am", "have"], 0, "앞 문장에 조동사 can이 쓰였으므로 Neither can I입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: I'm tired.  B: ___ .", ["So am I", "So do I", "So I am", "Neither am I"], 0, "be동사 am이 쓰였으므로 So am I로 받습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "afraid 의 뜻은?", ["유감이지만", "무서운", "확실한", "기쁜"], 0, "I'm afraid so는 '유감이지만 그래요'입니다. afraid 자체는 '두려워하는'이지만 이 표현에서는 완곡하게 유감을 나타냅니다."),
   ],
  },
 ]

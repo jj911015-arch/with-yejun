@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She spoke slowly ___ everyone could understand.", ["so that", "for", "to", "because of"], 0, "뒤에 주어 + 동사가 있는 절이므로 so that입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "They left early ___ the train.", ["to catch", "for catch", "for catching", "catch"], 0, "목적을 나타내는 to부정사 to catch입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Why did you go out?  B: ___ .", ["For some fresh air", "To some fresh air", "So that some fresh air", "For get some fresh air"], 0, "목적이 명사구이면 For + 명사로 대답합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "purpose 의 뜻은?", ["목적", "이유", "결과", "방법"], 0, "purpose = 목적. What's the purpose of ...?는 '~의 목적이 뭐예요?'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "This book is easy ___ .", ["to read", "reading", "read", "reads"], 0, "형용사 easy 뒤에 to부정사를 써서 '읽기 쉬운'을 만듭니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "It's important ___ on time.", ["to be", "being", "be", "was"], 0, "It's important + to부정사 형태입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: I passed the exam!  B: ___ .", ["I'm glad to hear that", "I'm glad hearing that", "I'm glad hear that", "I'm glad that hear"], 0, "좋은 소식에 대한 기쁨은 I'm glad to hear that입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "glad 의 뜻은?", ["기쁜", "놀란", "이상한", "안전한"], 0, "glad = 기쁜. I'm glad to meet you는 '만나서 반가워요'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I'm interested in ___ Korean history.", ["learning", "learn", "to learn", "learned"], 0, "be interested in + -ing 형태입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I was interested ___ the news.", ["to hear", "hearing", "hear", "heard"], 0, "interested to hear는 '듣고 흥미로웠다'라는 뜻입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Thank you for ___ .  B: You're welcome.", ["coming", "come", "to come", "came"], 0, "Thank you for 뒤에는 -ing가 옵니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "nervous 의 뜻은?", ["긴장한", "자랑스러운", "신이 난", "예의 바른"], 0, "nervous = 긴장한. be nervous about -ing는 '~에 긴장하다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "She heard someone ___ her name.", ["call", "called", "calling for", "to call"], 0, "hear + 목적어 + 동사원형으로 '부르는 소리를 들었다'를 말합니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I heard the dog ___ .", ["barking", "bark to", "barked", "to bark"], 0, "진행 중인 소리는 hear + 목적어 + -ing입니다."),
    ("bunsho", "두 문장의 차이를 바르게 설명한 것을 고르세요", "g1", "I saw him leave. 와 I saw him leaving. 의 차이는?", ["전자는 떠나는 전체 모습, 후자는 떠나고 있는 중간 모습", "전자는 중간 모습, 후자는 전체 모습", "둘 다 같은 뜻", "전자는 듣고 후자는 봄"], 0, "동사원형은 처음부터 끝까지, -ing는 진행 중인 장면을 봤다는 뜻입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "sing 의 뜻은?", ["노래하다", "짖다", "건너다", "지나가다"], 0, "sing = 노래하다. 과거형은 sang, 과거분사는 sung입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "___ by the news, she said nothing.", ["Shocked", "Shocking", "Shock", "To shock"], 0, "그녀가 충격을 받은 쪽이므로 과거분사 Shocked입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "___ finished work, we went out.", ["Having", "Have", "Had", "Being"], 0, "'일을 끝낸 뒤에'라는 뜻은 Having + 과거분사입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "분사구문을 바르게 쓴 문장은?", ["Written in 1990, the book is still popular.", "Writing in 1990, the book is still popular.", "Write in 1990, the book is still popular.", "To written in 1990, the book is still popular."], 0, "책이 쓰인 대상이므로 과거분사 Written이 맞습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "carefully 의 뜻은?", ["조심스럽게", "빠르게", "갑자기", "조용히"], 0, "carefully = 조심스럽게. careful의 부사형입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "She has two ___ .", ["brothers", "brother", "a brother", "brother's"], 0, "two 뒤에는 복수형 brothers가 옵니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He bought new ___ .", ["furniture", "furnitures", "a furniture", "furniture's"], 0, "furniture는 셀 수 없는 명사라 복수형을 쓰지 않습니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "셀 수 없는 명사를 바르게 쓴 문장은?", ["She gave me some advice.", "She gave me an advice.", "She gave me two advices.", "She gave me many advice."], 0, "advice는 셀 수 없어서 some advice로 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "information 의 뜻은?", ["정보", "가구", "숙제", "짐"], 0, "information = 정보. 셀 수 없는 명사라 informations라고 쓰지 않습니다."),
   ],
  },
 ]

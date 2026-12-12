@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ the rain, we went out.", ["In spite of", "Although", "Though", "Even though"], 0, "명사 the rain 앞에는 in spite of를 씁니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "Despite ___ tired, she kept working.", ["being", "be", "she was", "was"], 0, "despite 뒤에는 명사나 -ing가 오므로 being tired입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "양보 표현을 바르게 쓴 문장은?", ["Despite the noise, I fell asleep.", "Despite the noise was loud, I fell asleep.", "Despite of the noise, I fell asleep.", "Although the noise, I fell asleep."], 0, "despite + 명사 형태입니다. despite of는 쓰지 않습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "despite 의 뜻은?", ["~에도 불구하고", "~때문에", "~하는 동안", "~하지 않으면"], 0, "despite = ~에도 불구하고. 뒤에 명사나 -ing가 옵니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ it rains, we'll stay inside.", ["If", "In case", "Unless", "Even if"], 0, "조건을 나타내는 말이라 If입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I'll take my phone ___ I'm late.", ["in case", "if", "unless", "although"], 0, "늦을 경우에 '대비해' 챙기는 것이므로 in case입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Should I bring a charger?  B: Yes, ___ .", ["bring one in case your phone dies", "bring one in case your phone will die", "bring one if your phone dies", "bring one unless your phone dies"], 0, "휴대폰이 꺼질 경우에 대비한다는 뜻이라 in case + 현재시제입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "emergency 의 뜻은?", ["비상", "영수증", "여분", "충전기"], 0, "emergency = 비상. in an emergency는 '비상시에'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "You can stay ___ you like.", ["as long as", "unless", "in case", "although"], 0, "'~하는 한'이라는 조건은 as long as입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "You can borrow it ___ you return it.", ["provided", "unless", "although", "in case"], 0, "'~라는 조건이면'은 provided입니다."),
    ("bunsho", "두 문장의 뜻이 같은 것을 고르세요", "g1", "We'll go unless it rains. 와 같은 뜻은?", ["We'll go if it doesn't rain.", "We'll go if it rains.", "We'll go in case it rains.", "We'll go although it rains."], 0, "unless는 if not과 같은 뜻입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "admission 의 뜻은?", ["입장", "회원권", "조건", "요건"], 0, "admission = 입장. Admission is free는 '입장이 무료'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ I was hungry, I made a sandwich.", ["As", "Although", "Unless", "In case"], 0, "이유를 나타내는 as입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ you know, the meeting is on Friday.", ["As", "Like", "Unless", "Despite"], 0, "As you know는 '알다시피'라는 굳어진 표현입니다."),
    ("bunsho", "as의 뜻을 바르게 설명한 것을 고르세요", "g1", "As I was leaving, he called my name. 에서 as의 뜻은?", ["~할 때", "~때문에", "~에도 불구하고", "~하는 한"], 0, "떠나려는 때와 이름을 부른 일이 동시이므로 '~할 때'입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "stroll 의 뜻은?", ["거닐다", "다가가다", "돌다", "웃다"], 0, "stroll = 거닐다, 산책하다. stroll along the river는 '강을 따라 거닐다'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ I said, the meeting is at three.", ["As", "Like", "As if", "Such as"], 0, "뒤에 절이 오는 '~한 대로'는 as입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "It tastes ___ chicken.", ["like", "as", "as if", "such"], 0, "명사 chicken 앞에서 '~맛이 나다'는 taste like입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "as와 like를 바르게 쓴 문장은?", ["You should do as I say.", "You should do like I say.", "You should do as I saying.", "You should do like I said you."], 0, "뒤에 절이 오면 as를 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "behave 의 뜻은?", ["행동하다", "닮다", "말하다", "비교하다"], 0, "behave = 행동하다. behave like a child는 '아이처럼 행동하다'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "It looks ___ rain.", ["like", "as if", "as", "as though"], 0, "명사 rain 앞에는 look like를 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "It sounds ___ a good idea.", ["like", "as", "as if", "as though"], 0, "명사구 a good idea 앞에는 like입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Why is she so pale?  B: ___ .", ["She looks as if she had seen a ghost", "She looks as if she saw a ghost tomorrow", "She looks like she seen a ghost", "She looks as she had seen a ghost"], 0, "as if + 과거완료로 강한 상상을 나타냅니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "ghost 의 뜻은?", ["유령", "표정", "목소리", "어조"], 0, "ghost = 유령. look as if you've seen a ghost는 '유령이라도 본 것처럼 보이다'입니다."),
   ],
  },
 ]

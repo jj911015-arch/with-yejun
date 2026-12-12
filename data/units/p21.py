@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I read a book ___ she was cooking.", ["while", "during", "for", "since"], 0, "뒤에 절이 오므로 while을 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Don't talk ___ you're eating.", ["while", "during", "for", "by"], 0, "주어 + 동사 절이 오므로 while입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "for/during/while을 바르게 쓴 문장은?", ["There was a lot of noise during the night.", "There was a lot of noise while the night.", "There was a lot of noise during three hours.", "There was a lot of noise for the night."], 0, "기간을 나타내는 명사 the night 앞에는 during입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "awake 의 뜻은?", ["깨어 있는", "잠든", "피곤한", "졸린"], 0, "awake = 깨어 있는. be awake는 '깨어 있다'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ we arrived, the film had started.", ["By the time", "Until", "During", "While"], 0, "'~했을 때쯤'은 By the time입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "By the time we arrived, the film ___ .", ["had started", "has started", "starts", "will start"], 0, "과거의 한 시점까지 이미 시작한 일이라 과거완료 had started입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: When is the report due?  B: ___ .", ["It must be finished by Friday", "It must be finished until Friday", "It must finish during Friday", "It must finish for Friday"], 0, "완료 시점은 by Friday로 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "postpone 의 뜻은?", ["연기하다", "취소하다", "배달하다", "마감하다"], 0, "postpone = 연기하다. postpone A until B는 'A를 B로 미루다'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "I was born ___ 1991.", ["in", "on", "at", "by"], 0, "년도 앞에는 in입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He works ___ night.", ["at", "in", "on", "by"], 0, "밤에는 at night이라고 합니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "시간 전치사를 바르게 쓴 문장은?", ["I get up early in the morning.", "I get up early on the morning.", "I get up early at the morning.", "I get up early by the morning."], 0, "아침에는 in the morning을 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "noon 의 뜻은?", ["정오", "자정", "새벽", "저녁"], 0, "noon = 정오. at noon은 '정오에'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "There's a shop ___ the end of the street.", ["at", "in", "on", "by"], 0, "거리 끝부분이라는 뜻이라 at the end of입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ the end, we decided to stay.", ["In", "At", "On", "By"], 0, "'결국'이라는 뜻은 In the end입니다."),
    ("bunsho", "두 표현의 차이를 바르게 설명한 것을 고르세요", "g1", "on time과 in time의 차이는?", ["on time은 정시에, in time은 늦지 않게 때맞춰", "둘 다 정시에", "on time은 늦게, in time은 일찍", "둘 다 늦게"], 0, "on time은 정해진 시각, in time은 늦지 않게입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "punctual 의 뜻은?", ["시간을 잘 지키는", "늦는", "마지막의", "공연의"], 0, "punctual = 시간을 잘 지키는. be punctual은 '시간을 지키다'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "She's ___ the bus stop.", ["at", "in", "on", "by"], 0, "지점으로서의 정류장에는 at을 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "There's a chair ___ the corner of the room.", ["in", "on", "at", "by"], 0, "방 안 구석은 in the corner입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "위치 전치사를 바르게 쓴 문장은?", ["The shop is on the corner.", "The shop is in the corner of the street outside.", "The shop is at the inside corner.", "The shop is by the corner on."], 0, "거리 모퉁이는 on the corner로 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "drawer 의 뜻은?", ["서랍", "찬장", "선반", "상자"], 0, "drawer = 서랍. in the drawer는 '서랍 안에'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I live ___ the third floor.", ["on", "in", "at", "by"], 0, "층 앞에는 on입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He's ___ the train now.", ["on", "in", "at", "by"], 0, "타고 있는 교통수단에는 on을 씁니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "장소 전치사를 바르게 쓴 문장은?", ["We swam in the sea.", "We swam on the sea.", "We swam at the sea.", "We swam by sea the."], 0, "바다 안에서 수영하는 것이므로 in the sea입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "coast 의 뜻은?", ["해안", "항구", "지하", "층"], 0, "coast = 해안. on the coast는 '해안에'입니다."),
   ],
  },
 ]

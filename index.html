@@ -954,6 +954,22 @@ input[type="number"].field-num:focus{outline:2px solid #BFDBFE;outline-offset:1p
 .ds-quizfoot{display:flex;align-items:center;gap:8px;margin-top:11px}
 .ds-quizfoot .btn{flex:1}
 .ds-score{font-size:10.5px;color:var(--ink-3);margin-top:7px}
+/* Exercises 연습 목록 */
+.ex-intro{font-size:11.5px;color:var(--ink-2);line-height:1.65;margin:2px 2px 8px}
+.ex-intro b{color:var(--accent);font-weight:800}
+.ex-list{display:flex;flex-direction:column;gap:7px}
+.ex-item{background:var(--surface-2);border:1px solid #EEF0F2;border-radius:11px;padding:9px 11px}
+.ex-item summary{list-style:none;cursor:pointer;display:flex;align-items:flex-start;gap:8px}
+.ex-item summary::-webkit-details-marker{display:none}
+.ex-no{flex:none;min-width:30px;height:22px;padding:0 6px;border-radius:7px;background:var(--primary-soft);color:var(--primary);font-size:10.5px;font-weight:800;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+.ex-q{flex:1;min-width:0;font-size:13px;font-weight:600;line-height:1.5;overflow-wrap:anywhere}
+.ex-item[open] .ex-q{color:var(--ink)}
+.ex-body{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line)}
+.ex-ans{font-size:12.5px;font-weight:800;color:var(--ok)}
+.ex-ans b{font-size:10.5px;color:var(--ink-3);font-weight:700;margin-right:6px}
+.ex-sub{font-size:10.5px;color:var(--ink-3);margin-top:5px;line-height:1.5}
+.ex-exp{font-size:11.5px;color:var(--ink-2);line-height:1.65;margin-top:5px;word-break:keep-all;overflow-wrap:anywhere}
+.ex-actions{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
 .ds-empty{font-size:12px;color:var(--ink-2);line-height:1.7}
 .ds-load{margin-top:8px;display:flex;gap:8px;align-items:center}
 .ds-load .btn{flex:1}
@@ -1021,6 +1037,7 @@ input[type="number"].field-num:focus{outline:2px solid #BFDBFE;outline-offset:1p
     <section class="view" id="view-studytoday" aria-label="오늘의 학습"></section>
     <section class="view" id="view-n3" aria-label="그래머 인 유즈 로드맵"></section>
     <section class="view" id="view-pron" aria-label="발음과 말하기 템플릿"></section>
+    <section class="view" id="view-exercises" aria-label="Exercises 연습"></section>
     <section class="view" id="view-words" aria-label="단어와 표현"></section>
     <section class="view" id="view-gram" aria-label="패턴과 실전 표현"></section>
     <section class="view" id="view-review" aria-label="복습"></section>
@@ -1351,7 +1368,7 @@ const DIARY_TEMPLATES = [
 ];
 
 const CHECK_ITEMS = [
-  {key:'pron',  label:'발음 워밍업',        hint:'연음·강세 5문제', icon:'A'},
+  {key:'exercises', label:'Exercises 연습', hint:'유닛 연습문제', icon:'✎'},
   {key:'words', label:'오늘의 단어 5개',    hint:'핵심 어휘 퀴즈',   icon:'W'},
   {key:'talk',  label:'말하기 1문장',       hint:'소리 내어 말해보기', icon:'S'}
 ];
@@ -1368,7 +1385,7 @@ const ROUTINE_DEFAULT_ITEMS = [
 ];
 /* 영어 공부 플랜의 '평일 퇴근 후 루틴'을 한 번에 더할 수 있는 프리셋 */
 const ROUTINE_EN_ITEMS = [
-  { id:'en-pron', label:'발음·연음 5분', icon:'🔊' },
+  { id:'en-pron', label:'Exercises 연습 5분', icon:'✏️' },
   { id:'en-voca', label:'핵심 표현 12개 소리 내어 읽기', icon:'📚' },
   { id:'en-speak', label:'유닛 예문 정독 + 문제풀이', icon:'📝' }
 ];
@@ -1431,7 +1448,7 @@ function rubyHTML(text) {
 const KEY = 'demo-yejun-english-v1';
 /* english-curriculum.json 구성 버전 — 값이 바뀌면 오늘의 학습 일차를 1일차부터 다시 셉니다.
    (그래머 인 유즈 개편처럼 유닛·표현 id가 전부 바뀔 때 지난 일차 기록이 섞이지 않게) */
-const DAILY_CURR_VER = 4;
+const DAILY_CURR_VER = 5;
 function defaultState() {
   return {
     v: 1,
@@ -1938,24 +1955,12 @@ function buildWordQuestions(list, count, mode, distPool) {
     return out;
   };
   return picked.map(w => {
-    let m = mode === 'mix' || !mode ? (Math.random() < 0.5 ? 'meaning' : 'reading') : mode;
-    if (m === 'reading' && !w.ipa) m = 'meaning';
-    if (m === 'reading') {
-      const options = shuffle([w.ipa].concat(distractor(w, 'ipa')));
-      return {
-        type: 'word', id: w.id, main: w.en,
-        mainHTML: esc(w.en), sub: '발음기호를 고르세요',
-        speak: w.en, options: options, answer: options.indexOf(w.ipa),
-        explain: '<b>' + esc(w.en) + '</b> = <b>' + esc(w.ipa) + '</b> · ' + esc(w.ko),
-        optClass: 'ipa'
-      };
-    }
     const options = shuffle([w.ko].concat(distractor(w, 'ko')));
     return {
       type: 'word', id: w.id, main: w.en,
       mainHTML: esc(w.en), sub: '뜻을 고르세요',
       speak: w.en, options: options, answer: options.indexOf(w.ko),
-      explain: '<b>' + esc(w.en) + '</b> ' + esc(w.ipa) + ' · ' + esc(w.ko)
+      explain: '<b>' + esc(w.en) + '</b> · ' + esc(w.ko)
     };
   });
 }
@@ -2263,7 +2268,7 @@ let currLoading = false;
 function loadCurriculum() {
   if (CURR || currLoading) return;
   currLoading = true;
-  fetch('./english-curriculum.json?v=4', { cache: 'no-store' })
+  fetch('./english-curriculum.json?v=5', { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (j) {
       if (!j || !j.stages || !j.stages.main) throw new Error('bad');
@@ -2393,7 +2398,8 @@ function dailyJumpUnit(n) {
   }
   save();
   dailyQuizCache = { key: '', list: null };
-  renderStudyToday();
+  if (currentTab === 'exercises') renderExercises();
+  else renderStudyToday();
   try { window.scrollTo(0, 0); } catch (e) {}
   toast('Unit ' + u + ' 학습으로 이동했어요');
 }
@@ -2508,40 +2514,8 @@ function dailyPick4(correct, cands, seed) {
   const list = dailyShuffle([correct].concat(out), seed + '#m');
   return { options: list, answer: list.indexOf(correct) };
 }
-/* 단어 하나 → 발음기호·뜻·영어로 문항 (보기·오답도 배운 범위 안에서만) */
-function dailyWordQuestions(w, pool, seed) {
-  const items = [];
-  if (!w) return items;
-  const near = function (list) {
-    const same = list.filter(function (x) { return x && x.cat && x.cat === w.cat; });
-    const rest = list.filter(function (x) { return !(x && x.cat && x.cat === w.cat); });
-    return dailyShuffle(same, seed + '#c1').concat(dailyShuffle(rest, seed + '#c2'));
-  };
-  const others = function (f) {
-    return near((pool || []).filter(function (x) { return x && x.id !== w.id && f(x); }));
-  };
-  if (w.ipa) {
-    const o = dailyPick4(w.ipa, others(function (x) { return x.ipa && x.ipa !== w.ipa; }).map(function (x) { return x.ipa; }), seed + '#r');
-    if (o) items.push({
-      id: 'w-' + w.id + '-r', kind: 'moji', sub: '발음 — 발음기호 고르기',
-      target: { t: 'w', id: w.id }, prompt: w.en + ' 의 발음기호는?',
-      options: o.options, answer: o.answer, exp: w.en + ' = ' + w.ipa + ' — ' + w.ko
-    });
-  }
-  const o2 = dailyPick4(w.ko, others(function (x) { return x.ko && x.ko !== w.ko; }).map(function (x) { return x.ko; }), seed + '#k');
-  if (o2) items.push({
-    id: 'w-' + w.id + '-k', kind: 'goi', sub: '어휘 — 뜻 고르기',
-    target: { t: 'w', id: w.id }, prompt: '"' + w.en + '" 의 뜻은?',
-    options: o2.options, answer: o2.answer, exp: w.en + ' = ' + w.ko
-  });
-  const o3 = dailyPick4(w.en, others(function (x) { return x.en && x.en !== w.en; }).map(function (x) { return x.en; }), seed + '#j');
-  if (o3) items.push({
-    id: 'w-' + w.id + '-j', kind: 'goi', sub: '어휘 — 영어로 고르기',
-    target: { t: 'w', id: w.id }, prompt: '"' + w.ko + '" 을(를) 영어로?',
-    options: o3.options, answer: o3.answer, exp: w.ko + ' = ' + w.en + ' (' + w.ipa + ')'
-  });
-  return items;
-}
+/* 오늘의 Exercises 문제 — 발음기호·뜻 고르기 문제는 내지 않습니다.
+   커리큘럼의 그 유닛 Exercises 문항을 먼저 내고, 모자라면 이전 유닛 Exercises로 복습을 채웁니다. */
 /* 최근 복습 범위 — 142유닛 전체를 매번 훑지 않도록 최근 14유닛만 복습에 넣습니다. */
 function dailyScopeRecent(c, n, back) {
   const ds = (c && c.days) || [];
@@ -2586,80 +2560,44 @@ function dailySpread(pool, count, seed) {
   return out;
 }
 let dailyQuizCache = { key: '', list: null };
-/* 오늘의 10문제 — 1일차는 그 날 배운 표현 12개·규칙 2개만,
-   2일차부터는 새로 배운 것 위주 + 이전 누적 범위 복습. */
+/* Exercises 문항 번호 — 문제 id "u05q03"의 마지막 두 자리 */
+function dailyExerciseNo(q) {
+  const m = /q(\d+)$/.exec(String((q && q.id) || ''));
+  return m ? Number(m[1]) : 0;
+}
+/* 오늘의 10문제 — 그 유닛의 Exercises 문항을 먼저(앞에) 내고,
+   모자라면 최근 14유닛 Exercises에서 골고루 복습을 채웁니다. */
 function dailyQuestions(c, sid, n) {
   const key = sid + '#' + n + '#' + dailyK();
   if (dailyQuizCache.key === key && dailyQuizCache.list) return dailyQuizCache.list;
-  const daySet = dailyDayEntry(c, n);
+  const all = (c && c.questions) || [];
+  const own = dailyShuffle(all.filter(function (q) { return q.day === n; }), key + '#own').slice(0, 10);
+  const out = own.map(function (q) { return Object.assign({}, q); });
+  const need = Math.max(0, 10 - out.length);
+  if (need) {
+    const recent = all.filter(function (q) { return q.day < n && q.day >= n - 14; });
+    const older = all.filter(function (q) { return q.day < n && q.day < n - 14; });
+    const pool = dailyShuffle(recent, key + '#rv1').concat(dailyShuffle(older, key + '#rv2'));
+    dailySpread(pool, need, key + '#rv').forEach(function (q) {
+      const copy = Object.assign({}, q);
+      copy.review = true;
+      out.push(copy);
+    });
+  }
   const wmap = dailyWordMap(c);
   const gmap = dailyGrammarMap(c);
-  const scope = dailyScope(c, n);
-  const prev = dailyScopeRecent(c, n - 1, 14);
-  const scopeWords = scope.words.map(function (id) { return wmap[id]; }).filter(Boolean);
-  const prevWords = prev.words.map(function (id) { return wmap[id]; }).filter(Boolean);
-  const seed = key;
-
-  const wDay = {}, gDay = {};
-  ((c && c.days) || []).forEach(function (d) {
-    (d.words || []).forEach(function (id) { if (!wDay[id]) wDay[id] = d.day; });
-    (d.grammar || []).forEach(function (id) { if (!gDay[id]) gDay[id] = d.day; });
-  });
-
-  const newWQ = [];
-  (daySet.words || []).forEach(function (id) {
-    const w = wmap[id];
-    dailyWordQuestions(w, scopeWords, seed + ':' + id).forEach(function (q) { q.day = n; newWQ.push(q); });
-  });
-  const newGQ = dailyGrammarQuestions(c, daySet.grammar, seed + ':g', n).map(function (q) { q.day = n; return q; });
-
-  const revWQ = [];
-  prevWords.forEach(function (w) {
-    dailyWordQuestions(w, prevWords, seed + 'r:' + w.id).forEach(function (q) {
-      q.review = true; q.day = wDay[w.id] || 0; revWQ.push(q);
-    });
-  });
-  const revGQ = dailyGrammarQuestions(c, prev.grammar, seed + 'rg', n).map(function (q) {
-    const copy = Object.assign({}, q);
-    copy.review = true; copy.ready = q.day || 0; copy.day = gDay[q.target.id] || 0;
-    return copy;
-  });
-
-  const newPlan = n <= 1 ? { moji: 2, goi: 3, bunpo: 3, bunsho: 2 } : { moji: 2, goi: 2, bunpo: 2, bunsho: 1 };
-  const revPlan = n <= 1 ? { moji: 0, goi: 0, bunpo: 0, bunsho: 0 } : { moji: 0, goi: 1, bunpo: 1, bunsho: 1 };
-  const order = ['moji', 'goi', 'bunpo', 'bunsho'];
-  const used = {};
-  const take = function (pool, kind, count, tag) {
-    if (count <= 0) return [];
-    const src = pool.filter(function (q) { return q.kind === kind && !used[q.id]; });
-    const picked = dailySpread(src, count, seed + tag + kind);
-    picked.forEach(function (q) { used[q.id] = true; });
-    return picked;
-  };
-  const newPool = newWQ.concat(newGQ);
-  const revPool = revWQ.concat(revGQ);
-  const list = [];
-  order.forEach(function (kind) {
-    const picked = take(newPool, kind, newPlan[kind], 'n');
-    list.push.apply(list, picked);
-  });
-  order.forEach(function (kind) {
-    const picked = take(revPool, kind, revPlan[kind], 'rv');
-    list.push.apply(list, picked);
-  });
-  /* 모자라면 있는 것에서 채워 항상 10문제 */
-  if (list.length < 10) {
-    const rest = dailyShuffle(newPool.filter(function (q) { return !used[q.id]; }), seed + '#fill');
-    for (let i = 0; i < rest.length && list.length < 10; i++) { used[rest[i].id] = true; list.push(rest[i]); }
-  }
-  list.forEach(function (q) {
+  out.forEach(function (q) {
     const isW = q.target && q.target.t === 'w';
+    const unit = q.day || 0;
+    const no = dailyExerciseNo(q);
+    const found = /Exercises\s+(\d+\.\d+)/.exec(String(q.sub || ''));
+    const ex = found ? 'Exercises ' + found[1] : 'Exercises ' + unit + (no ? '.' + no : '');
     const label = isW
       ? (wmap[q.target.id] ? wmap[q.target.id].en : '')
       : (gmap[q.target.id] ? gmap[q.target.id].key : '');
-    q.srcLabel = (q.review ? '복습 · ' : '') + (q.day ? 'Unit ' + q.day + ' ' : '') + (isW ? '표현 ' : '규칙 ') + label;
+    q.exLabel = ex;
+    q.srcLabel = (q.review ? '복습 · ' : '') + 'Unit ' + unit + ' · ' + ex + (label ? ' · ' + label : '');
   });
-  const out = list.slice(0, 10);
   dailyQuizCache = { key: key, list: out };
   return out;
 }
@@ -2709,7 +2647,6 @@ function dailyQuizItems(set) {
     const answer = sh.findIndex(function (p) { return p.ok; });
     return {
       type: 'daily', id: q.id, main: q.prompt, mainHTML: esc(q.prompt), promptClass: 'small',
-      ipa: q.ipa || '',
       sub: q.sub, options: options, answer: Math.max(0, answer),
       explain: (q.exp || '') + ' → 정답: <b>' + esc(q.options[q.answer] || '') + '</b>' +
         (q.srcLabel ? '<br><span class="q-src">출처: ' + esc(q.srcLabel) + '</span>' : ''),
@@ -2724,7 +2661,7 @@ function startDailyQuiz() {
   if (!set) { toast('문제를 아직 불러오지 못했어요'); return; }
   const byQuizDone = dailyBy(set.stage, false).quizDone;
   startQuiz({
-    title: (dailyIsToday() ? '오늘의 맞춤 문제 · ' : '이 날의 맞춤 문제 · ') + 'Unit ' + set.n + (byQuizDone ? ' (다시 풀기)' : ''),
+    title: (dailyIsToday() ? 'Exercises 10문제 · ' : '이 날의 Exercises 10문제 · ') + 'Unit ' + set.n + (byQuizDone ? ' (다시 풀기)' : ''),
     items: dailyQuizItems(set),
     onDone: function () {
       const ok = Q.ok;
@@ -2734,11 +2671,35 @@ function startDailyQuiz() {
       n3AutoFromDaily();
       const g = dailyGoalState();
       if (g && g.all) { dailyMarkDone(); markStudy('daily'); }
-      else if (currentTab === 'studytoday') renderStudyToday();
+      else if (currentTab === 'studytoday' || currentTab === 'exercises') renderCurrent();
       else if (currentTab === 'home') renderHome();
       toast((dailyIsToday() ? '오늘의 ' : '이 날의 ') + set.quiz.length + '문제 완료 · 틀린 문제는 복습 탭에 쌓였어요');
     }
   });
+}
+/* ── Exercises 연습 — 그 유닛의 Exercises 문제만 풀기 ───────────────────
+   mode 'unit'  : 이 유닛 Exercises만 (진도 체크는 그대로, 연습만)
+   mode 'daily' : 이 유닛 Exercises + 이전 유닛 복습 10문항 (오늘의 학습 진도에 기록) */
+function startExerciseQuiz(mode, mark) {
+  const set = dailySet();
+  if (!set) { toast('문제를 아직 불러오지 못했어요'); return; }
+  const unit = set.n;
+  const unitList = set.quiz.filter(function (q) { return q.day === unit; });
+  const list = mode === 'unit' ? unitList : set.quiz;
+  if (!list.length) { toast('이 유닛 Exercises 문제가 없어요'); return; }
+  if (mode === 'unit') {
+    startQuiz({
+      title: 'Unit ' + unit + ' Exercises · ' + list.length + '문항',
+      items: dailyQuizItems({ stage: set.stage, quiz: list, n: unit }),
+      onDone: function () {
+        if (mark) markStudy(mark);
+        if (currentTab === 'exercises') renderExercises();
+        toast('Unit ' + unit + ' Exercises ' + list.length + '문항 완료 · 틀린 문제는 복습 탭에 쌓였어요');
+      }
+    });
+    return;
+  }
+  startDailyQuiz();
 }
 function toggleDailyWord(id) {
   const g = dailyGoalState();
@@ -2833,7 +2794,7 @@ function dailyHomeHTML() {
   return '<button class="hm-ds" data-goto="studytoday" aria-label="오늘의 학습 열기">' +
     '<span class="r"><b>📖 오늘의 학습 · Unit ' + g.set.n + ' / ' + (g.set.dayTotal || UNIT_TOTAL) + '</b><span>' + g.pct + '%</span></span>' +
     '<span class="ds-bar"><i class="' + (g.all ? 'full' : '') + '" style="width:' + g.pct + '%"></i></span>' +
-    '<span class="g"><span>표현 ' + g.words + '/' + g.set.words.length + '</span><span>규칙 ' + g.gram + '/' + g.set.grammar.length + '</span><span>문제 ' + g.quiz + '/' + g.quizTotal + '</span></span>' +
+    '<span class="g"><span>표현 ' + g.words + '/' + g.set.words.length + '</span><span>규칙 ' + g.gram + '/' + g.set.grammar.length + '</span><span>Exercises ' + g.quiz + '/' + g.quizTotal + '</span></span>' +
   '</button>';
 }
 /* 홈 대시보드의 📘 로드맵 오늘 진행률 한 줄 */
@@ -2879,8 +2840,7 @@ function dailyStudyHTML() {
     return '<div class="ds-w' + (on ? ' done' : '') + '">' +
       '<button class="ds-wcheck" data-dw="' + esc(w.id) + '" aria-pressed="' + on + '" aria-label="' + esc(w.en) + ' 학습 확인">' + (on ? '✓' : '') + '</button>' +
       '<div class="ds-wbody">' +
-        '<div class="ds-wtop"><span class="ds-wjp">' + esc(w.en) + '</span>' +
-          '<span class="ds-wipa">' + esc(w.ipa) + '</span></div>' +
+        '<div class="ds-wtop"><span class="ds-wjp">' + esc(w.en) + '</span></div>' +
         '<div class="ds-wko">' + esc(w.ko) + '</div>' +
         '<div class="ds-wex">' + esc(w.ex) + ' <span style="opacity:.85">' + esc(w.exKo) + '</span></div>' +
       '</div>' +
@@ -2947,13 +2907,13 @@ function dailyStudyHTML() {
       '<div class="ds-goals">' +
         '<span class="ds-goal' + (g.wordsAll ? ' on' : '') + '">표현 <b>' + g.words + '</b>/' + set.words.length + '</span>' +
         '<span class="ds-goal' + (g.gramAll ? ' on' : '') + '">규칙 <b>' + g.gram + '</b>/' + set.grammar.length + '</span>' +
-        '<span class="ds-goal' + (g.quizAll ? ' on' : '') + '">문제 <b>' + g.quiz + '</b>/' + g.quizTotal + '</span>' +
+        '<span class="ds-goal' + (g.quizAll ? ' on' : '') + '">Exercises <b>' + g.quiz + '</b>/' + g.quizTotal + '</span>' +
       '</div>' +
       '<p class="ds-note">여기서 목표를 채우면 <b>📘 그래머 인 유즈 로드맵</b>의 ' + (dayIsToday ? '오늘' : '그날') + ' 체크가 자동으로 채워져요. 한 줄 일기도 저장하면 로드맵 체크가 함께 채워져요.' +
         (routineStudyItems().length ? ' 오늘의 학습을 목표까지 끝내면 <b>루틴의 영어 공부</b> 항목도 함께 체크돼요.' : '') + '</p>' +
     '</div>' +
 
-    '<div class="ds-sec"><span class="no">1</span><h2>' + dayWord + ' 핵심 표현</h2>' +
+    '<div class="ds-sec"><span class="no">1</span><h2>' + dayWord + ' 표현·예문</h2>' +
       '<span class="cnt' + (g.wordsAll ? ' done' : '') + '">' + g.words + ' / ' + set.words.length + '</span></div>' +
     '<div class="card tight"><div class="ds-words">' + wordRows + '</div>' +
       '<button class="ds-more" data-dwall="1">' + (g.wordsAll ? '표현 체크 모두 풀기' : set.words.length + '개 모두 확인했어요') + '</button>' +
@@ -2963,17 +2923,17 @@ function dailyStudyHTML() {
       '<span class="cnt' + (g.gramAll ? ' done' : '') + '">' + g.gram + ' / ' + set.grammar.length + '</span></div>' +
     '<div class="card tight">' + gramCards + '</div>' +
 
-    '<div class="ds-sec"><span class="no">3</span><h2>' + dayWord + ' 연습문제</h2>' +
+    '<div class="ds-sec"><span class="no">3</span><h2>Exercises 연습</h2>' +
       '<span class="cnt' + (g.quizAll ? ' done' : '') + '">' + g.quiz + ' / ' + g.quizTotal + '</span></div>' +
     '<div class="card">' +
-      '<div class="ds-scope">누적 <b>' + set.scope.days + '유닛</b>까지 · 배운 표현 <b>' + set.scope.words +
-        '개</b> · 규칙 <b>' + set.scope.grammar + '개</b>에서 출제' +
-        '<span>' + (set.n > 1
-          ? dayWord + ' 새 표현 ' + set.words.length + '개 · 규칙 ' + set.grammar.length + '개 위주 + 이전 복습 ' + reviewMix + '문제'
-          : '아직 배우지 않은 표현·규칙은 나오지 않아요') + '</span></div>' +
+      '<div class="ds-scope">이 유닛 <b>Exercises ' + set.quiz.length + '문항</b>을 먼저 풀고, 모자라면 최근 유닛 복습으로 채워요' +
+        '<span>' + (reviewMix
+          ? 'Unit ' + set.n + ' 문제 ' + (set.quiz.length - reviewMix) + '개 + 이전 유닛 복습 ' + reviewMix + '개'
+          : 'Unit ' + set.n + ' Exercises ' + set.quiz.length + '문항') + '</span></div>' +
       '<div class="ds-quizbar"><span class="ds-bar"><i class="' + (g.quizAll ? 'full' : '') + '" style="width:' + (g.quiz / g.quizTotal * 100) + '%"></i></span>' +
         '<b>' + g.quiz + '/' + g.quizTotal + '</b></div>' +
-      '<div class="ds-quizfoot"><button class="btn btn-primary" data-dqstart="1">' + (g.by.quizDone ? '다시 풀기' : '10문제 풀기') + '</button></div>' +
+      '<div class="ds-quizfoot"><button class="btn btn-primary" data-dqstart="1">' + (g.by.quizDone ? '다시 풀기' : 'Exercises 10문제 풀기') + '</button>' +
+        (reviewMix > 0 ? '<button class="btn" data-exquiz="unit">이 유닛만 (' + (set.quiz.length - reviewMix) + ')</button>' : '') + '</div>' +
       (g.by.quizDone ? '<p class="ds-score">지난 점수 ' + g.by.quizOk + ' / ' + g.quizTotal + ' · 틀린 문제는 복습 탭 오답노트에 저장됐어요.</p>'
         : '<p class="ds-score">풀면 바로 채점하고 해설을 보여줘요. 틀린 문제는 복습 탭 오답노트에 자동 저장됩니다.</p>') +
     '</div>' +
@@ -3025,6 +2985,70 @@ function renderStudyToday() {
   if (!host) return;
   host.innerHTML = '<div class="view-inner">' + studyTopNav() + studyNav() + dailyStudyHTML() + '</div>';
 }
+/* ---------------- 공부 › 연습 — Unit 별 Exercises 연습문제 ----------------
+   발음·발음기호 자리에 들어간 화면입니다. 그 유닛의 Exercises 문장 문제를
+   번호순으로 펼쳐 보고, 그 유닛 문제만 또는 오늘의 10문항으로 바로 풉니다. */
+function exerciseItemsHTML(list) {
+  return list.map(function (q, i) {
+    const ans = q.options[q.answer] || '';
+    const full = String(q.prompt || '').replace('___', ans)
+      .replace(/ '([a-z])/g, "'$1")
+      .replace(/\s+([,.?])/g, '$1');
+    const korean = /[\uAC00-\uD7A3]/.test(String(q.prompt || ''));
+    const no = dailyExerciseNo(q) || (i + 1);
+    const found = /Exercises\s+(\d+\.\d+)/.exec(String(q.sub || ''));
+    return '<details class="ex-item">' +
+      '<summary><span class="ex-no">' + (found ? found[1] : no) + '</span><span class="ex-q">' + esc(q.prompt) + '</span></summary>' +
+      '<div class="ex-body">' +
+        '<div class="ex-ans"><b>정답</b>' + esc(ans) + '</div>' +
+        '<div class="ex-sub">' + esc(q.sub || '') + '</div>' +
+        '<p class="ex-exp">' + esc(q.exp || '') + '</p>' +
+        (!korean && full ? '<div class="ex-actions"><button class="mini-btn" data-speak="' + esc(full) + '">🔊 문장 듣기</button></div>' : '') +
+      '</div></details>';
+  }).join('');
+}
+function renderExercises() {
+  const host = $('#view-exercises');
+  if (!host) return;
+  if (!CURR) {
+    loadCurriculum();
+    host.innerHTML = '<div class="view-inner">' + studyTopNav() + studyNav() + dailyLoadingHTML() + '</div>';
+    return;
+  }
+  const g = dailyGoalState();
+  if (!g) {
+    host.innerHTML = '<div class="view-inner">' + studyTopNav() + studyNav() + dailyLoadingHTML() + '</div>';
+    return;
+  }
+  const set = g.set;
+  const unit = set.n;
+  const track = (CURR && CURR.stages) ? (CURR.stages[TRACK_ID] || CURR.stages[set.stage]) : null;
+  const unitQuiz = ((track && track.questions) || []).filter(function (q) { return q.day === unit; });
+  const unitPct = Math.round(unit / (set.dayTotal || UNIT_TOTAL) * 100);
+  host.innerHTML = '<div class="view-inner">' + studyTopNav() + studyNav() +
+    '<div class="card ds-unitnav">' +
+      '<button class="ds-unav" data-dunit="-1" aria-label="이전 유닛"' + (unit <= 1 ? ' disabled' : '') + '>‹</button>' +
+      '<button class="ds-ujump" data-djump="1" aria-label="유닛 이동">' +
+        '<b>Unit ' + unit + ' <small>/ ' + (set.dayTotal || UNIT_TOTAL) + '</small></b>' +
+        '<span>' + esc((set.part ? set.part + ' · ' : '') + (shortUnitTitle({ title: set.title }) || set.name)) + '</span>' +
+      '</button>' +
+      '<button class="ds-unav" data-dunit="1" aria-label="다음 유닛"' + (unit >= (set.dayTotal || UNIT_TOTAL) ? ' disabled' : '') + '>›</button>' +
+    '</div>' +
+    '<div class="ds-uprog"><span class="ds-bar"><i style="width:' + unitPct + '%"></i></span>' +
+      '<b>Unit ' + unit + ' / ' + (set.dayTotal || UNIT_TOTAL) + '</b></div>' +
+    '<div class="card ds-hero">' +
+      '<div class="ds-hero-top"><b>Exercises 연습</b><span>' + esc(set.title || set.name) + '</span>' +
+        '<em>' + unitQuiz.length + '<small>문항</small></em></div>' +
+      '<p class="ds-note">이 유닛의 Exercises 문항이에요. 번호를 누르면 정답과 해설이 펼쳐지고, <b>🔊 문장 듣기</b>로 완성된 문장을 들을 수 있어요.</p>' +
+      '<div class="ds-quizfoot"><button class="btn btn-primary" data-exquiz="unit">이 유닛 Exercises 풀기 (' + unitQuiz.length + ')</button>' +
+        '<button class="btn" data-exquiz="daily">10문제 (복습 포함)</button></div>' +
+    '</div>' +
+    '<div class="ds-sec"><span class="no">✎</span><h2>Unit ' + unit + ' Exercises</h2>' +
+      '<span class="cnt' + (g.quizAll ? ' done' : '') + '">' + unitQuiz.length + '문항</span></div>' +
+    '<div class="card"><div class="ex-list">' + exerciseItemsHTML(unitQuiz) + '</div></div>' +
+    '<p class="foot-note">발음기호 문제는 없어요. 틀린 문제는 복습 탭 오답노트에 쌓입니다.</p>' +
+    '</div>';
+}
 /* ---------------- 공부 › 그래머 인 유즈 로드맵 (오늘의 학습에서 분리한 화면) ---------------- */
 function renderN3() {
   const host = $('#view-n3');
@@ -3035,22 +3059,13 @@ function renderN3() {
 /* ---------------- 오늘: 루틴 ---------------- */
 function startRoutine() {
   const words = todayWords();
-  const kq = buildPronQuestions(5);
+  if (!words.length) { toast('단어를 아직 불러오지 못했어요'); return; }
   startQuiz({
-    title: '① 발음 워밍업',
-    items: kq,
+    title: '① 오늘의 단어 5개',
+    items: buildWordQuestions(words, 5, 'meaning'),
     onDone: function () {
-      markStudy('pron');
-      setTimeout(function () {
-        startQuiz({
-          title: '② 오늘의 단어 5개',
-          items: buildWordQuestions(words, 5, 'mix'),
-          onDone: function () {
-            markStudy('words');
-            setTimeout(function () { openSentence(todaySentence().id, true); }, 260);
-          }
-        });
-      }, 260);
+      markStudy('words');
+      setTimeout(function () { openSentence(todaySentence().id, true); }, 260);
     }
   });
 }
@@ -3065,7 +3080,6 @@ function openSentence(id, isRoutine) {
     '<div class="quiz-head"><b>' + esc(s.part || '실전 표현') + '</b><button class="mini-btn" data-close="1">닫기</button></div>' +
     '<div style="background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center">' +
       '<div style="font-size:20px;font-weight:600;line-height:1.5">' + esc(s.en) + '</div>' +
-      '<div class="ex-hint" style="margin-top:6px">' + esc(s.ipa) + '</div>' +
       '<div class="ex-romaji">' + esc(s.chunk) + '</div>' +
       '<div class="ex-ko" style="margin-top:8px;font-size:14px">' + esc(s.ko) + '</div>' +
       (g ? '<div style="margin-top:10px"><span class="badge">패턴 ' + esc(g.key) + ' · ' + esc(g.title) + '</span></div>' : '') +
@@ -3244,7 +3258,6 @@ function renderWords() {
 
   const toggles =
     '<div class="chips" style="flex-wrap:wrap;overflow:visible">' +
-      '<button class="chip ' + (S.settings.showIpa ? 'active' : '') + '" data-wset="ipa">발음기호 ' + (S.settings.showIpa ? 'ON' : 'OFF') + '</button>' +
       '<button class="chip ' + (S.settings.showChunk ? 'active' : '') + '" data-wset="chunk">뜻 바로 보기 ' + (S.settings.showChunk ? 'ON' : 'OFF') + '</button>' +
       '<button class="chip" data-wset="rate">🔊 ' + rate + '</button>' +
       '<button class="chip ' + (wState.starredOnly ? 'active' : '') + '" data-wset="staronly">★ 즐겨찾기</button>' +
@@ -3266,7 +3279,6 @@ function renderWords() {
           '<div class="flash-top"><span class="badge grey">' + esc(w.cat) + '</span>' +
             '<button class="mini-btn ' + (starred ? 'on' : '') + '" data-star="' + w.id + '">★</button></div>' +
           '<div class="flash-word">' + esc(w.en) + '</div>' +
-          (S.settings.showIpa ? '<div class="flash-ipa">' + esc(w.ipa) + '</div>' : '') +
           '<div class="flash-ko ' + (revealed ? '' : 'hidden') + '">' + esc(w.ko) + '</div>' +
           (w.ex ? '<div class="flash-ex' + (revealed ? '' : ' hidden') + '">' + esc(w.ex) + '<span>' + esc(w.exKo) + '</span></div>' : '') +
           '<div class="tap-hint">' + (revealed ? '카드를 눌러 접기' : '카드를 누르면 뜻이 보여요') + '</div>' +
@@ -3294,13 +3306,11 @@ function renderWords() {
             ? '누적 ' + (info ? 'Unit ' + info.n : '학습') + '까지 배운 단어로만 문제와 보기를 만들어요. '
             : wState.scope === 'wrong'
               ? '틀린 단어만 모아 다시 풀어요. 맞히면 오답노트에서 빠져요. '
-              : '뜻 맞추기와 발음기호 맞추기를 섞어서 낼 수 있어요. ') +
+              : '배운 단어의 뜻을 고르는 4지선다 문제를 내요. ') +
           '틀린 단어는 복습 탭 오답노트에 자동으로 쌓입니다.</p>' +
         (canQuiz
           ? '<div style="display:flex;flex-direction:column;gap:8px;margin-top:13px">' +
-              '<button class="btn btn-primary btn-block" data-wquiz="mix10">섞어서 ' + qcount + '문제</button>' +
-              '<button class="btn btn-block" data-wquiz="meaning">뜻 맞추기 ' + qcount + '문제</button>' +
-              '<button class="btn btn-block" data-wquiz="reading">발음기호 맞추기 ' + qcount + '문제</button>' +
+              '<button class="btn btn-primary btn-block" data-wquiz="mix10">뜻 맞추기 ' + qcount + '문제</button>' +
               (info && info.todayWords.length
                 ? '<button class="btn btn-ghost btn-block" data-wquiz="today">오늘 배운 단어 ' + Math.min(5, info.todayWords.length) + '개로 풀기</button>' : '') +
             '</div>'
@@ -3465,7 +3475,7 @@ function renderReview() {
       const w = wordById(x.id);
       if (!w) return '';
       return '<div class="word-row"><div class="word-main"><div class="word-jp">' + esc(w.en) + '</div>' +
-        '<div class="word-sub">' + esc(w.ipa) + ' · 오답 ' + x.n + '회</div></div>' +
+        '<div class="word-sub">' + esc(w.cat || '') + ' · 오답 ' + x.n + '회</div></div>' +
         '<div class="word-ko">' + esc(w.ko) + '</div>' +
         '<button class="icon-btn" data-speak="' + esc(w.en) + '">🔊</button></div>';
     }).join('');
@@ -3523,7 +3533,7 @@ function renderReview() {
         (starWord.length ? '<div class="section-title"><h2>단어 ' + starWord.length + '</h2></div>' +
           '<div class="card tight"><div class="word-list">' + starWord.map(function (w) {
             return '<div class="word-row"><div class="word-main"><div class="word-jp">' + esc(w.en) + '</div>' +
-              '<div class="word-sub">' + esc(w.ipa) + '</div></div>' +
+              '<div class="word-sub">' + esc(w.ko) + '</div></div>' +
               '<div class="word-ko">' + esc(w.ko) + '</div>' +
               '<button class="icon-btn starred" data-unstar-word="' + w.id + '">★</button></div>';
           }).join('') + '</div></div>' : '') +
@@ -3551,14 +3561,14 @@ function renderReview() {
           '<div class="card fc-cta">' +
             '<div class="card-head"><h3>📚 누적 학습 플래시카드</h3><span class="sub">' + scopeDeckN + '장</span></div>' +
             '<p style="font-size:12px;color:var(--ink-2);line-height:1.6">📖 오늘의 학습 ' + scopeInfo.n + '일차까지 배운 <b>단어 ' +
-              scopeInfo.words.length + '개 · 패턴 ' + scopeInfo.grammar.length + '개</b>를 앞면 영어 → 뒷면 발음기호·뜻으로 회독해요.</p>' +
+              scopeInfo.words.length + '개 · 패턴 ' + scopeInfo.grammar.length + '개</b>를 앞면 영어 → 뒷면 뜻·예문으로 회독해요.</p>' +
             '<button class="btn btn-primary btn-block" data-fc="startcum"' + (scopeDeckN ? '' : ' disabled') + '>누적 ' + scopeDeckN + '장 회독 시작</button>' +
           '</div>'
         : '') +
       '<div class="section-title"><h2>오답노트</h2><span class="hint">' + totalWrong + '개</span></div>' +
       '<div class="card fc-cta">' +
         '<div class="card-head"><h3>🔁 오답 집중 플래시카드</h3><span class="sub">' + totalWrong + '장</span></div>' +
-        '<p style="font-size:12px;color:var(--ink-2);line-height:1.6">틀린 발음·단어·표현·실전 퀴즈·오늘의 학습 문제를 모아 <b>앞면 영어 → 뒷면 발음기호·뜻</b>으로 빠르게 회독해요. [다시 볼래요]를 누른 카드는 맨 뒤로 갑니다.</p>' +
+        '<p style="font-size:12px;color:var(--ink-2);line-height:1.6">틀린 단어·표현·실전 퀴즈·오늘의 학습 문제를 모아 <b>앞면 영어 → 뒷면 뜻·예문</b>으로 빠르게 회독해요. [다시 볼래요]를 누른 카드는 맨 뒤로 갑니다.</p>' +
         '<button class="btn btn-accent btn-block" data-fc="start"' + (totalWrong ? '' : ' disabled') + '>오답 ' + totalWrong + '장 회독 시작</button>' +
       '</div>' +
       wrongHTML +
@@ -7531,7 +7541,7 @@ const N3_STAGES = [
     books: 'Unit 1 현재진행부터 Unit 142 동사구까지 — 하루 한 유닛씩 142일',
     day: '하루 1유닛 · 예문 10개 내외 + 핵심 표현 8개 + 연습문제 6문항',
     tasks: [
-      { key: 'voca', t: '오늘 유닛 핵심 표현 소리 내어 읽기', s: '발음기호 확인 → 예문까지 읽기' },
+      { key: 'voca', t: '오늘 유닛 핵심 표현 소리 내어 읽기', s: '예문까지 소리 내어 읽기' },
       { key: 'gram', t: '오늘 유닛 예문 정독 + 연습문제 풀기', s: '한 문장씩 끊어 세 번 따라 말하기' },
       { key: 'diary', t: '영어 한 줄 일기 + 첨삭본 듣기', s: '오늘 배운 표현 하나 넣어서' }
     ]
@@ -7850,7 +7860,7 @@ function n3BlockHTML() {
 }
 
 /* ---------------- 🔁 오답 집중 플래시카드 ----------------
-   틀린 문제만 모아 앞면(영어) → 뒷면(발음기호·뜻·예문)으로 빠르게 회독합니다.
+   틀린 문제만 모아 앞면(영어) → 뒷면(뜻·예문)으로 빠르게 회독합니다.
    [다시 볼래요]를 누른 카드는 맨 뒤로 돌아가고, [알겠음]을 누른 카드는 이번 회독에서 빠집니다. */
 let fc = { active: false, source: 'wrong', title: '', deck: [], i: 0, flipped: false, known: 0, again: 0, total: 0, done: false };
 
@@ -7865,8 +7875,8 @@ function fcBuildDeck() {
   wrongItems('word').forEach(function (x) {
     const w = wordById(x.id);
     if (!w) return;
-    cards.push({ type: '단어', id: w.id, front: w.en, frontSub: '발음기호와 뜻은?',
-      back: w.ko, backSub: w.ipa, speak: w.en, n: x.n });
+    cards.push({ type: '단어', id: w.id, front: w.en, frontSub: '뜻은?',
+      back: w.ko, backSub: '', speak: w.en, n: x.n });
   });
   wrongItems('sent').forEach(function (x) {
     const st = SENTENCES.filter(function (v) { return v.id === x.id; })[0];
@@ -7910,8 +7920,8 @@ function fcBuildScopeDeck() {
   if (!info) return [];
   const cards = [];
   info.words.forEach(function (w) {
-    cards.push({ type: '단어', id: w.id, front: w.en, frontSub: '발음기호와 뜻은?',
-      back: w.ko, backSub: w.ipa, speak: w.en, n: 0 });
+    cards.push({ type: '단어', id: w.id, front: w.en, frontSub: '뜻은?',
+      back: w.ko, backSub: '', speak: w.en, n: 0 });
   });
   info.grammar.forEach(function (g) {
     const ex = (g.ex && g.ex[0]) || null;
@@ -7998,9 +8008,10 @@ function fcAct(act) {
 
 /* ---------------- 탭 ----------------
    (currentTab 은 위에서 선언) */
-const TABS = { home: renderHome, studytoday: renderStudyToday, n3: renderN3, routine: renderRoutine, fridge: renderFridge, pron: renderPron, words: renderWords, gram: renderGram, review: renderReview };
-const STUDY_TABS = ['studytoday', 'n3', 'pron', 'words', 'gram'];
-/* 공부 탭 맨 위 서브탭: 오늘의 학습(오늘·발음·단어·표현) / 그래머 인 유즈 로드맵 */
+const TABS = { home: renderHome, studytoday: renderStudyToday, exercises: renderExercises, n3: renderN3, routine: renderRoutine, fridge: renderFridge, pron: renderPron, words: renderWords, gram: renderGram, review: renderReview };
+const STUDY_TABS = ['studytoday', 'exercises', 'n3', 'words', 'gram'];
+/* 공부 탭 맨 위 서브탭: 오늘의 학습(오늘·연습·단어·표현) / 그래머 인 유즈 로드맵
+   발음·발음기호 학습은 없앴습니다. 그 자리에 유닛별 Exercises 연습을 두었습니다. */
 function studyTopNav() {
   const jlpt = currentTab === 'n3';
   return '<div class="seg study-top" role="tablist" aria-label="공부 영역">' +
@@ -8011,7 +8022,7 @@ function studyTopNav() {
   '</div>';
 }
 function studyNav() {
-  const items = [['studytoday', '오늘'], ['pron', '발음'], ['words', '단어'], ['gram', '표현']];
+  const items = [['studytoday', '오늘'], ['exercises', '연습'], ['words', '단어'], ['gram', '표현']];
   return '<div class="seg seg-sub study-nav">' + items.map(function (it) {
     return '<button class="' + (currentTab === it[0] ? 'active' : '') + '" data-goto="' + it[0] + '">' + it[1] + '</button>';
   }).join('') + '</div>';
@@ -8048,8 +8059,8 @@ function toggleStar(kind, id) {
 }
 
 function runTodayCheck(kind) {
-  if (kind === 'pron') startQuiz({ title: '발음 워밍업', items: buildPronQuestions(5), onDone: function () { markStudy('pron'); } });
-  else if (kind === 'words') startQuiz({ title: '오늘의 단어 5개', items: buildWordQuestions(todayWords(), 5, 'mix'), onDone: function () { markStudy('words'); } });
+  if (kind === 'exercises' || kind === 'pron') startExerciseQuiz('unit', 'exercises');
+  else if (kind === 'words') startQuiz({ title: '오늘의 단어 5개', items: buildWordQuestions(todayWords(), 5, 'meaning'), onDone: function () { markStudy('words'); } });
   else openSentence(todaySentence().id);
 }
 /* 홈과 공부 › 오늘의 학습이 함께 쓰는 클릭 핸들러 */
@@ -8070,6 +8081,8 @@ function onHomeClick(e) {
   const dg = t.closest('[data-dg]');
   if (dg) { toggleDailyGram(dg.dataset.dg); return; }
   if (t.closest('[data-dqstart]')) { startDailyQuiz(); return; }
+  const exq = t.closest('[data-exquiz]');
+  if (exq) { startExerciseQuiz(exq.dataset.exquiz === 'unit' ? 'unit' : 'daily'); return; }
   if (t.closest('[data-dretry]')) { currFailed = false; loadCurriculum(); renderStudyToday(); return; }
   const n3d = t.closest('[data-n3day]');
   if (n3d) { n3SelectDate(n3d.dataset.n3day); return; }
@@ -8208,11 +8221,10 @@ function onWordsClick(e) {
       }
       return;
     }
-    const mode2 = k === 'meaning' ? 'meaning' : k === 'reading' ? 'reading' : 'mix';
-    const items = buildWordQuestions(arr, 10, mode2, arr);
+    const items = buildWordQuestions(arr, 10, 'meaning', arr);
     if (wState.scope === 'wrong') items.forEach(function (it) { it.review = true; });
     startQuiz({
-      title: wordScopeName(wState.scope, info) + ' 단어 퀴즈 · ' + (mode2 === 'mix' ? '섞어서' : mode2 === 'meaning' ? '뜻' : '발음기호'),
+      title: wordScopeName(wState.scope, info) + ' 단어 뜻 퀴즈',
       items: items,
       onDone: function () { markStudy('words'); }
     });
@@ -8503,6 +8515,7 @@ function init() {
   }, true);
   $('#view-home').addEventListener('click', onHomeClick);
   $('#view-studytoday').addEventListener('click', onHomeClick);
+  $('#view-exercises').addEventListener('click', onHomeClick);
   $('#view-n3').addEventListener('click', onHomeClick);
   $('#view-routine').addEventListener('click', onRoutineClick);
   /* 주간 평균 그래프 점: Enter/Space 로도 그 주를 고를 수 있게 */

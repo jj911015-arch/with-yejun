@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I'd like ___ a table for two.", ["to book", "booking", "book", "booked"], 0, "would like 뒤에는 to부정사만 옵니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "Would you like ___ it?", ["to try", "trying", "try", "tried"], 0, "Would you like + to부정사로 권유합니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: ___ some dessert?  B: Yes, please.", ["Would you like", "Do you like", "Are you like", "Would you like to"], 0, "명사 dessert 앞에는 Would you like + 명사 형태입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "dessert 의 뜻은?", ["디저트", "줄", "영화", "자리"], 0, "dessert = 디저트. 발음이 비슷한 desert(사막)와 구별하세요."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I'd rather ___ than drive.", ["walk", "to walk", "walking", "walked"], 0, "would rather 뒤에는 동사원형이 옵니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I'd rather you ___ smoke here.", ["didn't", "don't", "won't", "not"], 0, "남의 행동을 바랄 때는 I'd rather + 주어 + 과거형을 씁니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Tea or coffee?  B: ___ .", ["I prefer tea, thanks", "I prefer tea than coffee", "I prefer tea to drink", "I'm prefer tea"], 0, "prefer tea to coffee가 맞지만, 대답만 할 때는 I prefer tea로 충분합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "rather 의 뜻은?", ["차라리", "선택", "편안한", "시끄러운"], 0, "would rather는 '차라리 ~하겠다'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "Wash your hands before ___ .", ["eating", "eat", "to eat", "ate"], 0, "before 같은 전치사 뒤에도 -ing를 씁니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "He left without ___ goodbye.", ["saying", "say", "to say", "said"], 0, "without 뒤에는 -ing가 옵니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "전치사 뒤 동명사를 바르게 쓴 문장은?", ["She's afraid of flying.", "She's afraid of fly.", "She's afraid of to fly.", "She's afraid to flying."], 0, "of는 전치사이므로 뒤에 -ing가 옵니다. be afraid to fly도 가능하지만 of 뒤에는 -ing입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "in spite of 의 뜻은?", ["~에도 불구하고", "~대신에", "~때문에", "~하는 동안"], 0, "in spite of = ~에도 불구하고. 뒤에 명사나 -ing가 옵니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "You'll ___ used to it soon.", ["get", "be", "have", "do"], 0, "'익숙해지다'는 변화는 get used to입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I ___ get up late, but now I get up at six.", ["used to", "am used to", "get used to", "use to"], 0, "예전 습관은 used to + 동사원형입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "be used to를 바르게 쓴 문장은?", ["I'm used to living alone.", "I'm used to live alone.", "I used to living alone.", "I'm use to living alone."], 0, "be used to + -ing가 '익숙하다'입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "be used to 의 뜻은?", ["~에 익숙하다", "~하곤 했다", "~에 쓰이다", "~할 예정이다"], 0, "be used to + -ing는 '~에 익숙하다'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "He apologized for ___ late.", ["being", "be", "to be", "was"], 0, "apologize for + -ing 형태입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "She's tired of ___ .", ["waiting", "wait", "to wait", "waited"], 0, "be tired of 뒤에는 -ing가 옵니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Why are you angry?  B: ___ .", ["I'm tired of hearing the same excuse", "I'm tired of hear the same excuse", "I'm tired to hear the same excuse", "I'm tired hearing the same excuse"], 0, "be tired of + -ing 형태로 이유를 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "prevent 의 뜻은?", ["막다", "부인하다", "축하하다", "비난하다"], 0, "prevent somebody from -ing는 '~가 …하지 못하게 막다'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I had difficulty ___ the place.", ["finding", "find", "to find", "found"], 0, "have difficulty + -ing 형태입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "She spends a lot of time ___ .", ["reading", "read", "to read", "reads"], 0, "spend time + -ing는 '~하며 시간을 보내다'입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Should I complain?  B: ___ .", ["There's no point in complaining now", "There's no point to complain now", "There's no point complain now", "There's no point in complain now"], 0, "There's no point in + -ing 형태로 '소용없다'를 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "worth 의 뜻은?", ["가치가 있는", "소용없는", "어려운", "문제"], 0, "worth = 가치가 있는. be worth -ing는 '~할 가치가 있다'입니다."),
   ],
  },
 ]

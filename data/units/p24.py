@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 위치를 고르세요", "g2", "TV를 켜라는 말로 바른 것은?", ["Turn it on.", "Turn on it.", "Turn it.", "On turn it."], 0, "대명사 it은 동사 turn과 부사 on 사이에 옵니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She ___ her coat and left.", ["put on", "put off", "put up", "put out"], 0, "옷을 입는 것은 put on입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Can you pick up the children?  B: ___ .", ["Yes, I'll pick them up", "Yes, I'll pick up them", "Yes, I'll pick they up", "Yes, I'll them pick up"], 0, "대명사 them은 pick과 up 사이에 옵니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "take off 의 뜻은?", ["이륙하다, 벗다", "일어나다", "버리다", "찾아보다"], 0, "take off는 비행기가 이륙하다, 옷·신발을 벗다라는 뜻입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "We ___ this morning.", ["checked out", "checked in", "went out of", "ate out of"], 0, "호텔에서 나오는 것은 check out입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The fire ___ .", ["went out", "went in", "went up to", "went off out"], 0, "불이 꺼지는 것은 go out입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Where's your report?  B: ___ .", ["I handed it in yesterday", "I handed in it yesterday", "I handed it yesterday in", "I hand in it yesterday"], 0, "제출했다는 뜻은 hand in이고 대명사는 사이에 옵니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "eat out 의 뜻은?", ["외식하다", "다 먹다", "체크인하다", "들르다"], 0, "eat out = 외식하다. Let's eat out tonight은 '오늘 외식하자'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I'm ___ out after the trip.", ["worn", "wear", "wearing", "wore"], 0, "지친 상태는 worn out입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The tickets ___ out quickly.", ["sold", "sell", "sale", "selling"], 0, "매진됐다는 뜻이라 과거형 sold out입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Do you know the answer?  B: Not yet, but ___ .", ["I'll figure it out", "I'll figure out it", "I'll figure it", "I'll out figure it"], 0, "대명사 it은 figure와 out 사이에 옵니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "turn out 의 뜻은?", ["밝혀지다", "끄다", "지적하다", "매진되다"], 0, "turn out은 '밝혀지다, 결국 ~이 되다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "They ___ early in the morning.", ["set off", "set in", "set up to", "set on"], 0, "출발하다는 set off입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He ___ the meeting because he was ill.", ["called off", "called on", "called up", "called for"], 0, "회의를 취소한 것은 call off입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Can you take me to the airport?  B: Sure, ___ .", ["I'll drop you off there", "I'll drop off you there", "I'll drop you there off", "I'll drop off there you"], 0, "대명사 you는 drop과 off 사이에 옵니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "see off 의 뜻은?", ["배웅하다", "출발하다", "취소하다", "내려 주다"], 0, "see somebody off는 '~을 배웅하다'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "They ___ the wedding until June.", ["put off", "put on", "put in", "put up"], 0, "결혼식을 미룬 것은 put off입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The alarm ___ at six.", ["went off", "went on", "went out", "went up"], 0, "알람이 울린 것은 go off입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Is the milk still good?  B: No, ___ .", ["it's gone off", "it's gone on", "it's gone out", "it's gone up"], 0, "음식이 상한 것은 go off입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "pay off 의 뜻은?", ["갚다, 성과를 내다", "미루다", "취소하다", "켜다"], 0, "pay off = 갚다, 성과를 내다. pay off a loan은 '대출을 갚다'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The car ___ on the way home.", ["broke down", "broke up", "broke in", "broke out"], 0, "차가 고장 난 것은 break down입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She ___ the offer because the pay was low.", ["turned down", "turned up", "turned on", "turned over"], 0, "제안을 거절한 것은 turn down입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Can you repeat the number?  B: Sure, ___ .", ["I'll write it down", "I'll write down it", "I'll write it", "I'll down write it"], 0, "대명사 it은 write와 down 사이에 옵니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "break down 의 뜻은?", ["고장 나다", "일어서다", "적다", "줄이다"], 0, "break down = 고장 나다. The car broke down은 '차가 고장 났다'입니다."),
   ],
  },
 ]

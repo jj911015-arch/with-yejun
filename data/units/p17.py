@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "This is the town ___ I grew up.", ["where", "which", "whose", "who"], 0, "장소를 나타내는 관계부사 where입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She's the person ___ I admire most.", ["whom", "which", "whose", "where"], 0, "사람 목적격 관계대명사 whom입니다."),
    ("bunsho", "관계대명사를 바르게 쓴 문장을 고르세요", "g1", "whose를 바르게 쓴 문장은?", ["She lives in a house whose roof is red.", "She lives in a house who roof is red.", "She lives in a house which roof is red.", "She lives in a house where roof is red."], 0, "roof 앞에서 소유를 나타내므로 whose입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "grow up 의 뜻은?", ["자라다", "존경하다", "이사하다", "일어나다"], 0, "grow up = 자라다. where I grew up은 '내가 자란 곳'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "My mother, ___ birthday is today, loves flowers.", ["whose", "who", "which", "that"], 0, "birthday 앞에서 소유를 나타내므로 whose입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The museum, ___ opened last year, is popular.", ["which", "that", "who", "whose"], 0, "추가 정보절에서 사물은 which입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "추가 정보절을 바르게 쓴 문장은?", ["My sister, who is a nurse, works nights.", "My sister, that is a nurse, works nights.", "My sister who is a nurse works nights,", "My sister, which is a nurse, works nights."], 0, "사람의 추가 정보는 who로 받고 쉼표로 끊습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "ancient 의 뜻은?", ["고대의", "지역의", "현대의", "먼 곳의"], 0, "ancient = 고대의. an ancient temple은 '고대 사원'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The man ___ whom I spoke was the director.", ["to", "with", "for", "of"], 0, "speak to somebody이므로 to whom입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She has two brothers, both of ___ are doctors.", ["whom", "which", "who", "that"], 0, "사람을 가리키는 전치사 of 뒤에는 whom을 씁니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "앞 문장 전체를 받는 which를 바르게 쓴 문장은?", ["The bus was late, which made us miss the film.", "The bus was late, that made us miss the film.", "The bus was late, who made us miss the film.", "The bus was late, what made us miss the film."], 0, "앞 내용 전체를 받을 때는 which만 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "ruin 의 뜻은?", ["망치다", "번역하다", "예상하다", "닫다"], 0, "ruin = 망치다. ruin our plan은 '계획을 망치다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "The boy ___ in the accident is fine.", ["injured", "injuring", "injure", "to injure"], 0, "소년이 사고로 '다친' 대상이므로 과거분사 injured입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "The letter ___ in English was hard to read.", ["written", "writing", "write", "wrote"], 0, "편지가 '쓰인' 대상이므로 과거분사 written입니다."),
    ("bunsho", "어법상 바른 표현을 고르세요", "g1", "피아노 치는 소녀를 바르게 쓴 것은?", ["the girl playing the piano", "the girl played the piano", "the girl play the piano", "the girl to playing the piano"], 0, "소녀가 피아노를 치는 중이라는 능동의 뜻이라 playing입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "injury 의 뜻은?", ["부상", "초대", "승강장", "교체"], 0, "injury = 부상. injured는 '다친'이라는 형용사입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "The trip was ___ .", ["tiring", "tired", "tire", "tires"], 0, "여행이 사람을 지치게 만드는 원인이므로 tiring입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "The children were ___ .", ["excited", "exciting", "excite", "excitement"], 0, "아이들이 신이 난 상태는 excited입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "-ing/-ed 형용사를 바르게 쓴 문장은?", ["She is interested in art.", "She is interesting in art.", "She is interest in art.", "She is interested of art."], 0, "사람이 관심을 느끼는 상태는 interested이고, 전치사는 in입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "relaxing 의 뜻은?", ["편안하게 하는", "지치게 하는", "혼란스러운", "무서운"], 0, "relaxing = 편안하게 하는. The music is relaxing은 '음악이 편안하다'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "You look ___ .", ["tired", "tiredly", "tiring", "tire"], 0, "look 뒤에는 형용사가 옵니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The soup tastes ___ .", ["good", "well", "goodly", "better than"], 0, "taste 뒤에는 형용사 good이 옵니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "감각동사 뒤 형용사를 바르게 쓴 문장은?", ["The flowers smell nice.", "The flowers smell nicely.", "The flowers smell nice smell.", "The flowers are smell nice."], 0, "smell 뒤에는 형용사 nice가 옵니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "round 의 뜻은?", ["둥근", "네모난", "긴", "짧은"], 0, "round = 둥근. a round table은 '둥근 탁자'입니다."),
   ],
  },
 ]

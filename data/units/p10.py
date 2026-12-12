@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "They went home, ___ ?", ["didn't they", "don't they", "weren't they", "did they"], 0, "과거 일반동사 문장이므로 didn't they로 받습니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I'm late, ___ ?", ["aren't I", "am not I", "isn't I", "don't I"], 0, "I am의 부가의문문은 aren't I?입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Let's go, ___ ?", ["shall we", "will we", "don't we", "are we"], 0, "Let's로 시작한 제안에는 shall we?를 붙입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "shall 의 뜻은?", ["~할까요", "~할 것이다", "~해야 한다", "~할 수 있다"], 0, "shall은 Shall we ...?처럼 제안할 때 씁니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I'm looking forward to ___ you.", ["seeing", "see", "to see", "saw"], 0, "look forward to의 to는 전치사라 뒤에 -ing가 옵니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "Would you mind ___ the window?", ["opening", "to open", "open", "opened"], 0, "mind 뒤에는 동명사가 옵니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "동명사를 바르게 쓴 문장은?", ["He stopped smoking last year.", "He stopped to smoke last year.", "He stopped smoke last year.", "He stopped smoked last year."], 0, "끊었다는 뜻은 stop + -ing입니다. stop to smoke는 '담배를 피우기 위해 멈췄다'가 됩니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "give up 의 뜻은?", ["포기하다, 끊다", "미루다", "기대하다", "고려하다"], 0, "give up = 포기하다, 끊다. give up smoking은 '담배를 끊다'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "They refused ___ .", ["to pay", "paying", "pay", "paid"], 0, "refuse 뒤에는 to부정사가 옵니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "We managed ___ on time.", ["to finish", "finishing", "finish", "finished"], 0, "manage to do는 '간신히 해내다'입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Are you coming with us?  B: ___ .", ["I hope to, but I'm not sure", "I hope, but I'm not sure", "I hope to coming, but I'm not sure", "I hope it, but I'm not sure"], 0, "같은 동사를 되풀이하지 않고 I hope to로 받습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "hesitate 의 뜻은?", ["주저하다", "자원하다", "실패하다", "~인 척하다"], 0, "hesitate = 주저하다. Don't hesitate to ask는 '주저 말고 물어보세요'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "They allowed us ___ here.", ["to park", "parking", "park", "parked"], 0, "allow + 목적어 + to부정사입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I warned him ___ late.", ["not to be", "to not be", "not be", "be not"], 0, "하지 말라고 경고할 때는 목적어 + not to + 동사원형입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "목적어 + to부정사를 바르게 쓴 문장은?", ["The teacher advised us to read more.", "The teacher advised us read more.", "The teacher advised us reading more.", "The teacher advised to us read more."], 0, "advise + 목적어 + to부정사 형태로 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "enable 의 뜻은?", ["가능하게 하다", "허가하다", "일으키다", "강요하다"], 0, "enable = 가능하게 하다. enable somebody to do 형태로 씁니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "He stopped ___ last year. He feels healthier now.", ["smoking", "to smoke", "smoke", "smoked"], 0, "담배를 끊었다는 뜻이라 stop + -ing, smoking입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "We stopped ___ a break.", ["to take", "taking", "take", "took"], 0, "하던 일을 멈추고 쉬려고 했다는 뜻이라 stop to take입니다."),
    ("bunsho", "두 문장의 차이를 바르게 설명한 것을 고르세요", "g2", "I'll never forget meeting her. 의 뜻은?", ["그녀를 만난 일을 잊지 못할 것이다", "그녀를 만나는 것을 잊을 것이다", "그녀를 만나지 못할 것이다", "그녀를 만나기로 약속했다"], 0, "forget + -ing는 이미 한 일을 잊다이므로 '만난 일을 잊지 못하다'입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "notice 의 뜻은?", ["알아차리다", "누르다", "잠그다", "의미하다"], 0, "notice = 알아차리다. I noticed a mistake는 '실수를 발견했다'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I'd like ___ the menu.", ["to see", "seeing", "see", "saw"], 0, "would like 뒤에는 to부정사가 옵니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "Can you help me ___ this?", ["carry", "carrying", "carried", "carries"], 0, "help + 목적어 + (to) 동사원형이므로 carry 또는 to carry입니다. 보기 중에서는 carry가 맞습니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Your shirt looks wrinkled.  B: Yes, it needs ___ .", ["ironing", "to iron", "iron", "ironed"], 0, "셔츠가 다림질될 필요가 있다는 수동 뜻이라 needs ironing입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "plant 의 뜻은?", ["식물", "메뉴", "서비스", "다리미"], 0, "plant = 식물. water the plants는 '식물에 물을 주다'입니다."),
   ],
  },
 ]

@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "They ___ last year.", ["broke up", "broke in", "broke out", "broke down"], 0, "헤어졌다는 뜻은 break up입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She ___ three children.", ["brought up", "brought in", "brought out", "brought down"], 0, "아이를 키운 것은 bring up입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Is Tom coming?  B: He hasn't ___ yet.", ["turned up", "turned in", "turned over", "turned on"], 0, "나타나다는 turn up입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "wrap up 의 뜻은?", ["마무리하다", "포장하다", "모으다", "헤어지다"], 0, "wrap up = 마무리하다. wrap up the meeting은 '회의를 마무리하다'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Something ___ , so I couldn't come.", ["came up", "came in", "came out", "came off"], 0, "일이 생긴 것은 come up입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The price ___ again.", ["went up", "went off", "went out", "went over"], 0, "가격이 오른 것은 go up입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: I'm sorry I'm late.  B: That's OK, ___ .", ["we'll make up for lost time", "we'll make up lost time for", "we'll make for up lost time", "we'll make up to lost time"], 0, "만회한다는 뜻은 make up for + 명사입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "sum up 의 뜻은?", ["요약하다", "다 먹다", "크게 말하다", "만회하다"], 0, "sum up = 요약하다. sum up the main points는 '요점을 요약하다'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I'll ___ it back tomorrow.", ["give", "gave", "given", "giving"], 0, "give something back 형태로 '돌려주다'입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Please call me ___ .", ["back", "away", "up to", "off"], 0, "다시 전화하는 것은 call back입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: These books are old.  B: ___ .", ["I'll give them away", "I'll give away them", "I'll give them", "I'll away give them"], 0, "대명사 them은 give와 away 사이에 옵니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "give back 의 뜻은?", ["돌려주다", "나눠 주다", "치우다", "도망가다"], 0, "give back = 돌려주다. I'll give it back은 '돌려줄게'입니다."),
   ],
  },
 ]

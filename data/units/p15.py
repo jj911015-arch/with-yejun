@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She lives by ___ .", ["herself", "her", "hers", "own"], 0, "by oneself는 '혼자서'라는 뜻입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "They looked at ___ .", ["each other", "themselves each", "each others", "them"], 0, "서로를 보는 것은 each other입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Did someone help you make this?  B: No, ___ .", ["I made it myself", "I made it me", "I made it by me", "I made myself it"], 0, "내가 직접 했다는 강조는 myself입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "introduce 의 뜻은?", ["소개하다", "긴장을 풀다", "베다", "정직한"], 0, "introduce = 소개하다. introduce oneself는 '자기소개하다'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I have ___ room.", ["my own", "mine own", "own my", "me own"], 0, "'나만의 방'은 my own room입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She cooked the meal on ___ own.", ["her", "hers", "herself", "she"], 0, "on one's own은 '혼자서'라는 굳어진 표현입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Do you know Mina?  B: Yes, ___ .", ["she's a friend of mine", "she's a friend of me", "she's a my friend", "she's friend of mine"], 0, "'내 친구 중 한 명'은 a friend of mine입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "responsibility 의 뜻은?", ["책임", "동료", "사촌", "선반"], 0, "responsibility = 책임. It's my own responsibility는 '내 책임이다'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ raining now.", ["It's", "There's", "It", "There are"], 0, "날씨를 말할 때는 It's raining입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ five o'clock.", ["It's", "There's", "There is", "They're"], 0, "시간을 말할 때는 It's five o'clock입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Excuse me, ___ near here?  B: Yes, just around the corner.", ["is there a bank", "is it a bank", "there is a bank", "has a bank"], 0, "존재를 묻는 의문문은 Is there ...?입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "crowded 의 뜻은?", ["붐비는", "비어 있는", "조용한", "넓은"], 0, "crowded = 붐비는. The bus was crowded는 '버스가 붐볐다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "Do you have ___ questions?", ["any", "some", "much", "a"], 0, "의문문에서는 보통 any를 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ student can join the club.", ["Any", "Some", "A", "The some"], 0, "'어느 학생이든'이라는 뜻은 Any입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: ___ coffee?  B: Yes, please.", ["Would you like some", "Would you like any", "Do you like some", "Are you like some"], 0, "권유할 때는 some을 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "enough 의 뜻은?", ["충분한", "배고픈", "방문객", "비스킷"], 0, "enough = 충분한. not enough는 '충분하지 않은'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ of them came.", ["None", "No", "Nothing", "Nobody"], 0, "of 앞에서 '아무도'는 None입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I have ___ to do.", ["nothing", "none", "nobody", "any"], 0, "'아무것도 할 일이 없다'는 nothing입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Who was at the door?  B: ___ .", ["Nobody", "None", "Nothing", "No one person"], 0, "사람에 대해 '아무도'는 Nobody입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "solution 의 뜻은?", ["해결책", "문제", "이유", "질문"], 0, "solution = 해결책. a solution to the problem은 '그 문제의 해결책'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "There is ___ hope.", ["little", "few", "many", "a few"], 0, "hope는 셀 수 없으므로 little hope입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ people came. It was almost empty.", ["Few", "Little", "Much", "A little"], 0, "사람 수가 거의 없다는 뜻이라 Few people입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Are we late?  B: No, ___ .", ["we have plenty of time", "we have plenty time", "we have a plenty of time", "we have much plenty time"], 0, "plenty of + 명사 형태로 '충분히 많다'를 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "budget 의 뜻은?", ["예산", "군중", "양", "희망"], 0, "budget = 예산. We have a small budget은 '예산이 적다'입니다."),
   ],
  },
 ]

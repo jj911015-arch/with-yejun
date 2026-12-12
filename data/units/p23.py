@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "My answer is different ___ yours.", ["from", "to", "for", "of"], 0, "different from이 맞는 짝입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She's capable ___ doing it.", ["of", "to", "for", "at"], 0, "capable of + -ing 형태입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "형용사 + 전치사가 바른 문장은?", ["He's responsible for the project.", "He's responsible of the project.", "He's responsible to the project.", "He's responsible with the project."], 0, "responsible for가 맞는 짝입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "keen 의 뜻은?", ["열망하는", "반대의", "전형적인", "관련된"], 0, "keen = 열망하는. be keen on은 '~에 열중하다'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Look ___ this photo.", ["at", "to", "for", "on"], 0, "look at은 '~을 보다'입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Don't laugh ___ me.", ["at", "to", "with", "for"], 0, "laugh at은 '~을 비웃다'입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "동사 + 전치사가 바른 문장은?", ["She explained the rule to us.", "She explained the rule at us.", "She explained us the rule to.", "She explained to the rule us."], 0, "explain something to somebody 형태입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "respond 의 뜻은?", ["응답하다", "묘사하다", "응시하다", "인사하다"], 0, "respond = 응답하다. respond to an email은 '이메일에 답하다'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He reminds me ___ my father.", ["of", "about", "for", "to"], 0, "remind of는 '~을 떠올리게 하다'입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Look ___ your sister.", ["after", "of", "for", "to"], 0, "look after는 '돌보다'입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "동사 + 전치사가 바른 문장은?", ["He takes after his father.", "He takes of his father.", "He takes for his father.", "He takes to his father."], 0, "take after는 '~을 닮다'입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "take after 의 뜻은?", ["닮다", "돌보다", "꿈꾸다", "지불하다"], 0, "take after = 닮다. He takes after his father는 '그는 아버지를 닮았다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I've never heard ___ him.", ["of", "about", "for", "to"], 0, "hear of는 '~에 대해 들어 보다'입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Are you aware ___ the problem?", ["of", "about", "for", "to"], 0, "aware of가 맞는 짝입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "동사 + 전치사가 바른 문장은?", ["They complained about the noise.", "They complained of the noise to me about loud.", "They complained for the noise.", "They complained to the noise."], 0, "불평은 complain about입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "ashamed 의 뜻은?", ["부끄러운", "인식하는", "의심하는", "설득하는"], 0, "ashamed = 부끄러운. be ashamed of는 '~을 부끄러워하다'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "It depends ___ the weather.", ["on", "for", "from", "of"], 0, "depend on이 맞는 짝입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I can't concentrate ___ my work.", ["on", "for", "from", "to"], 0, "concentrate on이 맞는 짝입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "동사 + 전치사가 바른 문장은?", ["You can rely on him.", "You can rely to him.", "You can rely with him.", "You can rely for him."], 0, "rely on이 맞는 짝입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "consist 의 뜻은?", ["구성되다", "기여하다", "의존하다", "반대하다"], 0, "consist of는 '~로 구성되다'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "This book belongs ___ me.", ["to", "with", "on", "in"], 0, "belong to가 맞는 짝입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I agree ___ you.", ["with", "to", "on", "in"], 0, "사람에게 동의할 때는 agree with입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "동사 + 전치사가 바른 문장은?", ["They provided us with food.", "They provided us food with.", "They provided to us food.", "They provided for us with food."], 0, "provide somebody with something 형태입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "divide into 의 뜻은?", ["~로 나누다", "~로 채우다", "~로 번역하다", "~로 침입하다"], 0, "divide A into B는 'A를 B로 나누다'입니다."),
   ],
  },
 ]

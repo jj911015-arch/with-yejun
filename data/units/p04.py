@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "It was the first time I ___ the sea.", ["had seen", "have seen", "saw", "see"], 0, "과거의 그때를 기준으로 처음이었다고 말하므로 had seen입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Why were you late?  B: ___ .", ["The traffic had been terrible", "The traffic has been terrible", "The traffic is terrible", "The traffic will be terrible"], 0, "과거에 늦은 이유를 그 이전 상황으로 말하므로 과거완료 had been이 자연스럽습니다."),
    ("bunsho", "과거에 일어난 순서가 분명한 문장을 고르세요", "g1", "두 사건의 순서가 분명한 문장은?", ["She had left when I called.", "She left when I had called.", "She has left when I called.", "She leaves when I called."], 0, "전화하기 전에 떠난 일이므로 떠난 쪽에 had left를 써서 먼저 일어난 일임을 나타냅니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "miss 의 뜻은?", ["놓치다", "굽다", "도착하다", "닫다"], 0, "miss = 놓치다. miss the train은 '기차를 놓치다'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "She had ___ dinner before the guests arrived.", ["cooked", "been cooking", "cook", "cooking"], 0, "손님 오기 전에 저녁을 완성해 두었다는 뜻이라 had cooked입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: How long ___ before the train came?  B: About forty minutes.", ["had you been waiting", "have you been waiting", "were you waiting for", "did you wait for"], 0, "과거의 기차가 오기까지 얼마나 기다렸는지 묻는 말이라 had you been waiting입니다."),
    ("bunsho", "두 문장의 차이를 바르게 설명한 것을 고르세요", "g2", "She had been cooking. 과 She had cooked. 의 차이는?", ["전자는 계속 요리 중이었고, 후자는 요리를 끝냈다", "전자는 요리를 끝냈고, 후자는 계속 요리 중이었다", "둘 다 요리를 끝냈다", "둘 다 요리하지 않았다"], 0, "진행형은 이어지던 활동, 완료형은 끝난 결과를 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "exhausted 의 뜻은?", ["지친", "지연된", "준비된", "사과한"], 0, "exhausted = 지친. I was exhausted after the trip처럼 씁니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Let's ___ at the map.", ["have a look", "have look", "take a look at it", "having a look"], 0, "have a look은 '한번 보다'라는 굳어진 표현입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Have you got a minute?  B: ___ .", ["Sorry, I haven't got much time", "Sorry, I don't got much time", "Sorry, I'm not got much time", "Sorry, I haven't get much time"], 0, "have got의 부정은 haven't got입니다."),
    ("bunsho", "have를 바르게 쓴 문장을 고르세요", "g2", "행동을 나타내는 have를 바르게 쓴 문장은?", ["She's having a rest now.", "She's having a headache now.", "She has got a rest now.", "She having a rest now."], 0, "have a rest는 행동이라 진행형이 가능하지만, have a headache는 상태라 진행형을 쓰지 않습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "headache 의 뜻은?", ["두통", "치통", "복통", "휴식"], 0, "headache = 두통. have got a headache는 '머리가 아프다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "___ live in Seoul?", ["Did you use to", "Did you used to", "Do you use to", "Were you used to"], 0, "used to의 의문문은 Did + 주어 + use to입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: ___ a beard?  B: Yes, but I shaved it off.", ["Did you use to have", "Did you used to have", "Do you use to have", "Are you used to have"], 0, "과거에 수염이 있었는지 묻는 말이라 Did you use to have입니다."),
    ("bunsho", "뜻이 통하는 문장을 고르세요", "g2", "This building ___ a cinema.", ["used to be", "is used to be", "used to being", "use to be"], 0, "이 건물이 예전에 영화관이었다는 뜻이라 used to be입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "used to 의 뜻은?", ["~하곤 했다", "~해야 한다", "~에 익숙하다", "~할 예정이다"], 0, "used to + 동사원형은 '~하곤 했다'입니다. be used to -ing는 '~에 익숙하다'로 다른 표현입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I'll call you when I ___ .", ["arrive", "will arrive", "arrived", "am arriving"], 0, "when 뒤 미래의 일은 현재시제로 씁니다. will을 쓰지 않습니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "We'll wait until the rain ___ .", ["stops", "will stop", "stopped", "is stopping"], 0, "until 뒤의 미래 일도 현재시제 stops로 씁니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: When will you know the result?  B: ___ .", ["As soon as they tell me, I'll call you", "As soon as they will tell me, I'll call you", "As soon as they told me, I call you", "As soon as they tell me, I call you"], 0, "as soon as 뒤는 현재시제, 앞은 미래 will로 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "as soon as 의 뜻은?", ["~하자마자", "~까지", "~하기 전에", "~하는 동안"], 0, "as soon as = ~하자마자. As soon as I finish, I'll call you처럼 씁니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "Look at those clouds. It ___ rain.", ["'s going to", "'s go to", "going to", "will going to"], 0, "눈앞의 구름이라는 근거로 예측하므로 is going to입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: What ___ this weekend?  B: I'm going to visit my parents.", ["are you going to do", "do you going to do", "are you go to do", "you are going to do"], 0, "계획을 묻는 말이라 What are you going to do입니다."),
    ("bunsho", "두 표현의 차이를 바르게 설명한 것을 고르세요", "g2", "I'm going to buy it. 과 I'll buy it. 의 차이는?", ["전자는 미리 정한 계획, 후자는 그 자리에서의 결정", "전자는 즉석 결정, 후자는 미리 정한 계획", "둘 다 즉석 결정", "둘 다 남의 결정"], 0, "be going to는 이미 마음먹은 계획, will은 말하는 순간의 결정을 나타냅니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "storm 의 뜻은?", ["폭풍", "구름", "하늘", "안개"], 0, "storm = 폭풍. There's going to be a storm은 '폭풍이 올 것 같다'입니다."),
   ],
  },
 ]

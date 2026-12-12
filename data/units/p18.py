@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He speaks English ___ .", ["fluently", "fluent", "fluency", "fluentness"], 0, "동사 speaks를 꾸미는 부사 fluently가 옵니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She smiled ___ .", ["happily", "happy", "happiness", "happier"], 0, "동사 smiled를 꾸미는 부사 happily입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "형용사와 부사를 바르게 쓴 문장은?", ["He's a careful driver and he drives carefully.", "He's a carefully driver and he drives careful.", "He's a careful driver and he drives careful.", "He's a carefully driver and he drives carefully."], 0, "명사 앞에는 형용사 careful, 동사 뒤에는 부사 carefully입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "heavily 의 뜻은?", ["많이, 심하게", "가볍게", "행복하게", "정중하게"], 0, "heavily = 많이, 심하게. rain heavily는 '비가 세차게 내리다'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He ___ works. He does nothing all day.", ["hardly", "hard", "late", "lately"], 0, "'거의 일하지 않는다'는 뜻이라 hardly입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She hasn't been well ___ .", ["lately", "late", "later", "latest"], 0, "lately = 최근에. late(늦게)와 구별합니다."),
    ("bunsho", "두 문장의 차이를 바르게 설명한 것을 고르세요", "g2", "He works hard. 와 He hardly works. 의 차이는?", ["전자는 열심히 일한다, 후자는 거의 일하지 않는다", "둘 다 열심히 일한다", "전자는 거의 일하지 않는다, 후자는 열심히 일한다", "둘 다 일을 하지 않는다"], 0, "hard는 '열심히', hardly는 '거의 ~않다'입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "seldom 의 뜻은?", ["좀처럼 ~않다", "자주", "항상", "가끔"], 0, "seldom = 좀처럼 ~않다. rarely와 비슷한 뜻입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "There were ___ many people that we left.", ["so", "such", "such a", "much"], 0, "many 앞에는 so를 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "They were ___ good friends.", ["such", "so", "so a", "such a"], 0, "복수명사 friends 앞에는 such를 씁니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "so/such를 바르게 쓴 문장은?", ["It was such an interesting book.", "It was so an interesting book.", "It was such interesting book.", "It was so interesting a book that very."], 0, "단수명사 앞에서 such + a/an + 형용사 + 명사 순서입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "asleep 의 뜻은?", ["잠든", "깨어 있는", "피곤한", "졸린"], 0, "asleep = 잠든. fall asleep은 '잠들다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The coffee is ___ hot to drink.", ["too", "enough", "much", "very much"], 0, "'너무 뜨거워서 마실 수 없다'는 too hot to drink입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "There are ___ many people here.", ["too", "enough", "much", "very"], 0, "many 앞에서 '너무 많다'는 too many입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Can you carry this?  B: ___ .", ["It's too heavy for me", "It's heavy too for me", "It's enough heavy for me", "It's too much heavy for me"], 0, "'내게 너무 무겁다'는 too heavy for me입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "noisy 의 뜻은?", ["시끄러운", "조용한", "따뜻한", "신선한"], 0, "noisy = 시끄러운. noise의 형용사형입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "My English is getting ___ .", ["better", "gooder", "more good", "best"], 0, "good의 비교급은 better입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "There are ___ cars at night.", ["fewer", "less", "few", "little"], 0, "셀 수 있는 cars에는 fewer를 씁니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "비교급을 바르게 쓴 문장은?", ["She's taller than her brother.", "She's more tall than her brother.", "She's taller that her brother.", "She's tallest than her brother."], 0, "짧은 형용사 tall의 비교급 taller + than입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "difference 의 뜻은?", ["차이", "비슷한", "비교", "결과"], 0, "difference = 차이. the difference between A and B는 'A와 B의 차이'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The weather is getting ___ .", ["better and better", "better and good", "more better and better", "best and best"], 0, "점점 더 좋아진다는 뜻은 비교급 and 비교급입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The more you practice, ___ you get.", ["the better", "better", "the best", "more better"], 0, "the + 비교급, the + 비교급 구문입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Is this one cheaper?  B: Yes, ___ .", ["it's much cheaper", "it's very cheaper", "it's more cheaper", "it's most cheaper"], 0, "비교급 앞에는 much를 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "progress 의 뜻은?", ["진전", "노력", "수준", "물가"], 0, "progress = 진전. make progress는 '진전을 이루다'입니다."),
   ],
  },
 ]

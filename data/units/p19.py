@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "My car isn't as new ___ yours.", ["as", "than", "that", "to"], 0, "as new as yours 형태입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "This film is ___ interesting than the book.", ["less", "least", "fewer", "little"], 0, "'덜 재미있는'은 less interesting than입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Is your room big?  B: Yes, ___ .", ["it's as big as yours", "it's as big than yours", "it's so big as yours", "it's big as yours as"], 0, "as + 형용사 + as 형태로 같은 정도를 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "twice 의 뜻은?", ["두 배", "절반", "4분의 1", "세 배"], 0, "twice = 두 배. twice as big as는 '~보다 두 배 큰'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Seoul is one of the biggest cities ___ Asia.", ["in", "of", "at", "on"], 0, "장소 범위에는 in을 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She's the tallest ___ the three sisters.", ["of", "in", "at", "from"], 0, "복수 대상 중에서는 of를 씁니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "최상급을 바르게 쓴 문장은?", ["It was the worst day of my life.", "It was worst day of my life.", "It was the most bad day of my life.", "It was worse day of my life."], 0, "bad의 최상급은 worst이고 the를 붙입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "record 의 뜻은?", ["기록", "상품", "대회", "정상"], 0, "record = 기록. break the record는 '기록을 깨다'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "어순이 바른 문장을 고르세요", "g2", "가장 자연스러운 어순은?", ["He speaks English very well.", "He speaks very well English.", "He very well speaks English.", "He English very well speaks."], 0, "목적어를 꾸미는 부사는 목적어 뒤에 옵니다."),
    ("bunpo", "어순이 바른 문장을 고르세요", "g2", "가장 자연스러운 어순은?", ["We often go to the cinema.", "We go often to the cinema.", "Often we go to cinema the.", "We go to the cinema often not."], 0, "빈도부사 often은 일반동사 앞에 옵니다."),
    ("bunsho", "어순이 바른 문장을 고르세요", "g1", "장소와 시간 순서가 바른 문장은?", ["They played football in the park on Sunday.", "They played football on Sunday in the park.", "They in the park played football on Sunday.", "They played in the park football on Sunday."], 0, "장소가 시간보다 앞에 오는 것이 자연스럽습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "post office 의 뜻은?", ["우체국", "슈퍼마켓", "도서관", "식당"], 0, "post office = 우체국. send a parcel은 '소포를 보내다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 위치를 고르세요", "g2", "He speaks English ___ .", ["fluently", "fluent", "fluent speak", "is fluent"], 0, "목적어 English 뒤에 방법 부사 fluently가 옵니다."),
    ("bunpo", "빈칸에 알맞은 위치를 고르세요", "g2", "They arrived at the airport ___ .", ["early", "earlily", "early at", "are early"], 0, "시간을 나타내는 부사 early는 문장 끝에 옵니다."),
    ("bunsho", "어순이 바른 문장을 고르세요", "g2", "부사 위치가 가장 자연스러운 문장은?", ["She carefully opened the box.", "She opened carefully the box slowly.", "She the box carefully opened.", "Carefully she the box opened it."], 0, "방법 부사 carefully가 동사 앞에 오는 자연스러운 형태입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "occasionally 의 뜻은?", ["가끔", "자주", "보통", "전혀"], 0, "occasionally = 가끔. sometimes와 비슷합니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "He has ___ left.", ["already", "yet", "still", "anymore"], 0, "'이미 떠났다'는 already입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I ___ smoke.", ["no longer", "not longer", "any longer", "no more than"], 0, "동사 앞에서 '더 이상 ~않다'는 no longer입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Do you still work there?  B: No, ___ .", ["I don't work there anymore", "I don't work there still", "I no work there anymore", "I not work there any longer"], 0, "부정문 + anymore 형태로 '더 이상 일하지 않는다'를 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "no longer 의 뜻은?", ["더 이상 ~아니다", "아직도", "이미", "곧"], 0, "no longer = 더 이상 ~아니다. not ... anymore와 같은 뜻입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ it was raining, we went out.", ["Even though", "Even", "Even if", "Even so"], 0, "실제로 비가 왔다는 사실에 대한 양보라 Even though입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ it rains, we'll go.", ["Even if", "Even though", "Even", "Even so"], 0, "아직 일어나지 않은 가정이라 Even if입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Did she say anything?  B: ___ .", ["She didn't even say goodbye", "She didn't say even goodbye", "She even didn't say goodbye", "She not even said goodbye"], 0, "even은 강조하는 말(didn't say) 앞에 놓습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "patience 의 뜻은?", ["인내", "재능", "태도", "친절"], 0, "patience = 인내. patient(참을성 있는)의 명사형입니다."),
   ],
  },
 ]

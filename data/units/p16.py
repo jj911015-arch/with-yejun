@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ students were late.", ["No", "None", "Nothing", "Not"], 0, "명사 앞에서 '아무도 없는'은 No입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Most ___ like music.", ["people", "of people", "peoples", "the of people"], 0, "most + 명사 형태로 of 없이 쓸 수 있습니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Did everyone agree?  B: ___ .", ["Most of them did, but not all", "Most them did, but not all", "Most of they did, but not all", "The most did, but not all"], 0, "most of + 대명사 목적격 them 형태입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "majority 의 뜻은?", ["대다수", "소수", "전체", "부분"], 0, "majority = 대다수. the majority of는 '~의 대다수'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ answer is correct. They are both wrong.", ["Neither", "Either", "Both", "All"], 0, "둘 다 틀렸다는 뜻이라 Neither입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "You can take ___ bus. They both go there.", ["either", "neither", "both", "any of"], 0, "둘 중 어느 것이든 괜찮다는 뜻이라 either입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Do you like tea or coffee?  B: ___ .", ["I like both", "I like both of", "I like the both", "I like neither of"], 0, "둘 다 좋아한다는 대답은 I like both입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "option 의 뜻은?", ["선택지", "중간", "추가의", "노래"], 0, "option = 선택지. Either option is fine은 '어느 쪽이든 괜찮다'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I read the ___ book.", ["whole", "all", "every", "most"], 0, "the whole + 단수명사로 '전체'를 강조합니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "He worked ___ day.", ["all", "whole", "every", "each"], 0, "all day는 '하루 종일'이라는 굳어진 표현입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "every를 바르게 쓴 문장은?", ["Every room has a window.", "Every rooms have a window.", "Every of the rooms has a window.", "Every room have a window."], 0, "every + 단수명사 + 단수 동사 형태입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "entire 의 뜻은?", ["전체의", "부분의", "매일의", "몇몇의"], 0, "entire = 전체의. the entire book은 '그 책 전체'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I exercise every ___ day.", ["other", "another", "others", "the other"], 0, "every other day는 '격일로'입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ seat was taken.", ["Every", "All", "Each of", "Both"], 0, "단수명사 seat와 was가 있으므로 Every입니다."),
    ("bunsho", "each와 every의 차이를 바르게 설명한 것을 고르세요", "g1", "each와 every의 차이는?", ["each는 하나하나 따로, every는 전체를 하나로 묶어 말한다", "each는 전체, every는 하나하나", "둘은 완전히 같다", "each는 사람에게만 쓴다"], 0, "each는 개별, every는 전체를 하나로 보는 느낌입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "receive 의 뜻은?", ["받다", "등록하다", "운동하다", "내다"], 0, "receive = 받다. receive a gift는 '선물을 받다'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The man ___ called you is my boss.", ["who", "which", "whom", "what"], 0, "전화한 사람이 주어 역할을 하므로 주격 who입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The people ___ we met were friendly.", ["that", "which", "whose", "what"], 0, "목적격 관계대명사라 that(또는 who/whom)을 씁니다."),
    ("bunsho", "관계대명사를 바르게 쓴 문장을 고르세요", "g1", "관계대명사가 바른 문장은?", ["This is the house that Jack built.", "This is the house who Jack built.", "This is the house whose Jack built.", "This is the house what Jack built."], 0, "집은 사물이라 that(또는 which)을 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "apartment 의 뜻은?", ["아파트", "발코니", "옥상", "손잡이"], 0, "apartment = 아파트. 영국식으로는 flat이라고 합니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "This is the place ___ we met.", ["where", "which", "who", "when"], 0, "장소를 나타내는 관계부사는 where입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The day ___ we met was rainy.", ["when", "where", "which", "who"], 0, "시간을 나타내는 관계부사는 when입니다."),
    ("bunsho", "관계대명사를 생략한 문장을 고르세요", "g1", "관계대명사가 생략된 문장은?", ["The film we watched was long.", "The film who we watched was long.", "The film whose we watched was long.", "The film watched we was long."], 0, "목적격 관계대명사 which/that이 생략된 형태입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "view 의 뜻은?", ["경치", "장소", "건물", "오솔길"], 0, "view = 경치, 전망. a view of the sea는 '바다 경치'입니다."),
   ],
  },
 ]

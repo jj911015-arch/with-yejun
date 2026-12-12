@@ -58,7 +58,5 @@ UNIT = {
   ("bunpo", "책 1.4 — 빈칸에 알맞은 형태를 고르세요", "g2", "The population of the world ___ very fast.", ["is increasing", "increases", "increased", "is increased"], 0, "요즘 계속 늘고 있는 변화라 현재진행 is increasing입니다. increases는 일반적 사실, is increased는 수동태입니다."),
   ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: What's all that noise? What's going on?  B: ___", ["The children are playing in the yard.", "The children play in the yard tomorrow.", "The children played in the yard since morning.", "Play the children in the yard."], 0, "지금 벌어지고 있는 일을 말하므로 현재진행 The children are playing이 자연스럽습니다."),
   ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Hello, Jane. ___ the party?  B: Yes, I'm having a great time.", ["Are you enjoying", "Do you enjoy", "Have you enjoyed", "You are enjoying"], 0, "지금 파티를 즐기고 있는 중이라 현재진행 의문문 Are you enjoying입니다."),
-  ("goi", "책 표현 — 뜻으로 알맞은 말을 고르세요", "w01", "noise 의 뜻은?", ["소음", "인구", "샤워", "순간"], 0, "noise = 소음. population은 인구, shower는 샤워, moment는 순간입니다."),
-  ("goi", "책 표현 — 뜻으로 알맞은 말을 고르세요", "w04", "moment 의 뜻은?", ["잠깐, 순간", "파티", "열심히", "인구"], 0, "moment = 잠깐, 순간. at the moment는 '지금'이라는 뜻으로 자주 씁니다."),
  ],
 }

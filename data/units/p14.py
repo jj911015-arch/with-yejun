@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She plays ___ piano.", ["the", "a", "an", "some"], 0, "악기를 연주할 때는 play the + 악기입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "We went to ___ cinema last night.", ["the", "a", "an", "some"], 0, "영화관에 가는 표현은 go to the cinema입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "악기 연주를 바르게 쓴 문장은?", ["He's learning the guitar.", "He's learning a guitar.", "He's learning guitar the.", "He's learning guitars."], 0, "악기를 배우거나 연주할 때는 the를 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "invent 의 뜻은?", ["발명하다", "발견하다", "고치다", "팔다"], 0, "invent = 발명하다. discover는 '발견하다'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ is in Asia.", ["Korea", "The Korea", "A Korea", "Koreas"], 0, "대부분의 나라 이름은 the 없이 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ is very deep.", ["Lake Baikal", "The Lake Baikal", "A Lake Baikal", "Baikal Lake the"], 0, "호수 이름은 the 없이 Lake Baikal로 씁니다."),
    ("bunsho", "the를 쓰는 이름을 고르세요", "g1", "the가 필요한 것은?", ["the Pacific Ocean", "Seoul", "Asia", "Mount Halla"], 0, "바다 이름에는 the를 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "continent 의 뜻은?", ["대륙", "섬", "사막", "계곡"], 0, "continent = 대륙. Asia, Europe은 대륙 이름입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "We flew from ___ Airport.", ["Incheon", "the Incheon", "a Incheon", "an Incheon"], 0, "공항 이름은 the 없이 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She studied at ___ University.", ["Harvard", "the Harvard", "a Harvard", "an Harvard"], 0, "대학 이름은 the 없이 씁니다."),
    ("bunsho", "the가 필요한 이름을 고르세요", "g1", "the를 붙여야 하는 것은?", ["the Times", "Seoul Station", "Incheon Airport", "Harvard University"], 0, "신문 이름에는 the를 붙입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "airport 의 뜻은?", ["공항", "역", "대학", "박물관"], 0, "airport = 공항. station은 역입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "My glasses ___ broken.", ["are", "is", "was", "has"], 0, "glasses는 한 쌍이라 복수 취급해 are를 씁니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "The news ___ good.", ["is", "are", "were", "have"], 0, "news는 -s로 끝나지만 단수 취급해 is를 씁니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g2", "복수 취급을 바르게 한 문장은?", ["These scissors are sharp.", "These scissors is sharp.", "This scissors are sharp.", "This scissors is sharp."], 0, "scissors는 복수 취급이라 These scissors are가 맞습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "mathematics 의 뜻은?", ["수학", "물리", "가위", "바지"], 0, "mathematics = 수학. -s로 끝나지만 단수 취급합니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "It's a ___ flight.", ["two-hour", "two-hours", "two hour's", "two hours"], 0, "숫자 + 명사가 형용사처럼 쓰일 때는 단수 two-hour입니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "It's a ___ house.", ["three-bedroom", "three-bedrooms", "three bedroom's", "three of bedroom"], 0, "three-bedroom처럼 숫자와 명사를 붙일 때 명사는 단수입니다."),
    ("bunsho", "어법상 바른 표현을 고르세요", "g1", "명사 + 명사를 바르게 쓴 것은?", ["a coffee cup", "a coffees cup", "a cup coffee", "a cup of coffee's"], 0, "커피를 담는 잔은 a coffee cup입니다. a cup of coffee는 '커피 한 잔'입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "star 의 뜻은?", ["별, 등급", "경주", "운전자", "정원"], 0, "star = 별. five-star hotel은 '5성급 호텔'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I don't remember the name ___ the book.", ["of", "from", "'s", "to"], 0, "사물의 이름은 of로 표현합니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ of the house is red.", ["The roof", "The roof's", "The roofs", "Roof"], 0, "사물의 부분은 of로 이어 the roof of the house입니다."),
    ("bunsho", "어법상 바른 표현을 고르세요", "g1", "아이들의 책을 바르게 쓴 것은?", ["the children's books", "the childrens' books", "the children books'", "the book of children's"], 0, "children은 불규칙 복수라 's를 붙여 children's books입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "cover 의 뜻은?", ["표지", "색", "모퉁이", "사전"], 0, "cover = 표지. the cover of the book은 '책 표지'입니다."),
   ],
  },
 ]

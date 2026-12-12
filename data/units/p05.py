@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ open the window, please?", ["Will you", "Do you", "Are you", "Did you"], 0, "상대에게 부탁하는 말은 Will you ...?로 시작합니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: These bags are heavy.  B: ___ .", ["I'll carry one for you", "I carry one for you", "I'm carrying one for you", "I carried one for you"], 0, "그 자리에서 돕겠다고 나서는 말이라 I'll carry가 자연스럽습니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: I'm going to be late.  B: ___ .", ["That's OK. I'll wait for you", "That's OK. I wait for you", "That's OK. I'm waiting for you", "That's OK. I waited for you"], 0, "앞으로 기다리겠다는 뜻이라 I'll wait가 자연스럽습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "promise 의 뜻은?", ["약속하다", "제안하다", "주문하다", "나르다"], 0, "promise = 약속하다. I promise I'll call you는 '전화할게, 약속해'입니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 위치를 고르세요", "g2", "She will ___ be late.", ["probably", "probable", "probability", "probables"], 0, "확신의 정도를 나타내는 부사 probably가 will 뒤에 옵니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Do you think the plan will work?  B: ___ .", ["In my opinion, it will", "In my opinion, it is", "In my opinion, it does", "In my opinion, it did"], 0, "미래에 대한 의견을 말하므로 it will로 받습니다."),
    ("bunsho", "확신의 정도가 가장 강한 문장을 고르세요", "g2", "확신이 가장 강한 문장은?", ["She will certainly come.", "She will probably come.", "Maybe she will come.", "I hope she will come."], 0, "certainly(확실히)가 가장 강한 확신이고, probably, maybe, I hope 순서로 약해집니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "opinion 의 뜻은?", ["의견", "시험", "약속", "예측"], 0, "opinion = 의견. In my opinion은 '내 생각에는'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Look at those clouds! It ___ rain.", ["'s going to", "will", "would", "is"], 0, "구름이라는 눈앞의 근거로 예측하므로 is going to입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: We need some bread.  B: ___ .", ["OK, I'll buy some", "OK, I'm going to buy some", "OK, I buy some", "OK, I bought some"], 0, "그 자리에서 결정한 일이라 I'll buy가 자연스럽습니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Why is she crying?  B: ___ .", ["I think she's going to cry more", "I think she cries more", "I think she cried more", "I think she cry more"], 0, "지금 눈앞의 상황으로 예측하므로 be going to를 씁니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w06", "appointment 의 뜻은?", ["예약, 약속", "면접", "초대", "의견"], 0, "appointment = 예약, 약속. have a dentist appointment는 '치과 예약이 있다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "By Friday I ___ the report.", ["'ll have finished", "'ll be finishing", "'ll finish", "finish"], 0, "금요일까지 완료해 놓을 일이라 미래완료 'll have finished입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "She ___ by the time we arrive.", ["'ll have left", "'ll be leaving", "'ll leave", "left"], 0, "우리가 도착할 시점까지 이미 떠나 있을 일이라 'll have left입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Can I call you at nine tomorrow?  B: ___ .", ["Sorry, I'll be working then", "Sorry, I work then", "Sorry, I worked then", "Sorry, I'll have worked then"], 0, "9시에 일하고 있을 중이라는 뜻이라 미래진행 I'll be working이 자연스럽습니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "by then 의 뜻은?", ["그때까지", "그때부터", "그동안", "그 후로"], 0, "by then = 그때까지. 미래완료와 함께 완료 시점을 나타냅니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "When I ___ this work, I'll take a break.", ["'ve finished", "finish to", "will finish", "am finish"], 0, "일을 끝낸 뒤라는 뜻으로 when + 현재완료 've finished를 씁니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "We'll go out if the weather ___ nice.", ["is", "will be", "was", "be"], 0, "if 뒤 미래의 일은 현재시제로 씁니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: I'll wait for you.  B: ___ .", ["OK, I'll call you when I'm ready", "OK, I'll call you when I'll be ready", "OK, I call you when I'm ready", "OK, I called you when I was ready"], 0, "when 뒤는 현재시제, 앞은 미래 will로 말합니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "unless 의 뜻은?", ["~하지 않으면", "~할 경우에 대비해", "~하자마자", "~에도 불구하고"], 0, "unless = ~하지 않으면. We'll go unless it rains는 '비가 오지 않으면 갈 거예요'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I haven't ___ sleep lately.", ["been able to", "able to", "could", "can"], 0, "현재완료에서는 can 대신 have been able to를 씁니다."),
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She ___ help us tomorrow.", ["will be able to", "will can", "will able to", "can will"], 0, "미래의 능력은 will be able to로 씁니다. will과 can은 함께 쓰지 않습니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: ___ the guitar?  B: A little, but not very well.", ["Can you play", "Are you play", "Do you can play", "Can you playing"], 0, "능력을 묻는 의문문은 Can you + 동사원형입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "manage 의 뜻은?", ["해내다", "성공하다", "능력", "가능한"], 0, "manage = 해내다. manage to finish는 '간신히 끝내다'입니다."),
   ],
  },
 ]

@@ -50,7 +50,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I wish I ___ harder.", ["had studied", "study", "have studied", "will study"], 0, "과거에 대한 후회는 I wish + had + 과거분사입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "She wishes she ___ that.", ["hadn't said", "didn't say", "hasn't said", "doesn't say"], 0, "그때 하지 않은 일을 후회하므로 had not + 과거분사, hadn't said입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: We missed the train.  B: ___ .", ["If we had left earlier, we wouldn't have missed it", "If we left earlier, we wouldn't miss it", "If we leave earlier, we won't miss it", "If we had left earlier, we won't miss it"], 0, "과거의 일을 가정하고 결과도 과거로 말하므로 had left ~ wouldn't have missed입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "if only 의 뜻은?", ["~라면 좋을 텐데", "~하지 않으면", "~하는 한", "~에도 불구하고"], 0, "if only = ~라면 좋을 텐데. 강한 아쉬움을 담습니다."),
   ],
  },
  {
@@ -102,7 +101,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I ___ you pass the exam.", ["hope", "wish", "hoped", "wishing"], 0, "실제로 가능한 일을 바랄 때는 hope + 현재시제입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I wish I ___ pass the exam.", ["could", "can", "will", "am"], 0, "지금 할 수 없는 일을 아쉬워하므로 wish + could입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: It's so noisy outside.  B: ___ .", ["I wish they would be quiet", "I wish they are quiet", "I wish they will be quiet", "I hope they would be quiet"], 0, "바뀌기를 바라는 마음은 I wish + would입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "complain 의 뜻은?", ["불평하다", "바라다", "멈추다", "생각하다"], 0, "complain = 불평하다. complain about은 '~에 대해 불평하다'입니다."),
   ],
  },
  {
@@ -154,7 +152,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The novel was written ___ a Korean author.", ["by", "from", "with", "of"], 0, "행동한 사람 앞에는 by를 씁니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "The office ___ every morning.", ["is cleaned", "cleans", "is cleaning", "cleaned"], 0, "사무실은 청소되는 대상이라 현재 수동태 is cleaned입니다."),
    ("bunsho", "능동태를 수동태로 바르게 바꾼 것을 고르세요", "g1", "The manager made the decision. →", ["The decision was made by the manager.", "The decision made by the manager.", "The decision is make by the manager.", "The manager was made the decision."], 0, "목적어를 주어로 세우고 be + 과거분사, 행동한 사람은 by로 붙입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "steal 의 뜻은?", ["훔치다", "사다", "부수다", "팔다"], 0, "steal = 훔치다. My car was stolen은 '내 차를 도둑맞았다'입니다."),
   ],
  },
  {
@@ -206,7 +203,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "The report ___ finished.", ["has been", "has being", "have been", "is been"], 0, "완료 수동태는 has been + 과거분사입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "The work ___ today.", ["must be finished", "must finished", "must being finished", "must to be finished"], 0, "조동사 뒤 수동태는 must be + 과거분사입니다."),
    ("bunsho", "어법상 바른 문장을 고르세요", "g1", "진행 수동태를 바르게 쓴 문장은?", ["The house was being painted when we arrived.", "The house was painting when we arrived.", "The house was being paint when we arrived.", "The house being painted when we arrived."], 0, "과거진행 수동태는 was being + 과거분사 painted입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "sold out 의 뜻은?", ["매진된", "지연된", "수리된", "서명된"], 0, "sold out = 매진된. The tickets have been sold out은 '표가 매진됐다'입니다."),
   ],
  },
  {
@@ -258,7 +254,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "He ___ last month.", ["got fired", "got fire", "get fired", "was got fired"], 0, "get + 과거분사로 '해고됐다'를 말합니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "I ___ in the rain.", ["got caught", "got catch", "get caught", "was get caught"], 0, "예상치 못한 일을 당했을 때 get + 과거분사로 말합니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g1", "A: Did you hear about Tom?  B: Yes, ___ .", ["he was told the news yesterday", "he told the news yesterday", "he was tell the news yesterday", "the news told him yesterday"], 0, "소식을 들은 사람을 주어로 하면 he was told가 됩니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w03", "fired 의 뜻은?", ["해고된", "승진한", "다친", "붙잡힌"], 0, "fired = 해고된. get fired는 '해고되다'입니다."),
   ],
  },
  {
@@ -310,7 +305,6 @@ UNITS = [
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g2", "You ___ wear a helmet here.", ["'re supposed to", "suppose to", "are suppose to", "'re supposed"], 0, "규칙에 따라 '~하기로 되어 있다'는 be supposed to + 동사원형입니다."),
    ("bunpo", "빈칸에 알맞은 형태를 고르세요", "g1", "She is said ___ the country.", ["to have left", "to leave", "leaving", "left"], 0, "과거의 일을 전할 때는 is said to have + 과거분사입니다."),
    ("bunsho", "대화가 자연스러운 것을 고르세요", "g2", "A: Where's the meeting?  B: ___ .", ["We're supposed to meet at six in the lobby", "We suppose meet at six in the lobby", "We're suppose to meet at six in the lobby", "We're supposed meeting at six in the lobby"], 0, "약속된 예정을 말하므로 are supposed to meet입니다."),
-   ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "be supposed to 의 뜻은?", ["~하기로 되어 있다", "~하고 싶다", "~할 수 있다", "~한 적이 있다"], 0, "be supposed to = ~하기로 되어 있다. 규칙·약속·예정을 나타냅니다."),
   ],
  },
 ]
