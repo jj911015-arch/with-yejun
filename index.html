@@ -2673,7 +2673,7 @@ function startDailyQuiz() {
       if (g && g.all) { dailyMarkDone(); markStudy('daily'); }
       else if (currentTab === 'studytoday' || currentTab === 'exercises') renderCurrent();
       else if (currentTab === 'home') renderHome();
-      toast((dailyIsToday() ? '오늘의 ' : '이 날의 ') + set.quiz.length + '문제 완료 · 틀린 문제는 복습 탭에 쌓였어요');
+      toast('Exercises ' + set.quiz.length + '문제 완료 · 틀린 문제는 복습 탭에 쌓였어요');
     }
   });
 }
