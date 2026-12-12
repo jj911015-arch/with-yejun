@@ -403,7 +403,7 @@ EXERCISES = {
  44: [
   ("bunpo", "빈칸에 알맞은 형태를 고르세요",
    "g1", "I need to ___ my watch repaired.",
-   ["have", "do", "make", "get done"], 0,
+   ["have", "do", "make", "let"], 0,
    "남에게 맡겨 고치게 하는 것은 have something done입니다."),
  ],
 
@@ -1058,7 +1058,7 @@ EXERCISES = {
  # ── Unit 126 · 명사 + 전치사 ────────────────────────────────────────────
  126: [
   ("bunpo", "빈칸에 알맞은 말을 고르세요",
-   "g2", "his attitude ___ work",
+   "g2", "She has a very positive attitude ___ work.",
    ["to", "on", "for", "of"], 0,
    "attitude to/towards something으로 '~에 대한 태도'를 말합니다."),
  ],
