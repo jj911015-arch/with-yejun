@@ -1014,9 +1014,74 @@ input[type="number"].field-num:focus{outline:2px solid #BFDBFE;outline-offset:1p
   .fc-front{font-size:21px}
 }
 
+/* ---------- 첫 화면 잠금 (4자리 PIN) ---------- */
+body.locked{overflow:hidden}
+.lock{
+  position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;
+  padding:28px 22px calc(28px + env(safe-area-inset-bottom));
+  background:radial-gradient(120% 80% at 50% 0%,#E8F0FF 0%,#F3F4F6 55%,#EEF0F4 100%);
+  opacity:1;transition:opacity .26s ease;
+}
+.lock.out{opacity:0;pointer-events:none}
+.lock-inner{width:100%;max-width:340px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.lock-logo{width:64px;height:64px;border-radius:16px;object-fit:cover;background:var(--surface);box-shadow:0 10px 26px rgba(37,99,235,.22)}
+.lock-title{font-size:20px;font-weight:800;letter-spacing:.2px;margin-top:14px}
+.lock-sub{font-size:13px;color:var(--ink-2);margin-top:5px}
+.lock-dots{display:flex;gap:14px;margin-top:22px;height:16px}
+.lock-dots i{width:13px;height:13px;border-radius:50%;border:1.5px solid #B9C3D3;background:transparent;transition:background .15s ease,transform .15s ease,border-color .15s ease}
+.lock-dots i.on{background:var(--primary);border-color:var(--primary);transform:scale(1.12)}
+.lock-msg{min-height:20px;margin-top:12px;font-size:12.5px;font-weight:600;color:var(--bad)}
+.lock-pad{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;margin-top:16px}
+.lock-pad button{
+  height:62px;border-radius:18px;background:var(--surface);border:1px solid var(--line);
+  font-size:22px;font-weight:700;color:var(--ink);box-shadow:0 1px 2px rgba(31,39,51,.05);
+  display:flex;align-items:center;justify-content:center;transition:transform .08s ease,background .12s ease;
+}
+.lock-pad button:active{transform:scale(.96);background:var(--primary-soft)}
+.lock-pad .lock-del{font-size:18px;color:var(--ink-2)}
+.lock-pad .is-blank{visibility:hidden}
+.lock-foot{font-size:11.5px;color:var(--ink-3);margin-top:20px;line-height:1.6}
+.lock.shake .lock-inner{animation:lockShake .42s cubic-bezier(.36,.07,.19,.97)}
+@keyframes lockShake{
+  10%,90%{transform:translateX(-2px)}
+  20%,80%{transform:translateX(4px)}
+  30%,50%,70%{transform:translateX(-7px)}
+  40%,60%{transform:translateX(7px)}
+}
+
 </style>
 </head>
 <body>
+<div class="lock" id="lockScreen" role="dialog" aria-modal="true" aria-label="잠금 화면 — 4자리 PIN 입력">
+  <div class="lock-inner">
+    <img class="lock-logo" src="assets/logo-yejun.png?v=2" alt="" width="64" height="64" decoding="async">
+    <p class="lock-title">with예준</p>
+    <p class="lock-sub">4자리 PIN을 입력해 주세요</p>
+    <div class="lock-dots" id="lockDots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="lock-msg" id="lockMsg" role="status" aria-live="polite"></p>
+    <div class="lock-pad" id="lockPad">
+      <button type="button" data-lockkey="1" aria-label="1">1</button>
+      <button type="button" data-lockkey="2" aria-label="2">2</button>
+      <button type="button" data-lockkey="3" aria-label="3">3</button>
+      <button type="button" data-lockkey="4" aria-label="4">4</button>
+      <button type="button" data-lockkey="5" aria-label="5">5</button>
+      <button type="button" data-lockkey="6" aria-label="6">6</button>
+      <button type="button" data-lockkey="7" aria-label="7">7</button>
+      <button type="button" data-lockkey="8" aria-label="8">8</button>
+      <button type="button" data-lockkey="9" aria-label="9">9</button>
+      <button type="button" data-lockkey="del" class="lock-del" aria-label="한 자리 지우기">⌫</button>
+      <button type="button" data-lockkey="0" aria-label="0">0</button>
+      <button type="button" class="is-blank" tabindex="-1" aria-hidden="true" disabled>·</button>
+    </div>
+    <p class="lock-foot">이 기기에서만 열리는 개인 학습 앱이에요.<br>브라우저를 닫으면 다시 잠깁니다.</p>
+  </div>
+</div>
+<script>/* 이 탭에서 이미 잠금을 풀었으면 첫 페인트 전에 잠금 화면을 감춥니다 */
+(function(){try{
+  if(sessionStorage.getItem('yj-lock')==='1'){var s=document.getElementById('lockScreen');if(s)s.style.display='none';}
+  else{document.body.classList.add('locked');}
+}catch(e){}})();
+</script>
 <div class="app">
   <header class="topbar">
     <div class="brand">
@@ -8577,6 +8642,92 @@ function init() {
 
   /* 이 페이지는 루트 PWA의 서비스 워커를 등록하지 않습니다. */
 }
+
+/* ---------------- 첫 화면 잠금 — 4자리 PIN ----------------
+   PIN 원문은 코드에 두지 않습니다. 해시로만 비교하고, 해제 상태는
+   sessionStorage에만 기록해 새로고침·탭 전환에는 유지되지만
+   브라우저(탭)를 닫으면 다시 잠깁니다. */
+const LOCK_STORE_KEY = 'yj-lock';
+const LOCK_SALT = 'with-yejun|v1|';
+const LOCK_HASH_SHA256 = 'bcfd99f484cca355217473e665c6761f6de675a23b72f94417fa3980aa130dc9';
+const LOCK_HASH_FNV = '5562b50f';
+const lockState = { buf: '', busy: false };
+function lockFnva(str) {
+  let h = 2166136261;
+  const t = String(str);
+  for (let i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return ('0000000' + (h >>> 0).toString(16)).slice(-8);
+}
+function lockSha256(str) {
+  const bytes = new TextEncoder().encode(str);
+  return crypto.subtle.digest('SHA-256', bytes).then(function (d) {
+    return Array.prototype.map.call(new Uint8Array(d), function (b) { return ('0' + b.toString(16)).slice(-2); }).join('');
+  });
+}
+function lockVerify(pin) {
+  const text = LOCK_SALT + pin;
+  if (window.crypto && crypto.subtle && window.TextEncoder) {
+    return lockSha256(text).then(function (hex) { return hex === LOCK_HASH_SHA256; })
+      .catch(function () { return lockFnva(text) === LOCK_HASH_FNV; });
+  }
+  return Promise.resolve(lockFnva(text) === LOCK_HASH_FNV);
+}
+function lockDraw() {
+  $$('#lockDots i').forEach(function (d, i) { d.classList.toggle('on', i < lockState.buf.length); });
+}
+function lockMsg(text) { const m = $('#lockMsg'); if (m) m.textContent = text || ''; }
+function lockReset(msg) { lockState.buf = ''; lockDraw(); lockMsg(msg || ''); }
+function lockWrong() {
+  const scr = $('#lockScreen');
+  lockReset('PIN이 맞지 않아요. 다시 입력해 주세요.');
+  if (scr) { scr.classList.remove('shake'); void scr.offsetWidth; scr.classList.add('shake'); }
+}
+function lockOpen() {
+  try { sessionStorage.setItem(LOCK_STORE_KEY, '1'); } catch (e) {}
+  document.body.classList.remove('locked');
+  const scr = $('#lockScreen');
+  if (scr) {
+    scr.classList.add('out');
+    setTimeout(function () { scr.style.display = 'none'; }, 300);
+  }
+}
+function lockSubmit() {
+  if (lockState.busy || lockState.buf.length !== 4) return;
+  lockState.busy = true;
+  lockVerify(lockState.buf).then(function (ok) {
+    lockState.busy = false;
+    if (ok) lockOpen(); else lockWrong();
+  }, function () { lockState.busy = false; lockWrong(); });
+}
+function lockPress(key) {
+  if (lockState.busy) return;
+  if (key === 'del') { lockState.buf = lockState.buf.slice(0, -1); lockMsg(''); lockDraw(); return; }
+  if (!/^[0-9]$/.test(key)) return;
+  if (lockState.buf.length >= 4) lockState.buf = '';
+  lockState.buf += key;
+  lockMsg('');
+  lockDraw();
+  if (lockState.buf.length === 4) setTimeout(lockSubmit, 90);
+}
+function initLock() {
+  const scr = $('#lockScreen');
+  if (!scr) return;
+  let unlocked = false;
+  try { unlocked = sessionStorage.getItem(LOCK_STORE_KEY) === '1'; } catch (e) {}
+  if (unlocked) { scr.style.display = 'none'; document.body.classList.remove('locked'); return; }
+  scr.style.display = '';
+  document.body.classList.add('locked');
+  $$('#lockPad button[data-lockkey]').forEach(function (b) {
+    b.addEventListener('click', function () { lockPress(b.getAttribute('data-lockkey')); });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!document.body.classList.contains('locked')) return;
+    if (e.key === 'Backspace') { e.preventDefault(); lockPress('del'); return; }
+    if (/^[0-9]$/.test(e.key)) { e.preventDefault(); lockPress(e.key); }
+  });
+  lockDraw();
+}
+initLock();
 
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
 else init();
