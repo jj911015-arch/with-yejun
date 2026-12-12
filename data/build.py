@@ -18,6 +18,10 @@ import json, os, sys, glob, importlib.util
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from exercises import EXERCISES  # 유닛별 Exercises 문장 연습문제 (발음·어휘 문제 대체)
+from exercises_more import MORE_EXERCISES  # Unit 2~142 유닛당 추가 9문항 (15문항 완성)
+
+for _n, _qs in MORE_EXERCISES.items():
+    EXERCISES.setdefault(_n, []).extend(_qs)
 
 # 이 유닛들은 유닛 파일의 문제 대신 EXERCISES 의 문제만 씁니다 (책 Exercises 그대로).
 REPLACE_ALL_QUESTIONS = {1}
@@ -100,8 +104,10 @@ def build(allow_missing=False):
             problems.append("unit %d: %d words (6~12)" % (n, nw))
         if not (1 <= ng <= 2):
             problems.append("unit %d: %d grammar (1~2)" % (n, ng))
-        if not (5 <= len(unit_qs) <= 10):
-            problems.append("unit %d: %d questions (5~10)" % (n, len(unit_qs)))
+        # Unit 1은 책 Exercises 1.1~1.4 전체, 나머지 유닛은 15문항까지 씁니다.
+        max_q = 30 if n in REPLACE_ALL_QUESTIONS else 20
+        if not (5 <= len(unit_qs) <= max_q):
+            problems.append("unit %d: %d questions (5~%d)" % (n, len(unit_qs), max_q))
         nex = sum(len(g["ex"]) for g in u["grammar"])
         if not (8 <= nex <= 14):
             problems.append("unit %d: %d examples (8~14)" % (n, nex))

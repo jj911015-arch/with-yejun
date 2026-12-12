@@ -1513,7 +1513,7 @@ function rubyHTML(text) {
 const KEY = 'demo-yejun-english-v1';
 /* english-curriculum.json 구성 버전 — 값이 바뀌면 오늘의 학습 일차를 1일차부터 다시 셉니다.
    (그래머 인 유즈 개편처럼 유닛·표현 id가 전부 바뀔 때 지난 일차 기록이 섞이지 않게) */
-const DAILY_CURR_VER = 5;
+const DAILY_CURR_VER = 6;
 function defaultState() {
   return {
     v: 1,
@@ -2333,7 +2333,7 @@ let currLoading = false;
 function loadCurriculum() {
   if (CURR || currLoading) return;
   currLoading = true;
-  fetch('./english-curriculum.json?v=5', { cache: 'no-store' })
+  fetch('./english-curriculum.json?v=6', { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (j) {
       if (!j || !j.stages || !j.stages.main) throw new Error('bad');
@@ -3062,9 +3062,10 @@ function renderStudyToday() {
 function exerciseItemsHTML(list) {
   return list.map(function (q, i) {
     const ans = q.options[q.answer] || '';
-    const full = String(q.prompt || '').replace('___', ans)
-      .replace(/ '([a-z])/g, "'$1")
-      .replace(/\s+([,.?])/g, '$1');
+    /* 빈칸이 두 곳인 문항은 정답을 'A · B'로 적었으므로 차례로 채웁니다. */
+    let full = String(q.prompt || '');
+    String(ans).split(' · ').forEach(function (p) { full = full.replace('___', p); });
+    full = full.replace(/ '([a-z])/g, "'$1").replace(/\s+([,.?])/g, '$1');
     const korean = /[\uAC00-\uD7A3]/.test(String(q.prompt || ''));
     const no = dailyExerciseNo(q) || (i + 1);
     const found = /Exercises\s+(\d+\.\d+)/.exec(String(q.sub || ''));
