@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "updatedAt": "2026-12-12",
   "note": "홍주리 님의 냉장고·냉동고 재료 목록 (2026-12-12 채팅 등록)",
   "items": [
@@ -215,19 +215,18 @@
     },
     {
       "id": "freezer-almondbreeze-5",
-      "name": "아몬드브리즈",
-      "en": "Almond Breeze",
+      "name": "아몬드브리즈 언스위트 190ml",
+      "en": "Almond Breeze Unsweetened 190ml",
       "place": "freezer",
       "qty": "5개",
-      "memo": "4개 남으면 최저가 비교 알림 (언스위트/오리지널 확인)",
+      "memo": "4개 남으면 네이버·컬리·쿠팡 최저가 비교",
       "src": "seed",
       "nutri": {
-        "kcal": 40,
-        "carb": 1.5,
+        "kcal": 35,
+        "carb": 0.8,
         "protein": 1,
         "fat": 3,
-        "serving": "1팩(190ml)",
-        "est": true
+        "serving": "1팩(190ml)"
       }
     }
   ]
