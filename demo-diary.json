@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "note": "with예준 — 매일 영어 일기 첨삭본. original(내가 쓴 그대로) → v1(원문 살린 교정) → v2(원어민 회화). 각 버전은 앱의 🔊 버튼으로 바로 들을 수 있습니다.",
+  "entries": {
+    "2026-12-12": {
+      "original": "I wake up ealry vary ealry. Maybe 4:30am. I ate scorne.. why am i ate something i dont know.... i ate scorne and i sleeped again because i 혈당스파이크 맞았어",
+      "v1": "I woke up early—very early, maybe around 4:30 a.m. I ate a scone. Why did I eat something at that hour? I don't know... I ate the scone and went back to sleep because I got a blood sugar spike!",
+      "v2": "I woke up super early today, like 4:30 a.m. For some reason, I ended up eating a scone. Honestly, I don't even know why I ate it, and then I crashed right back to sleep from the blood sugar spike!",
+      "tip": "wake → woke, eat → ate, sleep → slept 과거형을 바로잡고, '혈당스파이크 맞았어'는 got a blood sugar spike로 옮겼어요."
+    }
+  }
+}

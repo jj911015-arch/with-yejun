@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#EFF6FF">
-<meta name="description" content="예준과 함께하는 그래머 인 유즈 중급(Grammar in Use Intermediate) Unit 1~24 책 예문 정독·말하기 학습 + 데일리 루틴·냉장고 관리.">
+<meta name="description" content="예준과 함께하는 그래머 인 유즈 중급(Grammar in Use Intermediate) Unit 1~142 책 예문 정독·말하기 학습 + 데일리 루틴·냉장고 관리.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -839,7 +839,7 @@ input[type="number"].field-num:focus{outline:2px solid #BFDBFE;outline-offset:1p
 .n3-dst b{display:block;font-size:14px;font-weight:800;letter-spacing:-.3px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .n3-dst span{display:block;font-size:9.5px;color:var(--ink-3);margin-top:1px;line-height:1.3}
 .n3-ed-l{display:block;font-size:11px;font-weight:700;color:var(--ink-2);margin:12px 0 5px}
-/* ---------- 📖 오늘의 학습 — Unit 1~24 매일 한 유닛 ---------- */
+/* ---------- 📖 오늘의 학습 — Unit 1~142 매일 한 유닛 ---------- */
 .ds-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 /* 오늘의 학습 날짜 이동 — 루틴 탭과 같은 형태 */
 .ds-daynav{padding:9px 11px}
@@ -852,6 +852,44 @@ input[type="number"].field-num:focus{outline:2px solid #BFDBFE;outline-offset:1p
 .ds-stage{min-height:34px;padding:0 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--ink-2);flex:none;font-variant-numeric:tabular-nums}
 .ds-stage.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 3px 9px rgba(37,99,235,.22)}
 .ds-stage small{font-weight:600;font-size:10px;opacity:.72;margin-left:4px}
+/* 연속 유닛 트랙 — Unit N / 142 · 유닛 이동 */
+.ds-unitnav{display:flex;align-items:stretch;gap:8px;padding:10px}
+.ds-unav{width:44px;min-height:52px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line);font-size:20px;font-weight:800;color:var(--ink-2);flex:none}
+.ds-unav:disabled{opacity:.35}
+.ds-ujump{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;padding:8px 14px;border-radius:14px;background:var(--primary);color:#fff;text-align:left;min-height:52px}
+.ds-ujump b{font-size:17px;font-weight:800;letter-spacing:-.3px}
+.ds-ujump b small{font-size:12px;font-weight:700;opacity:.8}
+.ds-ujump span{font-size:11px;opacity:.92;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ds-uprog{padding:0 12px 10px}
+.ds-uprog b{display:block;margin-top:5px;font-size:11px;color:var(--ink-3);font-weight:700}
+.uj-now{display:flex;gap:6px;margin:6px 0 10px}
+.uj-now .btn{flex:1;padding:0 8px;font-size:12px;min-height:36px}
+.uj-group{margin-top:12px}
+.uj-gh{position:sticky;top:0;background:var(--surface);padding:4px 2px 6px;font-size:12px;font-weight:800;color:var(--ink-2);z-index:1}
+.uj-gh small{font-weight:600;color:var(--ink-3);font-size:10.5px}
+.uj-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.uj-u{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:52px;padding:7px 8px;border-radius:11px;border:1px solid var(--line);background:var(--surface-2);text-align:left}
+.uj-u b{font-size:15px;font-weight:800;letter-spacing:-.2px;color:var(--ink)}
+.uj-u span{font-size:9.5px;line-height:1.25;color:var(--ink-3);max-height:24px;overflow:hidden}
+.uj-u.done{border-color:var(--primary);background:var(--primary-soft)}
+.uj-u.cur{background:var(--primary);border-color:var(--primary)}
+.uj-u.cur b,.uj-u.cur span{color:#fff}
+.uj-u i{position:absolute;top:5px;right:6px;font-style:normal;font-size:10px;color:var(--primary);font-weight:800}
+.uj-u.cur i{color:#fff}
+@media (max-width:360px){.uj-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 일기 첨수 */
+.ds-corr{padding:14px 15px}
+.dx-orig{background:var(--surface-2);border-radius:11px;padding:9px 11px;margin:6px 0 10px}
+.dx-orig b{font-size:11px;color:var(--ink-3);font-weight:800}
+.dx-orig p{margin:4px 0 0;font-size:12.5px;line-height:1.65;color:var(--ink-2)}
+.dx-ver{border:1px solid var(--line);border-radius:12px;padding:9px 11px;margin-top:8px}
+.dx-ver.v1{background:var(--surface)}
+.dx-ver.v2{background:var(--primary-soft);border-color:var(--primary-soft)}
+.dx-vh{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.dx-vh b{font-size:11.5px;font-weight:800;color:var(--primary)}
+.dx-sp{width:34px;height:34px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:15px;flex:none}
+.dx-ver p{margin:5px 0 0;font-size:13.5px;line-height:1.7;color:var(--ink)}
+.dx-tip{margin:10px 0 0;font-size:11.5px;line-height:1.6;color:var(--ink-3)}
 .ds-autotag{margin-left:auto;font-size:10.5px;color:var(--ink-3);white-space:nowrap}
 .ds-hero{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:15px 16px}
 .ds-hero-top{display:flex;align-items:baseline;gap:8px}
@@ -1393,7 +1431,7 @@ function rubyHTML(text) {
 const KEY = 'demo-yejun-english-v1';
 /* english-curriculum.json 구성 버전 — 값이 바뀌면 오늘의 학습 일차를 1일차부터 다시 셉니다.
    (그래머 인 유즈 개편처럼 유닛·표현 id가 전부 바뀔 때 지난 일차 기록이 섞이지 않게) */
-const DAILY_CURR_VER = 3;
+const DAILY_CURR_VER = 4;
 function defaultState() {
   return {
     v: 1,
@@ -1471,9 +1509,9 @@ function normalizeDaily(raw) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(k)) return;
       const d = r.days[k];
       if (!d || typeof d !== 'object') return;
-      const day = { stage: /^(im12|im3|ih)$/.test(String(d.stage || '')) ? String(d.stage) : '', done: !!d.done, by: {} };
+      const day = { stage: /^(main|im12|im3|ih)$/.test(String(d.stage || '')) ? String(d.stage) : '', unit: Math.max(0, Math.min(142, Number(d.unit) || 0)), done: !!d.done, by: {} };
       const by = d.by && typeof d.by === 'object' ? d.by : {};
-      ['im12', 'im3', 'ih'].forEach(function (sid) {
+      ['main', 'im12', 'im3', 'ih'].forEach(function (sid) {
         const b = by[sid];
         if (!b || typeof b !== 'object') return;
         day.by[sid] = {
@@ -1491,8 +1529,8 @@ function normalizeDaily(raw) {
   if (r.assigned && typeof r.assigned === 'object') {
     Object.keys(r.assigned).forEach(function (sid) {
       const a = r.assigned[sid];
-      if (!/^(im12|im3|ih)$/.test(sid) || !a || !/^\d{4}-\d{2}-\d{2}$/.test(String(a.d || ''))) return;
-      const n = Math.max(1, Math.min(10, Number(a.n) || 1));
+      if (!/^(main|im12|im3|ih)$/.test(sid) || !a || !/^\d{4}-\d{2}-\d{2}$/.test(String(a.d || ''))) return;
+      const n = Math.max(1, Math.min(142, Number(a.n) || 1));
       out.assigned[sid] = { d: String(a.d), n: n };
     });
   }
@@ -2209,14 +2247,14 @@ function renderHome() {
     '</div></div>';
 }
 
-/* ---------------- 📖 오늘의 학습 — 그래머 인 유즈 3단계 맞춤 ----------------
-   날짜에 맞는 단계(1단계 Unit 1~8 → 2단계 Unit 9~16 → 3단계 Unit 17~24)의
-   유닛 예문 12개 · 핵심 표현 12개 · 연습문제 10개를 매일 새로 냅니다.
-   예문·표현·문제를 채우면 📘 그래머 인 유즈 로드맵의 오늘 체크가 자동으로 채워집니다. */
+/* ---------------- 📖 오늘의 학습 — Unit 1~142 하루 한 유닛 ----------------
+   1단계·2단계 구분 없이 Unit 1부터 142까지 하루 한 유닛씩 이어서 공부합니다.
+   (1일차 = Unit 1 … 142일차 = Unit 142) 원하는 유닛으로는 바로 이동할 수 있습니다.
+   유닛 예문·핵심 표현·연습문제를 채우면 📘 그래머 인 유즈 로드맵의 오늘 체크가 자동으로 채워집니다. */
+const TRACK_ID = 'main';
+const UNIT_TOTAL = 142;
 const DAILY_STAGES = [
-  { id: 'im12', label: '1단계', name: 'Unit 1~8 · 현재진행·현재·과거·현재완료', from: '2026-12-01', to: '2027-01-31' },
-  { id: 'im3', label: '2단계', name: 'Unit 9~16 · 현재완료 심화·과거완료·미래·조동사', from: '2027-02-01', to: '2027-04-30' },
-  { id: 'ih', label: '3단계', name: 'Unit 17~24 · 의무·가정법·수동·관계사·전치사', from: '2027-05-01', to: '2027-07-31' }
+  { id: TRACK_ID, label: 'Unit 1~142', name: '그래머 인 유즈 중급 전체 142유닛', from: '2026-12-01', to: '2027-12-31' }
 ];
 let CURR = null;          /* english-curriculum.json */
 let currFailed = false;
@@ -2225,10 +2263,10 @@ let currLoading = false;
 function loadCurriculum() {
   if (CURR || currLoading) return;
   currLoading = true;
-  fetch('./english-curriculum.json?v=3', { cache: 'no-store' })
+  fetch('./english-curriculum.json?v=4', { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (j) {
-      if (!j || !j.stages || !j.stages.im12 || !j.stages.im3 || !j.stages.ih) throw new Error('bad');
+      if (!j || !j.stages || !j.stages.main) throw new Error('bad');
       CURR = j; currFailed = false; currLoading = false;
       refreshDailyViews();
     })
@@ -2270,61 +2308,50 @@ function dailyStageMeta(id) {
   for (let i = 0; i < DAILY_STAGES.length; i++) if (DAILY_STAGES[i].id === id) return DAILY_STAGES[i];
   return DAILY_STAGES[0];
 }
-function dailyAutoStageFor(k) {
-  const t = k || dkey();
-  for (let i = 0; i < DAILY_STAGES.length; i++) {
-    const s = DAILY_STAGES[i];
-    if (t >= s.from && t <= s.to) return s.id;
-  }
-  return t < DAILY_STAGES[0].from ? 'im12' : 'ih';
-}
-function dailyAutoStage() { return dailyAutoStageFor(dkey()); }
-/* ── 누적 학습량 기준 일차 ─────────────────────────────────────────────
-   달력 날짜가 아니라 '목표를 다 채운 학습일 수 + 1'이 오늘의 일차입니다.
-   그래서 처음 시작한 날은 언제나 1일차이고, 하루 안에서는 일차가 바뀌지 않습니다. */
-function dailyDayCount(sid) {
-  const days = (S.daily && S.daily.days) || {};
-  let n = 0;
-  Object.keys(days).forEach(function (k) {
-    const d = days[k];
-    if (d && d.done && d.stage === sid) n++;
-  });
-  return n;
-}
+function dailyAutoStageFor(k) { return TRACK_ID; }
+function dailyAutoStage() { return TRACK_ID; }
+/* ── 연속 유닛 트랙 ───────────────────────────────────────────────────
+   달력 날짜가 아니라 '끝낸 유닛 다음 유닛'이 오늘의 유닛입니다.
+   1일차 = Unit 1 … 142일차 = Unit 142, 원하는 유닛으로는 직접 이동할 수 있습니다. */
 function dailyMaxDay(sid) {
-  const c = CURR && CURR.stages && CURR.stages[sid];
-  return (c && c.days && c.days.length) || 10;
+  const c = CURR && CURR.stages && CURR.stages[TRACK_ID];
+  return (c && c.days && c.days.length) || UNIT_TOTAL;
 }
-/* 그 날짜 전에 목표까지 끝낸 학습일 수 — 지난 날짜의 일차를 그대로 되짚는 데 씁니다. */
-function dailyDoneBefore(sid, k) {
+function dailyDoneUnits() {
+  const m = {};
   const days = (S.daily && S.daily.days) || {};
-  let n = 0;
-  Object.keys(days).forEach(function (d) {
-    const v = days[d];
-    if (v && v.done && v.stage === sid && d < k) n++;
+  Object.keys(days).forEach(function (k) {
+    const v = days[k];
+    if (v && v.done && Number(v.unit) > 0) m[Number(v.unit)] = true;
   });
-  return n;
+  return m;
 }
-function dailyDayNo(sid) {
+function dailyUnitNow() {
   if (!S.daily || typeof S.daily !== 'object') S.daily = { days: {} };
-  if (!S.daily.assigned || typeof S.daily.assigned !== 'object') S.daily.assigned = {};
-  const k = dailyK();
-  const today = dkey();
-  const cur = S.daily.assigned[sid];
-  if (cur && cur.d === k && cur.n > 0) return cur.n;
-  const dayRec = S.daily.days && S.daily.days[k];
-  const dayDone = !!(dayRec && dayRec.done && dayRec.stage === sid);
-  /* 지난 날짜는 '그날까지 끝낸 학습일 수 + 1'로 되짚어, 그날 보던 일차를 그대로 보여줍니다. */
-  let n = k < today ? dailyDoneBefore(sid, k) + 1
-    : (dayDone ? dailyDayCount(sid) : dailyDayCount(sid) + 1);
-  n = Math.max(1, Math.min(dailyMaxDay(sid), n));
-  /* 오늘 일차만 하루 안에서 고정합니다(지난 날짜는 볼 때마다 같은 값으로 계산). */
+  if (!S.daily.days || typeof S.daily.days !== 'object') S.daily.days = {};
+  const k = dailyK(), today = dkey();
+  const max = dailyMaxDay();
+  const rec = S.daily.days[k];
+  if (rec && Number(rec.unit) > 0) return Math.max(1, Math.min(max, Number(rec.unit)));
+  /* 그 날짜 전에 끝낸 마지막 유닛 + 1, 또는 그 전에 배정만 된 유닛 */
+  let maxDone = 0, maxUnit = 0;
+  Object.keys(S.daily.days).forEach(function (d) {
+    const v = S.daily.days[d];
+    if (!v || d >= k) return;
+    const u = Number(v.unit) || 0;
+    if (v.done && u > maxDone) maxDone = u;
+    if (u > maxUnit) maxUnit = u;
+  });
+  let n = Math.max(1, maxDone + 1, maxUnit);
+  n = Math.max(1, Math.min(max, n));
   if (k === today) {
-    S.daily.assigned[sid] = { d: k, n: n };
+    const r = dailyDay(true);
+    r.unit = n;
     save();
   }
   return n;
 }
+function dailyDayNo(sid) { return dailyUnitNow(); }
 function dailyDay(create) {
   if (!S.daily || typeof S.daily !== 'object') S.daily = { days: {} };
   if (!S.daily.days || typeof S.daily.days !== 'object') S.daily.days = {};
@@ -2332,36 +2359,76 @@ function dailyDay(create) {
   let d = S.daily.days[k];
   if (!d) {
     if (!create) return null;
-    d = { stage: '', by: {} };
+    d = { stage: TRACK_ID, by: {} };
     S.daily.days[k] = d;
   }
   if (!d.by || typeof d.by !== 'object') d.by = {};
   return d;
 }
-function dailyStage() {
-  const d = dailyDay(false);
-  const st = d && d.stage;
-  return /^(im12|im3|ih)$/.test(String(st || '')) ? st : dailyAutoStageFor(dailyK());
-}
+function dailyStage() { return TRACK_ID; }
 function dailyBy(sid, create) {
   const d = dailyDay(create);
   if (!d) return { words: {}, gram: {}, quizDone: false, quizOk: 0 };
-  if (!d.by[sid] || typeof d.by[sid] !== 'object') {
+  const key = TRACK_ID;
+  if (!d.by[key] || typeof d.by[key] !== 'object') {
     if (!create) return { words: {}, gram: {}, quizDone: false, quizOk: 0 };
-    d.by[sid] = { words: {}, gram: {}, quizDone: false, quizOk: 0 };
+    d.by[key] = { words: {}, gram: {}, quizDone: false, quizOk: 0 };
   }
-  const b = d.by[sid];
+  const b = d.by[key];
   if (!b.words || typeof b.words !== 'object') b.words = {};
   if (!b.gram || typeof b.gram !== 'object') b.gram = {};
   return b;
 }
-function dailyPickStage(sid) {
-  if (!/^(im12|im3|ih)$/.test(String(sid || ''))) return;
+/* 원하는 유닛으로 바로 이동 — 그 날의 학습 유닛을 바꿉니다. */
+function dailyJumpUnit(n) {
+  const max = dailyMaxDay();
+  const u = Math.max(1, Math.min(max, Number(n) || 1));
   const d = dailyDay(true);
-  d.stage = sid;
+  const prev = Number(d.unit) || 0;
+  if (prev !== u) {
+    d.unit = u;
+    d.done = false;
+    d.by = {};
+    d.stage = TRACK_ID;
+  }
   save();
+  dailyQuizCache = { key: '', list: null };
   renderStudyToday();
-  toast(dailyStageMeta(sid).label + ' 문제로 바꿨어요');
+  try { window.scrollTo(0, 0); } catch (e) {}
+  toast('Unit ' + u + ' 학습으로 이동했어요');
+}
+function dailyStepUnit(dir) {
+  const n = dailyUnitNow() + (Number(dir) || 0);
+  if (n < 1) { toast('첫 유닛이에요'); return; }
+  if (n > dailyMaxDay()) { toast('마지막 유닛이에요'); return; }
+  dailyJumpUnit(n);
+}
+function shortUnitTitle(d) {
+  if (!d || !d.title) return '';
+  return String(d.title).replace(/^Unit\s*\d+\s*·\s*/, '');
+}
+function openUnitJump() {
+  const cur = dailyUnitNow();
+  const done = dailyDoneUnits();
+  const track = CURR && CURR.stages ? CURR.stages[TRACK_ID] : null;
+  const days = (track && track.days) || [];
+  const parts = (CURR && CURR.parts && CURR.parts.length) ? CURR.parts : [{ from: 1, to: UNIT_TOTAL, name: '전체 유닛' }];
+  let h = '<div class="quiz-head"><b>유닛 이동</b><button class="mini-btn" data-close="1">닫기</button></div>' +
+    '<p class="sheet-date">지금 Unit ' + cur + ' / ' + UNIT_TOTAL + ' · 원하는 유닛을 누르면 그 유닛으로 이동해요</p>' +
+    '<div class="uj-now"><button class="btn" data-dunitgo="' + Math.max(1, cur - 1) + '">‹ 이전 유닛</button>' +
+      '<button class="btn btn-primary" data-dunitgo="' + cur + '">Unit ' + cur + ' 계속</button>' +
+      '<button class="btn" data-dunitgo="' + Math.min(UNIT_TOTAL, cur + 1) + '">다음 유닛 ›</button></div>';
+  parts.forEach(function (pt) {
+    h += '<div class="uj-group"><div class="uj-gh">' + esc(pt.name) + ' <small>Unit ' + pt.from + '~' + pt.to + '</small></div><div class="uj-grid">';
+    for (let n = pt.from; n <= pt.to; n++) {
+      const dd = days[n - 1];
+      h += '<button class="uj-u' + (n === cur ? ' cur' : '') + (done[n] ? ' done' : '') + '" data-dunitgo="' + n + '"' +
+        ' aria-label="Unit ' + n + ' ' + esc(dd ? dd.title : '') + '">' +
+        '<b>' + n + '</b><span>' + esc(shortUnitTitle(dd)) + '</span>' + (done[n] ? '<i aria-hidden="true">✓</i>' : '') + '</button>';
+    }
+    h += '</div></div>';
+  });
+  openSheet(h);
 }
 /* 오늘 목표를 모두 채운 날 표시 — 다음 날 일차가 하나 올라갑니다. */
 function dailyMarkDone() {
@@ -2475,6 +2542,17 @@ function dailyWordQuestions(w, pool, seed) {
   });
   return items;
 }
+/* 최근 복습 범위 — 142유닛 전체를 매번 훑지 않도록 최근 14유닛만 복습에 넣습니다. */
+function dailyScopeRecent(c, n, back) {
+  const ds = (c && c.days) || [];
+  const start = Math.max(0, (n || 0) - (back || 14));
+  const words = [], grammar = [];
+  for (let i = start; i < n && i < ds.length; i++) {
+    (ds[i].words || []).forEach(function (id) { if (id && words.indexOf(id) < 0) words.push(id); });
+    (ds[i].grammar || []).forEach(function (id) { if (id && grammar.indexOf(id) < 0) grammar.push(id); });
+  }
+  return { words: words, grammar: grammar, days: Math.max(0, n || 0) };
+}
 /* 패턴 문제도 '그 일차까지 배운 어휘로 만들어진 문항'만 냅니다.
    q.day = 그 문항을 낼 수 있는 최소 일차 (그 패턴을 배우는 일차부터 냅니다). */
 function dailyGrammarQuestions(c, ids, seed, n) {
@@ -2517,7 +2595,7 @@ function dailyQuestions(c, sid, n) {
   const wmap = dailyWordMap(c);
   const gmap = dailyGrammarMap(c);
   const scope = dailyScope(c, n);
-  const prev = dailyScope(c, n - 1);
+  const prev = dailyScopeRecent(c, n - 1, 14);
   const scopeWords = scope.words.map(function (id) { return wmap[id]; }).filter(Boolean);
   const prevWords = prev.words.map(function (id) { return wmap[id]; }).filter(Boolean);
   const seed = key;
@@ -2579,7 +2657,7 @@ function dailyQuestions(c, sid, n) {
     const label = isW
       ? (wmap[q.target.id] ? wmap[q.target.id].en : '')
       : (gmap[q.target.id] ? gmap[q.target.id].key : '');
-    q.srcLabel = (q.review ? '복습 · ' : '') + (q.day ? q.day + '일차 ' : '') + (isW ? '표현 ' : '규칙 ') + label;
+    q.srcLabel = (q.review ? '복습 · ' : '') + (q.day ? 'Unit ' + q.day + ' ' : '') + (isW ? '표현 ' : '규칙 ') + label;
   });
   const out = list.slice(0, 10);
   dailyQuizCache = { key: key, list: out };
@@ -2588,7 +2666,7 @@ function dailyQuestions(c, sid, n) {
 function dailySet() {
   if (!CURR || !CURR.stages) return null;
   const sid = dailyStage();
-  const c = CURR.stages[sid];
+  const c = CURR.stages[TRACK_ID] || CURR.stages[sid];
   if (!c || !c.words || !c.words.length) return null;
   const n = dailyDayNo(sid);
   const ds = dailyDayEntry(c, n);
@@ -2600,7 +2678,7 @@ function dailySet() {
   const quiz = dailyQuestions(c, sid, n);
   return {
     stage: sid, label: c.label || dailyStageMeta(sid).label, name: c.name || dailyStageMeta(sid).name,
-    n: n, dayTotal: ((c.days || []).length) || 10, title: ds.title || '',
+    n: n, dayTotal: ((c.days || []).length) || UNIT_TOTAL, title: ds.title || '', part: ds.part || '',
     words: words, grammar: grammar,
     scope: { days: scope.days, words: scope.words.length, grammar: scope.grammar.length },
     review: quiz.filter(function (q) { return q.review; }).length,
@@ -2646,7 +2724,7 @@ function startDailyQuiz() {
   if (!set) { toast('문제를 아직 불러오지 못했어요'); return; }
   const byQuizDone = dailyBy(set.stage, false).quizDone;
   startQuiz({
-    title: (dailyIsToday() ? '오늘의 맞춤 문제 · ' : '이 날의 맞춤 문제 · ') + set.label + (byQuizDone ? ' (다시 풀기)' : ''),
+    title: (dailyIsToday() ? '오늘의 맞춤 문제 · ' : '이 날의 맞춤 문제 · ') + 'Unit ' + set.n + (byQuizDone ? ' (다시 풀기)' : ''),
     items: dailyQuizItems(set),
     onDone: function () {
       const ok = Q.ok;
@@ -2753,7 +2831,7 @@ function dailyHomeHTML() {
   const g = dailyGoalState();
   if (!g) return '';
   return '<button class="hm-ds" data-goto="studytoday" aria-label="오늘의 학습 열기">' +
-    '<span class="r"><b>📖 오늘의 학습 · ' + esc(g.set.label + ' ' + g.set.n + '일차') + '</b><span>' + g.pct + '%</span></span>' +
+    '<span class="r"><b>📖 오늘의 학습 · Unit ' + g.set.n + ' / ' + (g.set.dayTotal || UNIT_TOTAL) + '</b><span>' + g.pct + '%</span></span>' +
     '<span class="ds-bar"><i class="' + (g.all ? 'full' : '') + '" style="width:' + g.pct + '%"></i></span>' +
     '<span class="g"><span>표현 ' + g.words + '/' + g.set.words.length + '</span><span>규칙 ' + g.gram + '/' + g.set.grammar.length + '</span><span>문제 ' + g.quiz + '/' + g.quizTotal + '</span></span>' +
   '</button>';
@@ -2772,7 +2850,7 @@ function n3HomeHTML() {
 }
 function dailyLoadingHTML() {
   return '<div class="card">' +
-    '<div class="card-head"><h3>📖 오늘의 학습</h3><span class="sub">Unit 1~24 · 예문 정독 · 말하기</span></div>' +
+    '<div class="card-head"><h3>📖 오늘의 학습</h3><span class="sub">Unit 1~142 · 매일 한 유닛</span></div>' +
     '<p class="ds-empty">' + (currFailed
       ? '학습 커리큘럼을 불러오지 못했어요. 잠깐 뒤 다시 시도해 주세요.'
       : '그래머 인 유즈 커리큘럼을 불러오는 중이에요…') + '</p>' +
@@ -2790,11 +2868,10 @@ function dailyStudyHTML() {
   const dayLbl = dailyDateLabel(dayK);
   const dayWord = dayIsToday ? '오늘의' : '이 날의';
   const canNextDay = shiftKey(dayK, 1) <= dkey();
-  const stageChips = DAILY_STAGES.map(function (s) {
-    const on = s.id === set.stage;
-    return '<button class="ds-stage' + (on ? ' active' : '') + '" data-dstage="' + s.id + '" aria-pressed="' + on + '">' +
-      s.label + (s.id === auto ? '<small>지금</small>' : '') + '</button>';
-  }).join('');
+  const doneMap = dailyDoneUnits();
+  let doneCount = 0;
+  Object.keys(doneMap).forEach(function () { doneCount++; });
+  const unitPct = Math.round(set.n / (set.dayTotal || UNIT_TOTAL) * 100);
   const reviewMix = set.quiz.filter(function (q) { return q.review; }).length;
 
   const wordRows = set.words.map(function (w) {
@@ -2852,11 +2929,19 @@ function dailyStudyHTML() {
         (dayIsToday ? '' : '<button data-ddate="today" style="padding:0 12px">오늘로</button>') +
       '</div>' +
     '</div>' +
-    '<div class="ds-top">' + stageChips +
-      '<span class="ds-autotag">' + (set.stage === auto ? '오늘 로드맵 단계' : '자동은 ' + dailyStageMeta(auto).label) + '</span></div>' +
+    '<div class="card ds-unitnav">' +
+      '<button class="ds-unav" data-dunit="-1" aria-label="이전 유닛"' + (set.n <= 1 ? ' disabled' : '') + '>‹</button>' +
+      '<button class="ds-ujump" data-djump="1" aria-label="유닛 이동">' +
+        '<b>Unit ' + set.n + ' <small>/ ' + (set.dayTotal || UNIT_TOTAL) + '</small></b>' +
+        '<span>' + esc((set.part ? set.part + ' · ' : '') + (shortUnitTitle({ title: set.title }) || set.name)) + '</span>' +
+      '</button>' +
+      '<button class="ds-unav" data-dunit="1" aria-label="다음 유닛"' + (set.n >= (set.dayTotal || UNIT_TOTAL) ? ' disabled' : '') + '>›</button>' +
+    '</div>' +
+    '<div class="ds-uprog"><span class="ds-bar"><i style="width:' + unitPct + '%"></i></span>' +
+      '<b>' + doneCount + '유닛 완료 · 전체 ' + (set.dayTotal || UNIT_TOTAL) + '유닛 중 Unit ' + set.n + '</b></div>' +
 
     '<div class="ds-hero">' +
-      '<div class="ds-hero-top"><b>' + dayWord + ' 목표</b><span>' + esc(set.label + ' ' + set.n + '일차 · ' + (set.title || set.name)) + '</span>' +
+      '<div class="ds-hero-top"><b>' + dayWord + ' 목표</b><span>' + esc(set.title || set.name) + '</span>' +
         '<em>' + g.pct + '<small>%</small></em></div>' +
       '<span class="ds-bar"><i class="' + (g.all ? 'full' : '') + '" style="width:' + g.pct + '%"></i></span>' +
       '<div class="ds-goals">' +
@@ -2881,7 +2966,7 @@ function dailyStudyHTML() {
     '<div class="ds-sec"><span class="no">3</span><h2>' + dayWord + ' 연습문제</h2>' +
       '<span class="cnt' + (g.quizAll ? ' done' : '') + '">' + g.quiz + ' / ' + g.quizTotal + '</span></div>' +
     '<div class="card">' +
-      '<div class="ds-scope">누적 <b>' + set.scope.days + '일차</b> 기준 · 배운 표현 <b>' + set.scope.words +
+      '<div class="ds-scope">누적 <b>Unit ' + set.scope.days + '</b>까지 · 배운 표현 <b>' + set.scope.words +
         '개</b> · 규칙 <b>' + set.scope.grammar + '개</b>에서 출제' +
         '<span>' + (set.n > 1
           ? dayWord + ' 새 표현 ' + set.words.length + '개 · 규칙 ' + set.grammar.length + '개 위주 + 이전 복습 ' + reviewMix + '문제'
@@ -2894,7 +2979,46 @@ function dailyStudyHTML() {
     '</div>' +
 
     diaryHTML +
+    diaryCorrectionHTML(dayK) +
     '<p class="foot-note">학습 기록과 진도는 이 기기의 브라우저에만 저장돼요.<br>복습 탭에서 JSON 백업을 내려받을 수 있어요.</p>';
+}
+/* ── 📝 일기 첨삭본 (demo-diary.json) ───────────────────────────────
+   내가 쓴 문장 → 버전 1(원문 살린 교정) → 버전 2(원어민 회화).
+   각 버전은 이 앱의 TTS(data-speak)로 바로 듣습니다. */
+let DIARY_DEMO = null;
+let diaryDemoLoading = false;
+function loadDemoDiary() {
+  if (DIARY_DEMO || diaryDemoLoading) return;
+  diaryDemoLoading = true;
+  fetch('./demo-diary.json?v=1', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (j) {
+      DIARY_DEMO = (j && j.entries && typeof j.entries === 'object') ? j : { entries: {} };
+      diaryDemoLoading = false;
+      if (currentTab === 'studytoday') renderStudyToday();
+      else if (currentTab === 'home') renderHome();
+    })
+    .catch(function () { DIARY_DEMO = { entries: {} }; diaryDemoLoading = false; });
+}
+function diaryCorrectionHTML(k) {
+  if (!DIARY_DEMO) { loadDemoDiary(); return ''; }
+  const e = DIARY_DEMO && DIARY_DEMO.entries ? DIARY_DEMO.entries[k] : null;
+  if (!e) return '';
+  const ver = function (label, text, tone) {
+    if (!text) return '';
+    return '<div class="dx-ver ' + tone + '">' +
+      '<div class="dx-vh"><b>' + esc(label) + '</b>' +
+        '<button class="dx-sp" data-speak="' + esc(text) + '" aria-label="' + esc(label) + ' 듣기">🔊</button></div>' +
+      '<p>' + esc(text) + '</p></div>';
+  };
+  return '<div class="card ds-corr">' +
+    '<div class="card-head"><h3>🗣️ ' + (k === dkey() ? '오늘' : '그날') + ' 일기 첨삭</h3>' +
+      '<span class="sub">버전 1 · 버전 2 🔊</span></div>' +
+    (e.original ? '<div class="dx-orig"><b>내가 쓴 문장</b><p>' + esc(e.original) + '</p></div>' : '') +
+    ver('버전 1 · 원문 살린 교정', e.v1 || '', 'v1') +
+    ver('버전 2 · 원어민 회화', e.v2 || '', 'v2') +
+    (e.tip ? '<p class="dx-tip">💡 ' + esc(e.tip) + '</p>' : '') +
+  '</div>';
 }
 function renderStudyToday() {
   const host = $('#view-studytoday');
@@ -3015,7 +3139,7 @@ let currWords = { src: null, list: [], map: {} };
 function curriculumWords() {
   if (CURR && currWords.src === CURR) return currWords;
   const list = [], map = {};
-  ['im12', 'im3', 'ih'].forEach(function (sid) {
+  Object.keys((CURR && CURR.stages) || {}).forEach(function (sid) {
     const c = CURR && CURR.stages ? CURR.stages[sid] : null;
     if (!c || !c.words) return;
     c.words.forEach(function (w) {
@@ -3040,7 +3164,7 @@ function wordById(id) {
 function wordScopeInfo() {
   if (!CURR || !CURR.stages) return null;
   const sid = dailyStage();
-  const c = CURR.stages[sid];
+  const c = CURR.stages[TRACK_ID] || CURR.stages[sid];
   if (!c || !c.words || !c.words.length) return null;
   const n = dailyDayNo(sid);
   const sc = dailyScope(c, n);
@@ -3049,7 +3173,7 @@ function wordScopeInfo() {
   const daySet = dailyDayEntry(c, n);
   return {
     stage: sid, n: n, label: dailyStageMeta(sid).label,
-    dayTotal: ((c.days || []).length) || 8,
+    dayTotal: ((c.days || []).length) || UNIT_TOTAL,
     words: sc.words.map(function (id) { return cw.map[id]; }).filter(Boolean),
     todayWords: (daySet.words || []).map(function (id) { return cw.map[id]; }).filter(Boolean),
     grammar: sc.grammar.map(function (id) { return gmap[id]; }).filter(Boolean)
@@ -3103,13 +3227,13 @@ function renderWords() {
   const scopeChips =
     '<div class="chips wscope" style="flex-wrap:wrap;overflow:visible">' +
       '<button class="chip ' + (wState.scope === 'cum' ? 'active' : '') + '" data-wscope="cum">누적 학습' +
-        (info ? ' (' + info.n + '일차 · ' + info.words.length + '개)' : ' (준비 중)') + '</button>' +
+        (info ? ' (Unit ' + info.n + ' · ' + info.words.length + '개)' : ' (준비 중)') + '</button>' +
       '<button class="chip ' + (wState.scope === 'all' ? 'active' : '') + '" data-wscope="all">전체 범위 (' + allCount + '개)</button>' +
       '<button class="chip ' + (wState.scope === 'wrong' ? 'active' : '') + '" data-wscope="wrong">오답만 (' + wrongCount + '개)</button>' +
     '</div>';
 
   const scopeNote = wState.scope === 'cum'
-    ? '<p class="word-scope-note">📖 오늘의 학습 ' + (info ? info.n + '일차' : '누적 범위') + '까지 배운 ' +
+    ? '<p class="word-scope-note">📖 오늘의 학습 ' + (info ? 'Unit ' + info.n : '누적 범위') + '까지 배운 ' +
       (info ? '단어 ' + info.words.length + '개 · 패턴 ' + info.grammar.length + '개' : '단어') +
       ' 범위예요. 카드·퀴즈는 이 단어 안에서만 나와요.</p>'
     : '';
@@ -3286,7 +3410,7 @@ function examHTML() {
     '</div>' +
     '<div class="card tight"><div class="card-head" style="margin-bottom:6px"><h3>공부 구성 메모</h3></div>' +
       '<p style="font-size:12px;color:var(--ink-2);line-height:1.7">' +
-        '그래머 인 유즈 중급은 왼쪽 페이지 설명을 읽고 오른쪽 연습문제로 확인하는 교재입니다. 하루에 유닛 하나씩, ① 설명과 책 예문 12개를 소리 내어 정독하고 ② 핵심 표현 12개를 말하며 익힌 뒤 ③ 연습문제 10문항으로 확인하면 24일이면 한 바퀴입니다. ' +
+        '그래머 인 유즈 중급은 왼쪽 페이지 설명을 읽고 오른쪽 연습문제로 확인하는 교재입니다. Unit 1부터 142까지 하루에 유닛 하나씩, ① 설명과 책 예문을 소리 내어 정독하고 ② 핵심 표현을 말하며 익힌 뒤 ③ 연습문제로 확인하면 142일이면 한 바퀴입니다. ' +
         '외운 문장은 그날 한 줄 일기에 하나 넣어 보세요.</p>' +
     '</div>';
 }
@@ -3466,7 +3590,7 @@ function renderReview() {
           '백업 파일에는 학습일·즐겨찾기·오답 기록과 <b>루틴·냉장고·식단 기록</b>이 함께 담깁니다. 브라우저 데이터를 지우기 전에 내려받아 두세요.<br>' +
           '<b>피클 동기화 가져오기</b>는 일요일에 받은 <b>sync-bundle.json</b>으로 체중·식단·냉장고만 병합합니다. 루틴·일기는 그대로 둡니다.</p>' +
       '</div>' +
-      '<p class="foot-note">with예준 · 그래머 인 유즈 Unit 1~24 · 매일 영어 한 줄<br>외부 연결 없이 이 파일만으로 동작합니다.</p>' +
+      '<p class="foot-note">with예준 · 그래머 인 유즈 중급 Unit 1~142 · 매일 한 유닛 + 영어 한 줄<br>외부 연결 없이 이 파일만으로 동작합니다.</p>' +
     '</div>';
 }
 
@@ -7400,36 +7524,16 @@ function onMenuClick(e) {
       큰 단계는 하루 체크가 아니라 날짜 경과(%)와 [단계 완료] 표시로 관리합니다.
    ② 매일 공부량 체크 — 날짜별 체크리스트(평일 3개 · 주말 3개).
       체크는 이 기기에 저장되고 복습 탭의 JSON 백업에도 함께 담깁니다. */
-const N3_EXAM_DATE = '2027-07-31';   /* 3단계(Unit 24)를 마치는 목표일(개인 목표) */
+const N3_EXAM_DATE = '2027-07-31';   /* 개인 목표일(토익스피킹 등) — 유닛 진도와는 별개 */
 const N3_STAGES = [
   {
-    id: 's1', no: '1단계', name: 'Unit 1~8 현재진행·현재·과거·현재완료', period: '2026.12~2027.01', from: '2026-12-01', to: '2027-01-31',
-    books: 'I am doing(현재진행)부터 I have done(현재완료)까지 — 지금·평소·과거·완료 말하기',
-    day: '하루 약 40분 · 유닛 예문 12개 + 핵심 표현 12개',
+    id: 's1', no: '전체', name: 'Unit 1~142 그래머 인 유즈 중급', period: '2026.12~2027.05', from: '2026-12-12', to: '2027-05-02',
+    books: 'Unit 1 현재진행부터 Unit 142 동사구까지 — 하루 한 유닛씩 142일',
+    day: '하루 1유닛 · 예문 10개 내외 + 핵심 표현 8개 + 연습문제 6문항',
     tasks: [
-      { key: 'voca', t: '핵심 표현 12개 소리 내어 읽기', s: '발음기호 확인 → 예문까지 읽기' },
-      { key: 'gram', t: '유닛 예문 12개 정독 + 연습문제 10문항', s: '한 문장씩 끊어 세 번 따라 말하기' },
-      { key: 'diary', t: '영어 한 줄 일기', s: '오늘 배운 표현 하나 넣어서' }
-    ]
-  },
-  {
-    id: 's2', no: '2단계', name: 'Unit 9~16 현재완료 심화·과거완료·미래', period: '2027.02~04', from: '2027-02-01', to: '2027-04-30',
-    books: '현재완료 vs 과거 · have been doing · for/since · had done · used to · 미래 · can/could',
-    day: '하루 약 45분 · 유닛 예문 12개 + 핵심 표현 12개 + 연습문제 10문항',
-    tasks: [
-      { key: 'voca', t: '핵심 표현 12개 소리 내어 읽기', s: '과거형·과거분사는 소리로 익히기' },
-      { key: 'gram', t: '유닛 예문 12개 정독 + 연습문제 10문항', s: '예문을 현재·과거로 바꿔 말해 보기' },
-      { key: 'diary', t: '영어 한 줄 일기', s: '어제 한 일을 과거시제로 한 문장' }
-    ]
-  },
-  {
-    id: 's3', no: '3단계', name: 'Unit 17~24 의무·가정법·수동', period: '2027.05~07', from: '2027-05-01', to: '2027-07-31',
-    books: 'must/have to · should · 가정법 · 수동태 · -ing/to부정사 · 관계사 · 전치사 · 구동사',
-    day: '하루 약 45분 · 유닛 예문 12개 + 핵심 표현 12개 + 연습문제 10문항',
-    tasks: [
-      { key: 'voca', t: '핵심 표현 12개 소리 내어 읽기', s: '조동사·전치사는 문장째로' },
-      { key: 'gram', t: '유닛 예문 12개 정독 + 연습문제 10문항', s: '내 상황으로 문장 하나 바꿔 말하기' },
-      { key: 'diary', t: '영어 한 줄 일기', s: '오늘 배운 조동사로 계획 한 문장' }
+      { key: 'voca', t: '오늘 유닛 핵심 표현 소리 내어 읽기', s: '발음기호 확인 → 예문까지 읽기' },
+      { key: 'gram', t: '오늘 유닛 예문 정독 + 연습문제 풀기', s: '한 문장씩 끊어 세 번 따라 말하기' },
+      { key: 'diary', t: '영어 한 줄 일기 + 첨삭본 듣기', s: '오늘 배운 표현 하나 넣어서' }
     ]
   }
 ];
@@ -7682,7 +7786,7 @@ function n3RoadInner() {
       '<div><b>' + ddayTxt + '</b><span>목표일까지</span></div>' +
     '</div>' +
     '<div class="n3-tl">' + rows + '</div>' +
-    '<p class="menu-eff">큰 단계는 <b>날짜 경과·완료 표시</b>로 보고, 매일의 분량은 아래 <b>매일 공부량 체크</b>에서 체크해요. 유닛 하나를 하루에 끝내면 24일이면 한 바퀴이고, 복습과 밀린 날을 위해 단계마다 두 달 남짓 잡았어요.</p>';
+    '<p class="menu-eff">진도는 <b>📖 오늘의 학습</b>의 Unit 번호로 보고, 매일의 분량은 아래 <b>매일 공부량 체크</b>에서 체크해요. 유닛 하나를 하루에 끝내면 142일이면 한 바퀴예요. 밀린 날은 <b>유닛 이동</b>으로 원하는 유닛부터 다시 시작할 수 있어요.</p>';
 }
 
 /* ---------- ② 매일 공부량 체크 ---------- */
@@ -7956,8 +8060,10 @@ function onHomeClick(e) {
   if (n3t) { n3ToggleTask(n3Sel(), n3t.dataset.n3task); return; }
   const ddn = t.closest('[data-ddate]');
   if (ddn) { shiftDailyDate(ddn.dataset.ddate); return; }
-  const dst = t.closest('[data-dstage]');
-  if (dst) { dailyPickStage(dst.dataset.dstage); return; }
+  const dj = t.closest('[data-djump]');
+  if (dj) { openUnitJump(); return; }
+  const du = t.closest('[data-dunit]');
+  if (du) { dailyStepUnit(du.dataset.dunit); return; }
   const dwd = t.closest('[data-dw]');
   if (dwd) { toggleDailyWord(dwd.dataset.dw); return; }
   if (t.closest('[data-dwall]')) { toggleAllDailyWords(); return; }
@@ -8251,6 +8357,12 @@ function onReviewClick(e) {
 
 function onSheetClick(e) {
   const t = e.target;
+  if (t.closest('[data-dunitgo]')) {
+    const n = Number(t.closest('[data-dunitgo]').dataset.dunitgo) || 1;
+    closeSheet();
+    dailyJumpUnit(n);
+    return;
+  }
   if (onRoutineSheetClick(e)) return;
   if (onFridgeSheetClick(e)) return;
   if (onDietSheetClick(e)) return;
