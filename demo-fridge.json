@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "updatedAt": "2026-12-12",
-  "note": "홍주리 님의 냉장고 재료 목록 (2026-12-12 채팅 등록)",
+  "note": "홍주리 님의 냉장고·냉동고 재료 목록 (2026-12-12 채팅 등록)",
   "items": [
     {
       "id": "fridge-yopro-1",
@@ -66,6 +66,70 @@
         "fat": 0.2,
         "serving": "100g",
         "est": true
+      }
+    },
+    {
+      "id": "freezer-heodak-thigh-orig-1",
+      "name": "허닭 그릴드 한입 닭다리구이 오리지널맛",
+      "en": "Grilled Chicken Thigh Original",
+      "place": "freezer",
+      "qty": "1개 (100g)",
+      "memo": "허닭 한입 닭다리구이",
+      "src": "seed",
+      "nutri": {
+        "kcal": 135,
+        "carb": 2,
+        "protein": 18,
+        "fat": 6,
+        "serving": "1팩(100g)"
+      }
+    },
+    {
+      "id": "freezer-heodak-breast-jeyuk-4",
+      "name": "허닭 그릴드 직화 한입 닭가슴살 제육볶음맛",
+      "en": "Grilled Chicken Breast Spicy Pork",
+      "place": "freezer",
+      "qty": "4개 (개당 100g)",
+      "memo": "허닭 직화 한입 닭가슴살",
+      "src": "seed",
+      "nutri": {
+        "kcal": 115,
+        "carb": 7,
+        "protein": 17,
+        "fat": 1.9,
+        "serving": "1팩(100g)"
+      }
+    },
+    {
+      "id": "freezer-ranking-kimchi-3",
+      "name": "고독한 계란 귀리볶음밥 김치맛",
+      "en": "Egg Oat Fried Rice Kimchi",
+      "place": "freezer",
+      "qty": "3개 (개당 300g)",
+      "memo": "랭킹닭컴 고독한 계란 귀리볶음밥",
+      "src": "seed",
+      "nutri": {
+        "kcal": 455,
+        "carb": 50,
+        "protein": 37,
+        "fat": 12,
+        "serving": "1팩(300g)"
+      }
+    },
+    {
+      "id": "freezer-ranking-jjimdak-25",
+      "name": "고독한 계란 귀리볶음밥 궁중찜닭맛",
+      "en": "Egg Oat Fried Rice Braised Chicken",
+      "place": "freezer",
+      "qty": "2.5개 (개당 300g)",
+      "memo": "랭킹닭컴 고독한 계란 귀리볶음밥",
+      "src": "seed",
+      "nutri": {
+        "kcal": 520,
+        "carb": 59,
+        "protein": 37,
+        "fat": 15,
+        "serving": "1팩(300g)"
       }
     }
   ]
