@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "updatedAt": "2026-12-12",
   "note": "홍주리 님의 냉장고·냉동고 재료 목록 (2026-12-12 채팅 등록)",
   "items": [
@@ -169,11 +169,11 @@
       "name": "머드스콘 데이츠치아씨드 스틱",
       "en": "Mud Scone Dates Chia Seed",
       "place": "freezer",
-      "qty": "1개",
-      "memo": "공식 실측: 식이섬유 10g · 당류 10g",
+      "qty": "1개 (63g)",
+      "memo": "포장지 표기 기준 63g · 단백질 7g",
       "src": "seed",
       "nutri": {
-        "kcal": 260,
+        "kcal": 228,
         "carb": 32,
         "protein": 7,
         "fat": 9,
