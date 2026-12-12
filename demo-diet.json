@@ -1,8 +1,48 @@
 {
-  "version": 2,
-  "updatedAt": "2026-11-29",
-  "seedDisabled": true,
-  "note": "with예준 공유 식단 기록은 비어 있습니다. 샘플 식단 없이 시작하고, 앱에서 직접 넣은 기록만 그 기기에 남습니다.",
+  "version": 3,
+  "updatedAt": "2026-12-12",
+  "note": "홍주리 님의 2026-12-12 치팅데이 식단 기록 (채팅에서 정리)",
   "goals": {},
-  "days": {}
+  "days": {
+    "2026-12-12": {
+      "meals": {
+        "breakfast": [],
+        "lunch": [],
+        "dinner": [
+          {
+            "id": "20261212-sushiro-10",
+            "name": "스시로 초밥 약 10접시 (치팅데이)",
+            "kcal": 1200,
+            "carb": 165,
+            "protein": 60,
+            "fat": 28,
+            "sugar": 18,
+            "est": true
+          }
+        ],
+        "snack": [
+          {
+            "id": "20261212-souffle-3",
+            "name": "딸기 수플레 팬케이크 3장 (약 40%)",
+            "kcal": 420,
+            "carb": 56,
+            "protein": 10,
+            "fat": 16,
+            "sugar": 22,
+            "est": true
+          },
+          {
+            "id": "20261212-mudscone-2",
+            "name": "머드스콘 2개 (공식 평균)",
+            "kcal": 534,
+            "carb": 56,
+            "protein": 15,
+            "fat": 18,
+            "sugar": 13,
+            "est": true
+          }
+        ]
+      }
+    }
+  }
 }
