@@ -6803,7 +6803,7 @@ function wtKgText(v) {
   return String(Math.round(n * 100) / 100);
 }
 function weightLatestInBody() {
-  const list = weightEntries().filter(function (e) { return e.bodyFat != null || e.muscle != null; });
+  const list = weightEntries().filter(function (e) { return e.bodyFat != null || e.muscle != null || e.fatMass != null || e.visceral != null; });
   return list.length ? list[list.length - 1] : null;
 }
 
@@ -6880,7 +6880,7 @@ function weightViewHTML() {
             '<div class="wt-stat"><b>' + (inb.bodyFat != null ? inb.bodyFat + '%' : '—') + '</b><span>체지방률</span></div>' +
             '<div class="wt-stat"><b>' + (inb.fatMass != null ? inb.fatMass + 'kg' : '—') + '</b><span>체지방량</span></div>' +
             '<div class="wt-stat"><b>' + (inb.muscle != null ? inb.muscle + 'kg' : '—') + '</b><span>골격근량</span></div>' +
-            '<div class="wt-stat"><b>' + (inb.visceral != null ? inb.visceral : '—') + '</b><span>내장지방지수</span></div>' +
+            '<div class="wt-stat"><b>' + (inb.visceral != null ? inb.visceral : '—') + '</b><span>내장지방레벨</span></div>' +
           '</div>' +
           '<p class="menu-eff">하루 사이 체지방량·골격근량이 크게 바뀐 기록은 수분·측정 조건에 따른 오차일 수 있어요. 하루 수치보다 주간 흐름으로 봅니다.</p>'
         : '<div class="empty">인바디 기록이 아직 없어요.<br>측정했다면 <b>＋ 기록 추가</b>에 체지방률·골격근량을 함께 넣어 주세요.</div>') +
@@ -6942,7 +6942,7 @@ function applyWeightSeed(data) {
     const cur = ws.entries[e.date];
     if (cur && cur.src === 'user') return;   /* 앱에서 넣은 날짜 기록은 그대로 */
     if (!cur) res.added++;
-    else if (cur.kg !== e.kg || cur.bodyFat !== e.bodyFat || cur.muscle !== e.muscle || cur.waist !== e.waist) res.updated++;
+    else if (cur.kg !== e.kg || cur.bodyFat !== e.bodyFat || cur.muscle !== e.muscle || cur.waist !== e.waist || cur.fatMass !== e.fatMass || cur.visceral !== e.visceral) res.updated++;
     ws.entries[e.date] = e;
   });
   const byDate = {};
@@ -7191,8 +7191,9 @@ function saveWeightEntry() {
     const v = wtNum(weightDraft[pair[0]]);
     if (v !== null && v > 0) e[pair[1]] = Math.round(v * 100) / 100;
   });
-  if (prev && prev.fatMass != null && e.bodyFat == null) e.fatMass = prev.fatMass;
-  if (prev && prev.visceral != null && e.bodyFat == null) e.visceral = prev.visceral;
+  /* 인바디 카드의 체지방량·내장지방레벨은 수정 화면에 칸이 없어도 지우지 않습니다. */
+  if (prev && prev.fatMass != null) e.fatMass = prev.fatMass;
+  if (prev && prev.visceral != null) e.visceral = prev.visceral;
   ws.entries[date] = e;
   const mg = wtNum(weightDraft.mg);
   if (mg !== null && mg > 0) {

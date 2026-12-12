@@ -1,20 +1,24 @@
 {
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-13",
-  "note": "홍주리 님의 2026-12-06, 2026-12-13 인바디 기록 반영",
+  "note": "홍주리 님의 2026-12-06, 2026-12-13 인바디 기록 반영(체지방량·내장지방레벨 포함)",
   "profile": {},
   "entries": [
     {
       "date": "2026-12-06",
       "kg": 45.9,
       "bodyFat": 16.9,
-      "muscle": 20.5
+      "fatMass": 7.8,
+      "muscle": 20.5,
+      "visceral": 3
     },
     {
       "date": "2026-12-13",
       "kg": 46.8,
       "bodyFat": 17.9,
-      "muscle": 20.6
+      "fatMass": 8.4,
+      "muscle": 20.6,
+      "visceral": 3
     }
   ],
   "doses": []
