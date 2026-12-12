@@ -2579,7 +2579,7 @@ function dailyQuestions(c, sid, n) {
     const label = isW
       ? (wmap[q.target.id] ? wmap[q.target.id].en : '')
       : (gmap[q.target.id] ? gmap[q.target.id].key : '');
-    q.srcLabel = (q.review ? '복습 · ' : '') + (q.day ? q.day + '일차 ' : '') + (isW ? '단어 ' : '패턴 ') + label;
+    q.srcLabel = (q.review ? '복습 · ' : '') + (q.day ? q.day + '일차 ' : '') + (isW ? '표현 ' : '규칙 ') + label;
   });
   const out = list.slice(0, 10);
   dailyQuizCache = { key: key, list: out };
@@ -7435,9 +7435,9 @@ const N3_STAGES = [
 ];
 /* 주말(토·일) 루틴 — 평일 틀린 것 복습 + 한 주 정리 */
 const N3_WEEKEND_TASKS = [
-  { key: 'review', t: '평일 틀린 단어·오답 복습', s: '복습 탭 오답노트·플래시카드로 한 바퀴' },
+  { key: 'review', t: '평일 틀린 표현·오답 복습', s: '복습 탭 오답노트·플래시카드로 한 바퀴' },
   { key: 'week', t: '한 주 정리 · 진도 점검', s: '이번 주 체크를 돌아보고 다음 주 분량 정하기' },
-  { key: 'makeup', t: '밀린 단어·패턴 따라잡기', s: '평일에 못 한 분량이 있을 때만', opt: true }
+  { key: 'makeup', t: '밀린 표현·예문 따라잡기', s: '평일에 못 한 분량이 있을 때만', opt: true }
 ];
 const N3_WD = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
 const N3_WD_S = ['일', '월', '화', '수', '목', '금', '토'];
