@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updatedAt": "2026-12-12",
   "note": "홍주리 님의 냉장고·냉동고 재료 목록 (2026-12-12 채팅 등록)",
   "items": [
@@ -130,6 +130,87 @@
         "protein": 37,
         "fat": 15,
         "serving": "1팩(300g)"
+      }
+    },
+    {
+      "id": "freezer-mudscone-dirtynutty-3",
+      "name": "머드스콘 더티너티밤",
+      "en": "Mud Scone Dirty Nutty Chestnut",
+      "place": "freezer",
+      "qty": "3개",
+      "memo": "공식 실측: 식이섬유 14g · 당류 5g",
+      "src": "seed",
+      "nutri": {
+        "kcal": 269,
+        "carb": 25,
+        "protein": 8,
+        "fat": 11,
+        "serving": "1개"
+      }
+    },
+    {
+      "id": "freezer-mudscone-churros-1",
+      "name": "머드스콘 통밀츄러스 스틱",
+      "en": "Mud Scone Whole Wheat Churros",
+      "place": "freezer",
+      "qty": "1개",
+      "memo": "공식 실측: 식이섬유 9g · 당류 9g",
+      "src": "seed",
+      "nutri": {
+        "kcal": 267,
+        "carb": 32,
+        "protein": 7,
+        "fat": 10,
+        "serving": "1개"
+      }
+    },
+    {
+      "id": "freezer-mudscone-dateschia-1",
+      "name": "머드스콘 데이츠치아씨드 스틱",
+      "en": "Mud Scone Dates Chia Seed",
+      "place": "freezer",
+      "qty": "1개",
+      "memo": "공식 실측: 식이섬유 10g · 당류 10g",
+      "src": "seed",
+      "nutri": {
+        "kcal": 260,
+        "carb": 32,
+        "protein": 7,
+        "fat": 9,
+        "serving": "1개"
+      }
+    },
+    {
+      "id": "freezer-mudscone-buttermilk-1",
+      "name": "머드스콘 버터밀크비스킷",
+      "en": "Mud Scone Buttermilk Biscuit",
+      "place": "freezer",
+      "qty": "1개",
+      "memo": "공식 실측: 식이섬유 9g · 당류 4g",
+      "src": "seed",
+      "nutri": {
+        "kcal": 239,
+        "carb": 27,
+        "protein": 7,
+        "fat": 9,
+        "serving": "1개"
+      }
+    },
+    {
+      "id": "freezer-mudscone-guerrilla-5",
+      "name": "머드스콘 게릴라 스콘",
+      "en": "Mud Scone Guerrilla Special",
+      "place": "freezer",
+      "qty": "5개",
+      "memo": "게릴라 제품 평균치 기준 (맛 알려주시면 수정 가능)",
+      "src": "seed",
+      "nutri": {
+        "kcal": 265,
+        "carb": 28,
+        "protein": 7,
+        "fat": 10,
+        "serving": "1개",
+        "est": true
       }
     }
   ]
