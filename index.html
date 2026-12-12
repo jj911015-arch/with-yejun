@@ -2926,7 +2926,9 @@ function dailyStudyHTML() {
     '<div class="ds-sec"><span class="no">3</span><h2>Exercises 연습</h2>' +
       '<span class="cnt' + (g.quizAll ? ' done' : '') + '">' + g.quiz + ' / ' + g.quizTotal + '</span></div>' +
     '<div class="card">' +
-      '<div class="ds-scope">이 유닛 <b>Exercises ' + set.quiz.length + '문항</b>을 먼저 풀고, 모자라면 최근 유닛 복습으로 채워요' +
+      '<div class="ds-scope">' + (reviewMix
+          ? '이 유닛 <b>Exercises ' + (set.quiz.length - reviewMix) + '문항</b>을 먼저 풀고, 최근 유닛 복습 <b>' + reviewMix + '문항</b>을 더해요'
+          : '이 유닛 <b>Exercises ' + set.quiz.length + '문항</b>만으로 오늘 연습을 채워요') +
         '<span>' + (reviewMix
           ? 'Unit ' + set.n + ' 문제 ' + (set.quiz.length - reviewMix) + '개 + 이전 유닛 복습 ' + reviewMix + '개'
           : 'Unit ' + set.n + ' Exercises ' + set.quiz.length + '문항') + '</span></div>' +
@@ -3000,7 +3002,7 @@ function exerciseItemsHTML(list) {
     return '<details class="ex-item">' +
       '<summary><span class="ex-no">' + (found ? found[1] : no) + '</span><span class="ex-q">' + esc(q.prompt) + '</span></summary>' +
       '<div class="ex-body">' +
-        '<div class="ex-ans"><b>정답</b>' + esc(ans) + '</div>' +
+        '<div class="ex-ans"><b>정답</b> ' + esc(ans) + '</div>' +
         '<div class="ex-sub">' + esc(q.sub || '') + '</div>' +
         '<p class="ex-exp">' + esc(q.exp || '') + '</p>' +
         (!korean && full ? '<div class="ex-actions"><button class="mini-btn" data-speak="' + esc(full) + '">🔊 문장 듣기</button></div>' : '') +
