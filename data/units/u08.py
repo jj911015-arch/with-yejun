@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+# Unit 8 — 그래머 인 유즈 중급 Unit 8 현재완료 2 (have been / have gone · for·since)
+UNIT = {
+ "no": 8,
+ "title": "Unit 8 · 현재완료 2 (have been / have gone · for·since)",
+ "words": [
+  ("since", "sɪns", "~이래로", "시간", "She's worked here since 2020.", "그녀는 2020년부터 여기서 일했어요."),
+  ("airport", "ˈerpɔːrt", "공항", "장소", "They've gone to the airport.", "그들은 공항에 갔어요."),
+  ("cafe", "kæˈfeɪ", "카페", "장소", "Have you been to the new cafe?", "새로 생긴 카페에 가 봤어요?"),
+  ("kimchi", "ˈkɪmtʃi", "김치", "음식", "This is the first time I've made kimchi.", "김치를 담근 건 이번이 처음이에요."),
+  ("fly", "flaɪ", "(비행기를) 타다", "이동", "He's never flown alone before.", "그는 혼자 비행기를 타 본 적이 없어요."),
+  ("each other", "iːtʃ ˈʌðər", "서로", "관계", "We've known each other for ten years.", "우리는 서로 안 지 10년 됐어요."),
+  ("married", "ˈmerid", "결혼한", "관계", "They've been married for five years.", "그들은 결혼한 지 5년 됐어요."),
+  ("children", "ˈtʃɪldrən", "아이들", "사람", "The children have gone to school.", "아이들은 학교에 갔어요."),
+  ("hometown", "ˈhoʊmtaʊn", "고향", "장소", "I've lived in my hometown all my life.", "나는 평생 고향에서 살았어요."),
+  ("rent", "rent", "월세를 내다, 빌리다", "생활", "We've rented this apartment for three years.", "우리는 이 아파트를 3년째 빌려 살고 있어요."),
+  ("guitar", "ɡɪˈtɑːr", "기타", "취미", "He's played the guitar since he was ten.", "그는 열 살 때부터 기타를 쳤어요."),
+  ("foreign", "ˈfɔːrən", "외국의", "상태", "This is the first time I've had a foreign friend.", "외국인 친구를 사귄 건 이번이 처음이에요."),
+ ],
+ "grammar": [
+  {
+   "key": "have been vs have gone",
+   "title": "가 본 적 있다 / 가 버렸다 — been · gone",
+   "tag": "I've been to Japan. / She's gone to Japan.",
+   "sum": "have been to는 '가 본 적 있다'(경험, 지금은 돌아옴), have gone to는 '가 버렸다'(지금 그곳에 없음)입니다.",
+   "ex": [
+    ("I've been to Japan twice.", "I've been to Japan / twice.", "나는 일본에 두 번 가 봤어요."),
+    ("She has gone to Japan. She'll be back next week.", "She has gone to Japan. / She'll be back next week.", "그녀는 일본에 가 버렸어요. 다음 주에 돌아올 거예요."),
+    ("He's gone out. He'll be back soon.", "He's gone out. / He'll be back soon.", "그는 나갔어요. 곧 돌아올 거예요."),
+    ("Have you been to the new cafe?", "Have you been to / the new cafe?", "새로 생긴 카페에 가 봤어요?"),
+    ("Where have you been? I was looking for you.", "Where have you been? / I was looking for you.", "어디 있었어요? 너를 찾고 있었는데."),
+    ("They've gone to the airport to meet her.", "They've gone to the airport / to meet her.", "그들은 그녀를 만나러 공항에 갔어요."),
+   ],
+  },
+  {
+   "key": "for / since · This is the first time",
+   "title": "얼마나 오래 — for·since와 처음",
+   "tag": "for five years / since 2020",
+   "sum": "for는 기간(5년, 두 시간), since는 시작점(2020년, 월요일)과 함께 씁니다. '~하는 건 이번이 처음'은 This is the first time I've + p.p.로 말합니다.",
+   "ex": [
+    ("I've lived here for five years.", "I've lived here / for five years.", "나는 여기서 5년째 살고 있어요."),
+    ("She's worked here since 2020.", "She's worked here / since 2020.", "그녀는 2020년부터 여기서 일했어요."),
+    ("We've known each other for a long time.", "We've known each other / for a long time.", "우리는 서로 안 지 오래됐어요."),
+    ("This is the first time I've tried kimchi.", "This is the first time / I've tried kimchi.", "김치를 먹어 본 건 이번이 처음이에요."),
+    ("This is the first time he's flown alone.", "This is the first time / he's flown alone.", "그가 혼자 비행기를 타는 건 이번이 처음이에요."),
+    ("How long have you had this car? — For three years.", "How long have you had this car? / For three years.", "이 차 가진 지 얼마나 됐어요? — 3년 됐어요."),
+   ],
+  },
+ ],
+ "questions": [
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "She ___ to Japan. She'll be back next week.", ["has gone", "has been", "went", "is going"], 0, "지금 여기에 없고 일본에 가 있는 중이라 has gone입니다. has been이면 '가 본 적 있다'는 뜻이 됩니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "I ___ to Japan twice.", ["'ve been", "'ve gone", "went to", "am going"], 0, "경험을 말할 때는 have been to를 씁니다. have gone to는 가서 지금 없을 때입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I ___ here for five years.", ["'ve lived", "live", "lived", "am living"], 0, "for five years(5년째)로 지금까지 이어지는 일이라 현재완료입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She's worked here ___ 2020.", ["since", "for", "from", "ago"], 0, "2020은 시작점이라 since를 씁니다. for는 기간과 함께 씁니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "We've known each other ___ a long time.", ["for", "since", "ago", "during"], 0, "a long time은 기간이라 for입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "This is the first time I ___ kimchi.", ["'ve tried", "try", "tried", "am trying"], 0, "This is the first time I've + p.p. 형태로 '~하는 건 처음'을 말합니다."),
+  ("bunsho", "어색한 문장을 고르세요", "g2", "현재완료를 잘못 쓴 문장은?", ["I have been to Japan last year.", "I went to Japan last year.", "I have been to Japan twice.", "I've just come back from Japan."], 0, "last year처럼 끝난 과거 시점이 있으면 단순과거로 I went to Japan last year.라고 합니다."),
+  ("bunsho", "대화에 알맞은 대답을 고르세요", "g2", "\"How long have you had this car?\" \"___\"", ["For three years.", "Since three years.", "Three years ago.", "In three years."], 0, "기간에는 for를 씁니다. since는 시작점(2019년, 3월)과 함께 씁니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "since 의 뜻은?", ["~이래로", "~전에", "~동안", "~까지"], 0, "since = ~이래로. since 2020은 '2020년 이래로'입니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w09", "hometown 의 뜻은?", ["고향", "공항", "해변", "시내"], 0, "hometown = 고향. home(집) + town(마을)입니다."),
+ ],
+}

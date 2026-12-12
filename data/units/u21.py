@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+# Unit 21 — 그래머 인 유즈 중급 동사 + -ing / to부정사
+UNIT = {
+ "no": 21,
+ "title": "Unit 21 · 동사 + -ing / to부정사",
+ "words": [
+  ("window", "ˈwɪndoʊ", "창문", "물건", "Do you mind opening the window?", "창문 좀 열어 줄래요?"),
+  ("Spanish", "ˈspænɪʃ", "스페인어", "학습", "I want to learn Spanish.", "나는 스페인어를 배우고 싶어요."),
+  ("milk", "mɪlk", "우유", "음식", "I need to buy some milk.", "우유를 좀 사야 해요."),
+  ("mind", "maɪnd", "꺼리다", "감정", "Do you mind waiting a few minutes?", "몇 분만 기다려 주실 수 있나요?"),
+  ("avoid", "əˈvɔɪd", "피하다", "동작", "We should avoid eating late at night.", "밤늦게 먹는 건 피해야 해요."),
+  ("keep", "kiːp", "계속하다", "동작", "He keeps asking the same question.", "그는 같은 질문을 계속해요."),
+  ("decide", "dɪˈsaɪd", "결정하다", "인지", "She decided to move to Seoul.", "그녀는 서울로 이사하기로 했어요."),
+  ("hope", "hoʊp", "희망하다", "감정", "We hope to see you soon.", "곧 만나기를 바라요."),
+  ("learn", "lɜːrn", "배우다", "학습", "I'm learning to drive.", "나는 운전을 배우고 있어요."),
+  ("coffee", "ˈkɔːfi", "커피", "음식", "I stopped to buy coffee on the way.", "오는 길에 커피를 사려고 멈췄어요."),
+  ("agree", "əˈɡriː", "동의하다", "관계", "They agreed to help us.", "그들은 우리를 돕기로 했어요."),
+  ("offer", "ˈɔːfər", "제안하다", "관계", "He offered to drive me home.", "그는 나를 집에 태워 주겠다고 했어요."),
+ ],
+ "grammar": [
+  {
+   "key": "enjoy / finish / mind + -ing",
+   "title": "-ing를 좋아하는 동사들",
+   "tag": "I enjoy reading. / Do you mind opening the window?",
+   "sum": "enjoy, finish, mind, avoid, keep, suggest, look forward to 뒤에는 동사-ing가 옵니다. '~하기를 즐기다·끝내다·꺼리다'처럼 이미 하는 일을 가리키는 동사들입니다.",
+   "ex": [
+    ("I enjoy reading before bed.", "I enjoy reading / before bed.", "나는 자기 전에 책 읽는 걸 즐겨요."),
+    ("She finished writing the report.", "She finished writing / the report.", "그녀는 보고서 쓰기를 끝냈어요."),
+    ("Do you mind opening the window?", "Do you mind / opening the window?", "창문 좀 열어 줄래요?"),
+    ("He keeps asking the same question.", "He keeps asking / the same question.", "그는 같은 질문을 계속해요."),
+    ("We should avoid eating late at night.", "We should avoid eating / late at night.", "밤늦게 먹는 건 피해야 해요."),
+    ("I'm looking forward to seeing you.", "I'm looking forward to / seeing you.", "너를 만나기를 기대하고 있어."),
+   ],
+  },
+  {
+   "key": "want / decide / hope + to부정사",
+   "title": "to부정사를 좋아하는 동사들",
+   "tag": "I want to learn Spanish. / She decided to move.",
+   "sum": "want, decide, hope, plan, promise, need, agree, offer 뒤에는 to + 동사원형이 옵니다. stop은 stop -ing(하던 일을 그만둠)와 stop to (…하려고 멈춤)로 뜻이 달라집니다.",
+   "ex": [
+    ("I want to learn Spanish.", "I want to learn / Spanish.", "나는 스페인어를 배우고 싶어요."),
+    ("She decided to move to Seoul.", "She decided to move / to Seoul.", "그녀는 서울로 이사하기로 했어요."),
+    ("We hope to see you soon.", "We hope to see you / soon.", "곧 만나기를 바라요."),
+    ("He promised to call me.", "He promised to call me.", "그는 나에게 전화하기로 약속했어요."),
+    ("I need to buy some milk.", "I need to buy / some milk.", "우유를 좀 사야 해요."),
+    ("I stopped working at six. / I stopped to buy coffee on the way.", "I stopped working at six. / I stopped to buy coffee on the way.", "여섯 시에 일을 그만뒀어요. / 오는 길에 커피를 사려고 멈췄어요."),
+   ],
+  },
+ ],
+ "questions": [
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "I enjoy ___ before bed.", ["reading", "to read", "read", "reads"], 0, "enjoy 뒤에는 동사-ing가 옵니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "She finished ___ the report.", ["writing", "to write", "write", "wrote"], 0, "finish 뒤에는 동사-ing가 옵니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "Do you mind ___ the window?", ["opening", "to open", "open", "opened"], 0, "Do you mind 뒤에는 동사-ing가 옵니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I want ___ Spanish.", ["to learn", "learning", "learn", "learned"], 0, "want 뒤에는 to + 동사원형이 옵니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She decided ___ to Seoul.", ["to move", "moving", "move", "moved"], 0, "decide 뒤에는 to부정사가 옵니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "We hope ___ you soon.", ["to see", "seeing", "see", "saw"], 0, "hope 뒤에는 to부정사가 옵니다."),
+  ("bunsho", "어색한 문장을 고르세요", "g1", "동명사·to부정사를 잘못 쓴 문장은?", ["I enjoy to read books.", "I enjoy reading books.", "I enjoy read books.", "I enjoy to reading books."], 0, "enjoy 뒤에는 동사-ing가 옵니다. I enjoy reading books.가 맞습니다."),
+  ("bunsho", "'I stopped smoking.'과 같은 뜻의 문장을 고르세요", "g2", "stop -ing의 뜻", ["I quit smoking.", "I stopped in order to smoke.", "I stopped to smoke.", "I was smoking."], 0, "stop -ing는 '하던 일을 그만두다'입니다. stop to는 '…하려고 멈추다'입니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "avoid 의 뜻은?", ["피하다", "계속하다", "동의하다", "제안하다"], 0, "avoid = 피하다. avoid + -ing 형태로 씁니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w12", "offer 의 뜻은?", ["제안하다", "결정하다", "배우다", "바라다"], 0, "offer = 제안하다. offer to help는 '돕겠다고 하다'입니다."),
+ ],
+}

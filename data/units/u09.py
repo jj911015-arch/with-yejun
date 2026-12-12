@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+# Unit 9 — 그래머 인 유즈 중급 현재완료 vs 과거 (I have done / I did)
+UNIT = {
+ "no": 9,
+ "title": "Unit 9 · 현재완료 vs 과거 (I have done / I did)",
+ "words": [
+  ("news", "nuːz", "뉴스", "미디어", "Did you watch the news last night?", "어젯밤 뉴스 봤어요?"),
+  ("wallet", "ˈwɑːlɪt", "지갑", "물건", "I lost my wallet three days ago.", "사흘 전에 지갑을 잃어버렸어요."),
+  ("lose", "luːz", "잃어버리다", "동작", "I've lost my keys, so I can't get in.", "열쇠를 잃어버려서 들어갈 수가 없어요."),
+  ("sushi", "ˈsuːʃi", "초밥", "음식", "Have you ever tried sushi?", "초밥 먹어 본 적 있어요?"),
+  ("ending", "ˈendɪŋ", "결말", "미디어", "I've read that book, so I know the ending.", "그 책을 읽어서 결말을 알아요."),
+  ("happen", "ˈhæpən", "일어나다", "동작", "What happened to your car?", "네 차에 무슨 일이 있었어?"),
+  ("accident", "ˈæksɪdənt", "사고", "일상", "She had an accident last month.", "그녀는 지난달에 사고를 당했어요."),
+  ("age", "eɪdʒ", "나이", "사람", "He started learning English at the age of ten.", "그는 열 살 때 영어를 배우기 시작했어요."),
+  ("mistake", "mɪˈsteɪk", "실수", "일상", "I've made a mistake in the report.", "보고서에 실수를 했어요."),
+  ("travel", "ˈtrævl", "여행하다", "이동", "We traveled to Jeju last summer.", "우리는 지난여름 제주로 여행했어요."),
+  ("college", "ˈkɑːlɪdʒ", "대학", "학습", "She graduated from college in 2019.", "그녀는 2019년에 대학을 졸업했어요."),
+  ("medicine", "ˈmedɪsn", "약", "건강", "I've already taken the medicine.", "나는 이미 약을 먹었어요."),
+ ],
+ "grammar": [
+  {
+   "key": "I did (yesterday / last week / ago)",
+   "title": "끝난 때를 말하면 단순과거",
+   "tag": "I saw her yesterday. / We went there last summer.",
+   "sum": "yesterday, last week, two days ago, in 2019처럼 끝난 과거 시점을 말할 때는 단순과거를 씁니다. 이때 현재완료를 쓰면 어색합니다.",
+   "ex": [
+    ("I saw her yesterday.", "I saw her / yesterday.", "어제 그녀를 봤어요."),
+    ("We went to Jeju last summer.", "We went to Jeju / last summer.", "우리는 지난여름 제주에 갔어요."),
+    ("Did you watch the news last night?", "Did you watch the news / last night?", "어젯밤 뉴스 봤어요?"),
+    ("She started her job in 2019.", "She started her job / in 2019.", "그녀는 2019년에 일을 시작했어요."),
+    ("I lost my wallet three days ago.", "I lost my wallet / three days ago.", "사흘 전에 지갑을 잃어버렸어요."),
+    ("When did you arrive in Korea?", "When did you arrive / in Korea?", "한국에 언제 도착했어요?"),
+   ],
+  },
+  {
+   "key": "I have done (just / ever / yet)",
+   "title": "지금과 이어지면 현재완료",
+   "tag": "I've just seen her. / Have you ever tried sushi?",
+   "sum": "경험(ever, never), 방금·이미(just, already), 아직(yet), 그리고 그 결과가 지금 남아 있을 때는 현재완료를 씁니다. 지금 눈앞의 결과를 말할 때 특히 자연스럽습니다.",
+   "ex": [
+    ("I've just seen her. She's over there.", "I've just seen her. / She's over there.", "방금 그녀를 봤어요. 저기 있어요."),
+    ("Have you ever tried sushi?", "Have you ever tried sushi?", "초밥 먹어 본 적 있어요?"),
+    ("I've lost my keys, so I can't get in.", "I've lost my keys, / so I can't get in.", "열쇠를 잃어버려서 들어갈 수가 없어요."),
+    ("She's been to Paris twice.", "She's been to Paris / twice.", "그녀는 파리에 두 번 가 봤어요."),
+    ("We haven't eaten yet.", "We haven't eaten / yet.", "우리는 아직 먹지 않았어요."),
+    ("I've read that book, so I know the ending.", "I've read that book, / so I know the ending.", "그 책을 읽어서 결말을 알아요."),
+   ],
+  },
+ ],
+ "questions": [
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "I ___ her yesterday.", ["saw", "have seen", "see", "have saw"], 0, "yesterday처럼 끝난 과거 시점이 있으면 단순과거 saw입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "We ___ to Jeju last summer.", ["went", "have gone", "have been", "go"], 0, "last summer는 끝난 과거라 단순과거 went입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I ___ my keys, so I can't get in.", ["'ve lost", "lose", "losing", "losed"], 0, "잃어버린 결과가 지금(문에 못 들어감)까지 이어지므로 현재완료입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ you ever tried sushi?", ["Have", "Did", "Do", "Are"], 0, "ever와 함께 경험을 묻는 현재완료 Have you ever + p.p.입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "She ___ her job in 2019.", ["started", "has started", "starts", "is starting"], 0, "in 2019(2019년에)는 끝난 과거 시점이라 started입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "We ___ eaten yet.", ["haven't", "didn't", "don't", "weren't"], 0, "yet과 함께 '아직 ~하지 않았다'는 현재완료 부정을 씁니다."),
+  ("bunsho", "어색한 문장을 고르세요", "g1", "현재완료와 과거 시점을 함께 쓴 어색한 문장은?", ["I have seen her yesterday.", "I saw her yesterday.", "I've just seen her.", "I have seen her twice."], 0, "yesterday가 있으면 I saw her yesterday.로 단순과거를 씁니다."),
+  ("bunsho", "대화에 알맞은 대답을 고르세요", "g1", "\"When did you arrive?\" \"___\"", ["I arrived last night.", "I have arrived last night.", "I arrive last night.", "I'm arriving last night."], 0, "When did you...? 로 물었으니 끝난 시점을 단순과거로 답합니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "wallet 의 뜻은?", ["지갑", "가방", "약", "실수"], 0, "wallet = 지갑. 지폐와 카드를 넣고 다니는 작은 가방입니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w09", "mistake 의 뜻은?", ["실수", "사고", "결말", "나이"], 0, "mistake = 실수. make a mistake는 '실수하다'입니다."),
+ ],
+}

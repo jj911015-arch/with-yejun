@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+# Unit 20 — 그래머 인 유즈 중급 수동태 (is done / was done)
+UNIT = {
+ "no": 20,
+ "title": "Unit 20 · 수동태 (is done / was done)",
+ "words": [
+  ("bridge", "brɪdʒ", "다리", "장소", "This bridge was built in 1990.", "이 다리는 1990년에 지어졌어요."),
+  ("repair", "rɪˈper", "수리하다", "동작", "My car was repaired last week.", "내 차는 지난주에 수리됐어요."),
+  ("cabbage", "ˈkæbɪdʒ", "배추", "음식", "Kimchi is made from cabbage.", "김치는 배추로 만듭니다."),
+  ("announce", "əˈnaʊns", "발표하다", "직장", "The results will be announced tomorrow.", "결과는 내일 발표될 거예요."),
+  ("singer", "ˈsɪŋər", "가수", "직업", "The song was written by a famous singer.", "그 노래는 유명한 가수가 썼어요."),
+  ("born", "bɔːrn", "태어난", "사람", "I was born in Busan.", "나는 부산에서 태어났어요."),
+  ("letter", "ˈletər", "편지", "일상", "The letter hasn't been sent yet.", "그 편지는 아직 보내지지 않았어요."),
+  ("cancel", "ˈkænsl", "취소하다", "동작", "The meeting has been canceled.", "회의가 취소됐어요."),
+  ("wood", "wʊd", "나무(재료)", "물건", "This table is made of wood.", "이 탁자는 나무로 만들어졌어요."),
+  ("factory", "ˈfæktəri", "공장", "장소", "The shoes are made in a factory in Vietnam.", "그 신발은 베트남 공장에서 만들어져요."),
+  ("product", "ˈprɑːdʌkt", "제품", "일상", "The product is sold online.", "그 제품은 온라인에서 팔려요."),
+  ("design", "dɪˈzaɪn", "디자인하다", "직장", "This app was designed by a small team.", "이 앱은 작은 팀이 디자인했어요."),
+ ],
+ "grammar": [
+  {
+   "key": "is done / was done",
+   "title": "무엇이 되었는지 말하기 — 수동태",
+   "tag": "The room is cleaned every morning.",
+   "sum": "수동태는 '~한 행동을 당하는' 쪽을 주어로 세웁니다. be동사 + 과거분사 형태로, 현재면 is/are, 과거면 was/were를 씁니다. 누가 했는지보다 무엇이 되었는지가 중요할 때 씁니다.",
+   "ex": [
+    ("This bridge was built in 1990.", "This bridge was built / in 1990.", "이 다리는 1990년에 지어졌어요."),
+    ("English is spoken all over the world.", "English is spoken / all over the world.", "영어는 전 세계에서 쓰여요."),
+    ("The room is cleaned every morning.", "The room is cleaned / every morning.", "그 방은 매일 아침 청소돼요."),
+    ("My car was repaired last week.", "My car was repaired / last week.", "내 차는 지난주에 수리됐어요."),
+    ("Kimchi is made from cabbage.", "Kimchi is made / from cabbage.", "김치는 배추로 만듭니다."),
+    ("The results will be announced tomorrow.", "The results will be announced / tomorrow.", "결과는 내일 발표될 거예요."),
+   ],
+  },
+  {
+   "key": "by + 행위자 / be + p.p. + 부정·의문",
+   "title": "누가 했는지, 자주 쓰는 수동 표현",
+   "tag": "The song was written by a singer. / I was born in Busan.",
+   "sum": "행위자를 말할 때는 by + 사람을 붙입니다. 부정은 be + not + p.p., 의문은 be동사를 앞으로 냅니다. be born(태어나다), be made of/from, be canceled처럼 굳어진 수동 표현도 함께 익혀 두세요.",
+   "ex": [
+    ("The song was written by a famous singer.", "The song was written / by a famous singer.", "그 노래는 유명한 가수가 썼어요."),
+    ("The office isn't cleaned on Sundays.", "The office isn't cleaned / on Sundays.", "사무실은 일요일에는 청소하지 않아요."),
+    ("Was this cake made by you?", "Was this cake made / by you?", "이 케이크 네가 만든 거예요?"),
+    ("I was born in Busan.", "I was born / in Busan.", "나는 부산에서 태어났어요."),
+    ("The letter hasn't been sent yet.", "The letter hasn't been sent / yet.", "그 편지는 아직 보내지지 않았어요."),
+    ("The meeting has been canceled.", "The meeting has been canceled.", "회의가 취소됐어요."),
+   ],
+  },
+ ],
+ "questions": [
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "This bridge ___ in 1990.", ["was built", "built", "is built", "has built"], 0, "다리는 '지어지는' 대상이라 수동태 was built입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "English ___ all over the world.", ["is spoken", "speaks", "is speaking", "spoken"], 0, "영어는 '쓰이는' 쪽이라 수동태 is spoken입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "The room ___ every morning.", ["is cleaned", "cleans", "cleaned", "has cleaned"], 0, "방은 청소되는 대상이라 수동태 is cleaned입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "Kimchi ___ from cabbage.", ["is made", "makes", "made", "is making"], 0, "김치는 만들어지는 음식이라 is made입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The song was written ___ a famous singer.", ["by", "from", "with", "of"], 0, "행위자를 말할 때는 by + 사람입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "The letter ___ yet.", ["hasn't been sent", "hasn't sent", "didn't sent", "isn't send"], 0, "수동태 현재완료 부정은 hasn't been + p.p.입니다."),
+  ("bunsho", "어색한 문장을 고르세요", "g1", "수동태를 잘못 쓴 문장은?", ["This bridge built in 1990.", "This bridge was built in 1990.", "This bridge is build in 1990.", "This bridge were built in 1990."], 0, "수동태에는 be동사가 필요합니다. This bridge was built in 1990.이 맞습니다."),
+  ("bunsho", "대화에 알맞은 대답을 고르세요", "g2", "\"Was this cake made by you?\" \"___\"", ["Yes, I made it this morning.", "Yes, it made by me.", "Yes, I did made it.", "Yes, it is make by me."], 0, "수동태로 물었지만 답은 행위자(I)를 주어로 한 능동문으로 하는 것이 자연스럽습니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w08", "cancel 의 뜻은?", ["취소하다", "발표하다", "수리하다", "디자인하다"], 0, "cancel = 취소하다. be canceled는 '취소되다'입니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w02", "repair 의 뜻은?", ["수리하다", "짓다", "팔다", "보내다"], 0, "repair = 수리하다. get something repaired는 '~을 수리 맡기다'입니다."),
+ ],
+}

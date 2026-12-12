@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+# Unit 13 — 그래머 인 유즈 중급 used to (do)
+UNIT = {
+ "no": 13,
+ "title": "Unit 13 · used to (do)",
+ "words": [
+  ("camping", "ˈkæmpɪŋ", "캠핑", "여가", "We used to go camping every summer.", "우리는 매년 여름 캠핑을 가곤 했어요."),
+  ("smoke", "smoʊk", "담배를 피우다", "건강", "He used to smoke, but he stopped last year.", "그는 담배를 피우곤 했지만 작년에 끊었어요."),
+  ("shop", "ʃɑːp", "가게", "장소", "There used to be a small shop here.", "여기 예전에 작은 가게가 있었어요."),
+  ("cartoon", "kɑːrˈtuːn", "만화", "미디어", "Did you use to watch cartoons?", "예전에 만화를 보곤 했어요?"),
+  ("school", "skuːl", "학교", "학습", "I used to walk to school.", "나는 학교까지 걸어 다니곤 했어요."),
+  ("cold", "koʊld", "추운", "날씨", "She wasn't used to the cold weather.", "그녀는 추운 날씨에 익숙하지 않았어요."),
+  ("story", "ˈstɔːri", "이야기", "일상", "My father used to tell me stories at night.", "아버지는 밤마다 나에게 이야기를 해 주곤 하셨어요."),
+  ("piano", "piˈænoʊ", "피아노", "취미", "She used to play the piano when she was young.", "그녀는 어릴 때 피아노를 치곤 했어요."),
+  ("stop", "stɑːp", "멈추다, 끊다", "동작", "He used to drink coffee, but he stopped.", "그는 커피를 마시곤 했는데 끊었어요."),
+  ("childhood", "ˈtʃaɪldhʊd", "어린 시절", "시간", "In my childhood, we used to play outside.", "내 어린 시절에 우리는 밖에서 놀곤 했어요."),
+  ("village", "ˈvɪlɪdʒ", "마을", "장소", "This village used to be very quiet.", "이 마을은 예전에 아주 조용했어요."),
+  ("countryside", "ˈkʌntrisaɪd", "시골", "장소", "My parents used to live in the countryside.", "부모님은 예전에 시골에 사셨어요."),
+ ],
+ "grammar": [
+  {
+   "key": "used to + 동사원형",
+   "title": "예전에는 그랬지만 지금은 아니다",
+   "tag": "I used to live in Daegu.",
+   "sum": "used to + 동사원형은 과거에 하던 습관이나 과거의 상태를 말합니다. 지금은 그렇지 않다는 뜻이 담겨 있고, 발음은 '유스투'에 가깝습니다.",
+   "ex": [
+    ("I used to live in Daegu.", "I used to live / in Daegu.", "나는 예전에 대구에 살았어요. (지금은 아님)"),
+    ("She used to play the piano.", "She used to play / the piano.", "그녀는 예전에 피아노를 치곤 했어요."),
+    ("We used to go camping every summer.", "We used to go camping / every summer.", "우리는 매년 여름 캠핑을 가곤 했어요."),
+    ("He used to smoke, but he stopped last year.", "He used to smoke, / but he stopped last year.", "그는 담배를 피우곤 했지만 작년에 끊었어요."),
+    ("There used to be a small shop here.", "There used to be / a small shop here.", "여기 예전에 작은 가게가 있었어요."),
+    ("I didn't use to like coffee.", "I didn't use to like coffee.", "나는 예전에 커피를 좋아하지 않았어요."),
+   ],
+  },
+  {
+   "key": "used to vs be used to -ing",
+   "title": "예전 습관 used to / 익숙함 be used to",
+   "tag": "I used to walk to school. / I'm used to getting up early.",
+   "sum": "used to + 동사원형은 '예전에 ~하곤 했다', be used to + -ing(명사)는 '~에 익숙하다'입니다. 뜻이 전혀 다르니 뒤에 오는 형태를 꼭 확인하세요.",
+   "ex": [
+    ("I used to walk to school.", "I used to walk / to school.", "나는 학교까지 걸어 다니곤 했어요."),
+    ("I walked to school yesterday.", "I walked to school / yesterday.", "나는 어제 학교까지 걸어갔어요. (한 번)"),
+    ("I'm used to getting up early.", "I'm used to / getting up early.", "나는 일찍 일어나는 것에 익숙해요."),
+    ("She wasn't used to the cold weather.", "She wasn't used to / the cold weather.", "그녀는 추운 날씨에 익숙하지 않았어요."),
+    ("Did you use to watch cartoons?", "Did you use to watch cartoons?", "예전에 만화를 보곤 했어요?"),
+    ("My father used to tell me stories at night.", "My father used to tell me stories / at night.", "아버지는 밤마다 나에게 이야기를 해 주곤 하셨어요."),
+   ],
+  },
+ ],
+ "questions": [
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "I ___ live in Daegu.", ["used to", "use to", "used", "am used to"], 0, "예전에는 살았지만 지금은 아니다라는 뜻이라 used to + 동사원형입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "She ___ play the piano when she was young.", ["used to", "uses to", "used", "was used to"], 0, "과거 습관은 used to + 동사원형으로 말합니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "There ___ be a small shop here.", ["used to", "use to", "was used to", "used"], 0, "There used to be ~는 '예전에 ~가 있었다'는 뜻입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ you use to watch cartoons?", ["Did", "Do", "Were", "Are"], 0, "used to의 의문문은 Did you use to + 동사원형입니다. did가 시제를 가지므로 use로 씁니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I didn't ___ like coffee.", ["use to", "used to", "used", "using"], 0, "didn't 뒤에서는 use to로 씁니다. used to의 d는 did로 옮겨 간 셈입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I'm used to ___ up early.", ["getting", "get", "got", "gets"], 0, "be used to(익숙하다) 뒤에는 동사-ing가 옵니다."),
+  ("bunsho", "어색한 문장을 고르세요", "g1", "used to를 잘못 쓴 문장은?", ["I used to living in Daegu.", "I used to live in Daegu.", "I'm used to living in Daegu.", "I used to walk to school."], 0, "used to(예전 습관) 뒤에는 동사원형이 옵니다. living은 be used to 뒤에 쓰는 형태입니다."),
+  ("bunsho", "'예전에는 그랬지만 지금은 아니다'라는 뜻의 문장을 고르세요", "g2", "지금은 하지 않는 과거 습관", ["I used to play tennis.", "I played tennis yesterday.", "I'm used to playing tennis.", "I play tennis every week."], 0, "used to는 과거 습관과 함께 지금은 그렇지 않다는 뜻을 담습니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w10", "childhood 의 뜻은?", ["어린 시절", "시골", "마을", "캠핑"], 0, "childhood = 어린 시절. in my childhood는 '내 어린 시절에'입니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w11", "village 의 뜻은?", ["마을", "가게", "학교", "시골"], 0, "village = 마을. town(읍·도시)보다 작은 단위입니다."),
+ ],
+}

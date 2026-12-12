@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+# Unit 3 — 그래머 인 유즈 중급 Unit 3 현재진행 vs 단순현재 1
+UNIT = {
+ "no": 3,
+ "title": "Unit 3 · 현재진행 vs 단순현재 (I am doing / I do)",
+ "words": [
+  ("homework", "ˈhoʊmwɜːrk", "숙제", "학습", "I'm doing my homework now.", "지금 숙제를 하고 있어요."),
+  ("cook", "kʊk", "요리하다", "동작", "She's cooking dinner right now.", "그녀는 지금 저녁을 만들고 있어요."),
+  ("hotel", "hoʊˈtel", "호텔", "장소", "We're staying at a hotel this week.", "우리는 이번 주 호텔에 묵고 있어요."),
+  ("laugh", "læf", "웃다", "동작", "Why are you laughing?", "왜 웃고 있어요?"),
+  ("funny", "ˈfʌni", "웃긴, 재미있는", "감정", "I'm watching a funny video.", "나는 웃긴 영상을 보고 있어요."),
+  ("office", "ˈɔːfɪs", "사무실", "장소", "My office is near the station.", "내 사무실은 역 근처에 있어요."),
+  ("temporary", "ˈtempəreri", "일시적인, 임시의", "상태", "This is a temporary job for the summer.", "이건 여름 동안 하는 임시 일이에요."),
+  ("downtown", "ˌdaʊnˈtaʊn", "시내", "장소", "We're going downtown this afternoon.", "우리는 오늘 오후에 시내에 가요."),
+  ("weekend", "ˈwiːkend", "주말", "시간", "What do you usually do on weekends?", "주말에는 보통 뭐 해요?"),
+  ("together", "təˈɡeðər", "함께", "상태", "We're studying together tonight.", "우리는 오늘 밤 함께 공부해요."),
+  ("quiet", "ˈkwaɪət", "조용한", "상태", "Please be quiet. I'm doing my homework.", "조용히 해 주세요. 숙제하는 중이에요."),
+  ("wear", "wer", "입고 있다", "동작", "He's wearing a blue jacket today.", "그는 오늘 파란 재킷을 입고 있어요."),
+ ],
+ "grammar": [
+  {
+   "key": "I'm doing (지금) vs I do (평소)",
+   "title": "지금 하는 중인가, 늘 하는 일인가",
+   "tag": "I'm doing my homework now. / I do my homework every evening.",
+   "sum": "현재진행은 지금 하고 있는 중인 일, 단순현재는 평소에 늘 하는 일입니다. 같은 동사라도 어느 쪽을 쓰느냐에 따라 뜻이 달라집니다.",
+   "ex": [
+    ("I'm doing my homework now. I do my homework every evening.", "I'm doing my homework now. / I do my homework every evening.", "지금 숙제하는 중이에요. 나는 저녁마다 숙제를 해요."),
+    ("She's cooking dinner at the moment. She cooks dinner every day.", "She's cooking dinner at the moment. / She cooks dinner every day.", "그녀는 지금 저녁을 만들고 있어요. 그녀는 매일 저녁을 해요."),
+    ("He works in Busan, but this month he's working in Seoul.", "He works in Busan, / but this month he's working in Seoul.", "그는 부산에서 일하는데, 이번 달에는 서울에서 일하고 있어요."),
+    ("We're staying at a hotel this week. We usually stay with my parents.", "We're staying at a hotel this week. / We usually stay with my parents.", "이번 주는 호텔에 묵고 있어요. 보통은 부모님 댁에 머물러요."),
+    ("Why are you laughing? — Because I'm watching a funny video.", "Why are you laughing? / Because I'm watching a funny video.", "왜 웃어요? — 웃긴 영상을 보고 있어서요."),
+    ("What do you do? — I work in a bank.", "What do you do? / I work in a bank.", "무슨 일 하세요? — 은행에서 일해요."),
+   ],
+  },
+  {
+   "key": "now / at the moment ↔ every day / usually",
+   "title": "시간 표현으로 고르는 두 시제",
+   "tag": "She's studying in her room now. / She studies every night.",
+   "sum": "now, right now, at the moment는 현재진행과, every day, usually, always, never는 단순현재와 함께 씁니다. 잠깐 동안의 일(임시)은 현재진행, 오래 이어지는 일은 단순현재로 말합니다.",
+   "ex": [
+    ("\"Where's your sister?\" \"She's studying in her room.\"", "\"Where's your sister?\" / \"She's studying in her room.\"", "\"네 여동생 어디 있어?\" \"방에서 공부하고 있어.\""),
+    ("My sister studies in her room every night.", "My sister studies in her room / every night.", "내 여동생은 매일 밤 자기 방에서 공부해요."),
+    ("I'm living with friends this year. I usually live with my parents.", "I'm living with friends this year. / I usually live with my parents.", "올해는 친구들과 살고 있어요. 보통은 부모님과 살아요."),
+    ("It's raining now, but it doesn't rain much here.", "It's raining now, / but it doesn't rain much here.", "지금 비가 오지만, 여기는 비가 많이 오지는 않아요."),
+    ("He's wearing a blue jacket today. He usually wears black.", "He's wearing a blue jacket today. / He usually wears black.", "그는 오늘 파란 재킷을 입었어요. 보통은 검은색을 입어요."),
+    ("We're going downtown this afternoon. Do you want to come?", "We're going downtown this afternoon. / Do you want to come?", "우리 오늘 오후에 시내에 가. 같이 갈래?"),
+   ],
+  },
+ ],
+ "questions": [
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "Please be quiet. I ___ my homework.", ["'m doing", "do", "did", "have done"], 0, "지금 하고 있는 중이라 현재진행 I'm doing입니다. do는 평소 습관입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I ___ my homework every evening.", ["do", "'m doing", "did", "am do"], 0, "every evening(매일 저녁)은 반복되는 습관이라 단순현재 do입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "He ___ in Busan, but this month he's working in Seoul.", ["works", "is working", "work", "worked"], 0, "평소 오래 이어지는 일은 단순현재 works, 이번 달만 하는 일은 현재진행 is working입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "We ___ at a hotel this week. We usually stay with my parents.", ["'re staying", "stay", "stayed", "are stay"], 0, "this week(이번 주만)라서 잠깐 머무는 중이라는 현재진행 are staying입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "\"What ___ ?\" \"I work in a bank.\"", ["do you do", "are you doing", "did you do", "you do"], 0, "직업을 물을 때는 What do you do?라고 합니다. What are you doing?은 지금 뭐 하는지 묻는 말입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "\"Why are you laughing?\" \"Because I ___ a funny video.\"", ["'m watching", "watch", "watched", "am watch"], 0, "지금 보고 있는 중이라 현재진행 I'm watching입니다. be동사 뒤에는 반드시 -ing가 옵니다."),
+  ("bunsho", "지금 하는 중이라는 뜻으로 가장 자연스러운 문장은?", "g2", "여동생이 지금 방에서 공부하고 있는 중", ["She's studying in her room.", "She studies in her room right now.", "She is study in her room.", "She study in her room."], 0, "right now(지금)라서 현재진행 She's studying이 자연스럽습니다."),
+  ("bunsho", "이번 주만 잠깐 지내는 중이라는 뜻으로 알맞은 문장은?", "g1", "이번 주는 이모 댁에 머무는 중", ["I'm staying with my aunt this week.", "I stay with my aunt this week.", "I stayed with my aunt this week.", "I'm stay with my aunt this week."], 0, "this week처럼 잠깐 동안의 일은 현재진행 I'm staying입니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w07", "temporary 의 뜻은?", ["일시적인, 임시의", "영구적인", "조용한", "함께"], 0, "temporary = 일시적인, 임시의. 반대말은 permanent(영구적인)입니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w05", "funny 의 뜻은?", ["웃긴, 재미있는", "조용한", "시내", "주말"], 0, "funny = 웃긴, 재미있는. fun(즐거운)과 함께 익혀 두세요."),
+ ],
+}

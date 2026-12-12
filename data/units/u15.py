@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+# Unit 15 — 그래머 인 유즈 중급 미래 2 (will vs going to · will be doing)
+UNIT = {
+ "no": 15,
+ "title": "Unit 15 · 미래 2 (will vs going to · will be doing)",
+ "words": [
+  ("course", "kɔːrs", "과정, 강좌", "학습", "By next year, I'll have finished my course.", "내년이면 과정을 다 마칠 거예요."),
+  ("breakfast", "ˈbrekfəst", "아침 식사", "음식", "At eight tomorrow we'll be having breakfast.", "내일 여덟 시에는 아침을 먹고 있을 거예요."),
+  ("baby", "ˈbeɪbi", "아기", "사람", "She's going to have a baby in May.", "그녀는 5월에 아기를 낳을 거예요."),
+  ("file", "faɪl", "파일", "일상", "Please check the file I sent.", "내가 보낸 파일을 확인해 주세요."),
+  ("send", "send", "보내다", "동작", "I'll send you the file tonight.", "오늘 밤에 파일을 보내 줄게요."),
+  ("lie", "laɪ", "눕다", "동작", "This time next week I'll be lying on the beach.", "다음 주 이맘때면 나는 해변에 누워 있을 거예요."),
+  ("twenty", "ˈtwenti", "스물", "숫자", "By 2030, he will have worked here for twenty years.", "2030년이면 그는 여기서 20년 일한 게 됩니다."),
+  ("year", "jɪr", "해, 년", "시간", "I'll have finished school by this time next year.", "내년 이맘때면 학교를 다 마쳤을 거예요."),
+  ("schedule", "ˈskedʒuːl", "일정", "직장", "What's your schedule for tomorrow?", "내일 일정이 어떻게 돼요?"),
+  ("meeting", "ˈmiːtɪŋ", "회의", "직장", "I'll be in a meeting at ten.", "나는 열 시에 회의 중일 거예요."),
+  ("flight", "flaɪt", "비행편", "이동", "Our flight leaves at six tomorrow morning.", "우리 비행편은 내일 아침 여섯 시에 떠나요."),
+  ("luggage", "ˈlʌɡɪdʒ", "짐", "이동", "I'll be carrying a lot of luggage.", "나는 짐을 많이 들고 있을 거예요."),
+ ],
+ "grammar": [
+  {
+   "key": "will vs be going to",
+   "title": "이미 정한 계획과 그 자리에서 정한 일",
+   "tag": "I'm going to start a new job. / I'll get it.",
+   "sum": "이미 정해 둔 계획은 be going to, 말하는 순간에 정한 일·약속은 will입니다. 예측도 근거가 뚜렷하면 be going to, 막연하면 will을 씁니다.",
+   "ex": [
+    ("I'm going to start a new job next month.", "I'm going to start a new job / next month.", "나는 다음 달에 새 일을 시작할 거예요. (이미 정함)"),
+    ("\"The phone is ringing.\" \"I'll get it.\"", "\"The phone is ringing.\" / \"I'll get it.\"", "\"전화 와.\" \"내가 받을게.\" (그 자리에서 결정)"),
+    ("She's going to have a baby in May.", "She's going to have a baby / in May.", "그녀는 5월에 아기를 낳을 거예요."),
+    ("I think it will snow tonight.", "I think / it will snow tonight.", "오늘 밤에 눈이 올 것 같아요."),
+    ("We're going to move to Seoul in March.", "We're going to move to Seoul / in March.", "우리는 3월에 서울로 이사할 거예요."),
+    ("I'll send you the file tonight.", "I'll send you the file / tonight.", "오늘 밤에 파일을 보내 줄게요. (약속)"),
+   ],
+  },
+  {
+   "key": "will be doing / will have done",
+   "title": "미래의 진행과 완료",
+   "tag": "I'll be lying on the beach. / I'll have finished by then.",
+   "sum": "will be + -ing는 미래의 어느 시점에 하고 있을 일, will have + p.p.는 미래의 어떤 때까지 끝나 있을 일을 말합니다. by + 시점과 함께 자주 씁니다.",
+   "ex": [
+    ("This time next week I'll be lying on the beach.", "This time next week / I'll be lying on the beach.", "다음 주 이맘때면 나는 해변에 누워 있을 거예요."),
+    ("At eight tomorrow we'll be having breakfast.", "At eight tomorrow / we'll be having breakfast.", "내일 여덟 시에는 아침을 먹고 있을 거예요."),
+    ("By next year, I'll have finished my course.", "By next year, / I'll have finished my course.", "내년이면 과정을 다 마칠 거예요."),
+    ("She'll have arrived by the time we get there.", "She'll have arrived / by the time we get there.", "우리가 도착할 때면 그녀는 이미 도착해 있을 거예요."),
+    ("Don't call at ten — I'll be driving.", "Don't call at ten — / I'll be driving.", "열 시에는 전화하지 마세요. 운전 중일 거예요."),
+    ("By 2030, he will have worked here for twenty years.", "By 2030, / he will have worked here for twenty years.", "2030년이면 그는 여기서 20년 일한 게 됩니다."),
+   ],
+  },
+ ],
+ "questions": [
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "This time next week I ___ on the beach.", ["'ll be lying", "'ll lie", "'m lying", "will have lain"], 0, "다음 주 이맘때 하고 있을 일이라 미래진행 will be lying입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "At eight tomorrow we ___ breakfast.", ["'ll be having", "'ll have", "have", "'re having"], 0, "내일 여덟 시에 진행 중일 일이라 will be having입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "By next year, I ___ my course.", ["'ll have finished", "'ll be finishing", "finish", "'m finishing"], 0, "by next year(내년까지) 끝나 있을 일이라 미래완료 will have finished입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "Don't call at ten — I ___ .", ["'ll be driving", "'ll drive", "drive", "'m drive"], 0, "그 시각에 운전하고 있을 중이라 미래진행입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She'll have arrived ___ the time we get there.", ["by", "in", "on", "at"], 0, "by the time은 '~할 때까지'라는 뜻으로 미래완료와 함께 씁니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "I think it ___ snow tonight.", ["will", "goes", "is go", "will to"], 0, "막연한 예측은 will + 동사원형입니다."),
+  ("bunsho", "어색한 문장을 고르세요", "g2", "미래완료를 잘못 쓴 문장은?", ["By 2030, he will have work here for twenty years.", "By 2030, he will have worked here for twenty years.", "By next year, I'll have finished my course.", "She'll have arrived by then."], 0, "will have 뒤에는 과거분사가 와야 합니다. work의 과거분사는 worked입니다."),
+  ("bunsho", "대화에 자연스러운 말을 고르세요", "g1", "전화가 울리는 순간", ["I'll get it.", "I get it.", "I'm get it.", "I will getting it."], 0, "그 자리에서 정한 일이라 I'll get it.이 자연스럽습니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w09", "schedule 의 뜻은?", ["일정", "회의", "비행편", "짐"], 0, "schedule = 일정, 계획표. What's your schedule?은 '일정이 어떻게 돼요?'입니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w12", "luggage 의 뜻은?", ["짐", "표", "노트북", "파일"], 0, "luggage = 짐. 셀 수 없는 명사라 a luggage가 아니라 some luggage로 씁니다."),
+ ],
+}

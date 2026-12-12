@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+# Unit 6 — 그래머 인 유즈 중급 Unit 6 과거진행 (I was doing)
+UNIT = {
+ "no": 6,
+ "title": "Unit 6 · 과거진행 (I was doing)",
+ "words": [
+  ("midnight", "ˈmɪdnaɪt", "자정", "시간", "I was still working at midnight.", "나는 자정에도 아직 일하고 있었어요."),
+  ("soccer", "ˈsɑːkər", "축구", "일상", "They were playing soccer at three.", "그들은 세 시에 축구를 하고 있었어요."),
+  ("ring", "rɪŋ", "(전화가) 울리다", "동작", "The phone rang while I was cooking.", "내가 요리하는 동안 전화가 울렸어요."),
+  ("while", "waɪl", "~하는 동안", "시간", "While I was cooking, she was cleaning.", "내가 요리하는 동안 그녀는 청소하고 있었어요."),
+  ("bell", "bel", "종", "물건", "I didn't hear the bell.", "나는 종소리를 듣지 못했어요."),
+  ("hear", "hɪr", "들리다", "감각", "I didn't hear the bell because I was listening to music.", "음악을 듣고 있어서 종소리가 들리지 않았어요."),
+  ("sleep", "sliːp", "잠자다", "동작", "He was sleeping when I called.", "내가 전화했을 때 그는 자고 있었어요."),
+  ("wait", "weɪt", "기다리다", "동작", "We were waiting for the bus.", "우리는 버스를 기다리고 있었어요."),
+  ("talk", "tɔːk", "이야기하다", "동작", "They were talking, so they didn't see me.", "그들은 이야기 중이라 나를 보지 못했어요."),
+  ("leave", "liːv", "떠나다", "동작", "We were standing outside when she left.", "그녀가 떠날 때 우리는 밖에 서 있었어요."),
+  ("arrive", "əˈraɪv", "도착하다", "동작", "When I arrived, she was cooking dinner.", "내가 도착했을 때 그녀는 저녁을 만들고 있었어요."),
+  ("dark", "dɑːrk", "어두운", "상태", "It was getting dark when we got home.", "우리가 집에 도착했을 때 어두워지고 있었어요."),
+ ],
+ "grammar": [
+  {
+   "key": "was / were + -ing",
+   "title": "과거 어느 시점에 하고 있던 일",
+   "tag": "I was watching TV at nine.",
+   "sum": "과거진행은 과거의 어떤 시점에 하고 있던 중인 일을 말합니다. was/were + 동사-ing 형태로, 그 순간의 장면을 그려 보여 줍니다.",
+   "ex": [
+    ("I was watching TV at nine last night.", "I was watching TV / at nine last night.", "어젯밤 아홉 시에 TV를 보고 있었어요."),
+    ("She was cooking when I got home.", "She was cooking / when I got home.", "내가 집에 도착했을 때 그녀는 요리하고 있었어요."),
+    ("They were playing soccer at three.", "They were playing soccer / at three.", "그들은 세 시에 축구를 하고 있었어요."),
+    ("What were you doing at eight last night?", "What were you doing / at eight last night?", "어젯밤 여덟 시에 뭐 하고 있었어요?"),
+    ("We were waiting for the bus.", "We were waiting / for the bus.", "우리는 버스를 기다리고 있었어요."),
+    ("It was getting dark when we got home.", "It was getting dark / when we got home.", "우리가 집에 도착했을 때 어두워지고 있었어요."),
+   ],
+  },
+  {
+   "key": "when / while",
+   "title": "끊긴 동작과 배경 동작 — when · while",
+   "tag": "I was taking a shower when the phone rang.",
+   "sum": "과거진행으로 배경 장면을, 단순과거로 그 장면을 끊고 들어온 일을 말합니다. 이어지는 배경에는 while + 과거진행을 자주 씁니다.",
+   "ex": [
+    ("I was taking a shower when the phone rang.", "I was taking a shower / when the phone rang.", "샤워하고 있는데 전화가 울렸어요."),
+    ("While I was cooking, she was cleaning.", "While I was cooking, / she was cleaning.", "내가 요리하는 동안 그녀는 청소하고 있었어요."),
+    ("When I saw him, he was running.", "When I saw him, / he was running.", "그를 봤을 때 그는 달리고 있었어요."),
+    ("She called while I was driving.", "She called / while I was driving.", "내가 운전하는 동안 그녀가 전화했어요."),
+    ("I didn't hear the bell because I was listening to music.", "I didn't hear the bell / because I was listening to music.", "음악을 듣고 있어서 종소리를 듣지 못했어요."),
+    ("They were talking, so they didn't see me.", "They were talking, / so they didn't see me.", "그들은 이야기 중이라 나를 보지 못했어요."),
+   ],
+  },
+ ],
+ "questions": [
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "I ___ TV at nine last night.", ["was watching", "watched", "watch", "am watching"], 0, "어젯밤 아홉 시에 하고 있던 중인 일이라 과거진행 was watching입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "She ___ when I got home.", ["was cooking", "cooked", "cooks", "is cooking"], 0, "집에 도착한 순간에 요리하고 있던 중이라 과거진행입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "They ___ soccer at three.", ["were playing", "played", "was playing", "play"], 0, "주어 They에는 were를 씁니다. 과거 세 시에 하고 있던 일입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "What ___ you doing at eight last night?", ["were", "did", "was", "are"], 0, "과거진행 의문문은 was/were + 주어 + -ing입니다. 주어 you라서 were입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I was taking a shower when the phone ___.", ["rang", "was ringing", "rings", "ring"], 0, "샤워하던 장면을 끊고 들어온 일은 단순과거 rang입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "While I ___ dinner, she was cleaning.", ["was cooking", "cooked", "cook", "am cooking"], 0, "while 뒤에는 이어지는 배경 동작을 과거진행으로 씁니다."),
+  ("bunsho", "어색한 문장을 고르세요", "g1", "과거진행을 잘못 쓴 문장은?", ["I was watch TV.", "I was watching TV.", "I were watching TV.", "I watching TV."], 0, "be동사 뒤에는 반드시 -ing가 옵니다. I was watching TV.가 맞습니다."),
+  ("bunsho", "대화에 알맞은 대답을 고르세요", "g2", "\"What were you doing when I called?\" \"___\"", ["I was washing the dishes.", "I wash the dishes.", "I am washing the dishes.", "I washed dishes tomorrow."], 0, "전화가 온 그때 하고 있던 일을 과거진행으로 답합니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w04", "while 의 뜻은?", ["~하는 동안", "~전에", "~이래로", "~한 뒤에"], 0, "while = ~하는 동안. while I was cooking은 '내가 요리하는 동안'입니다."),
+  ("goi", "뜻으로 알맞은 말을 고르세요", "w01", "midnight 의 뜻은?", ["자정", "정오", "새벽", "저녁"], 0, "midnight = 자정(밤 12시). at midnight는 '자정에'입니다."),
+ ],
+}
