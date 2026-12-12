@@ -52,7 +52,7 @@ UNIT = {
   ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "___ you speak English?", ["Can", "Do", "Are", "Will to"], 0, "능력을 물을 때는 Can you + 동사원형입니다."),
   ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I ___ swim when I was five.", ["could", "can", "was able", "can't"], 0, "과거의 능력은 could + 동사원형입니다."),
   ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "___ you help me with this bag?", ["Could", "Are", "Do", "Will be"], 0, "정중하게 부탁할 때는 Could you ...?를 씁니다."),
-  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "She ___ finish the work on time.", ["was able to", "could to", "can", "was able"], 0, "특정한 상황에서 해낸 일은 was able to + 동사원형으로 말합니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "It was difficult, but she ___ finish the work on time.", ["was able to", "could to", "can", "was able"], 0, "특정한 상황에서 해낸 일은 was able to + 동사원형으로 말합니다."),
   ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "I'll ___ meet you tomorrow.", ["be able to", "can", "able to", "could"], 0, "미래의 능력은 will be able to + 동사원형입니다. will can은 쓰지 않습니다."),
   ("bunsho", "어색한 문장을 고르세요", "g1", "can을 잘못 쓴 문장은?", ["I can to swim.", "I can swim.", "I can swimming.", "I could to swim."], 0, "can 뒤에는 동사원형만 옵니다. I can swim.이 맞습니다."),
   ("bunsho", "대화에 알맞은 대답을 고르세요", "g1", "\"Can I use your phone?\" \"___\"", ["Sure, go ahead.", "Yes, you can to.", "Yes, I can.", "No, you don't."], 0, "Can I ...? 로 허락을 구하면 Sure, go ahead.처럼 답합니다."),

@@ -48,7 +48,7 @@ UNIT = {
   },
  ],
  "questions": [
-  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "I ___ TV at nine last night.", ["was watching", "watched", "watch", "am watching"], 0, "어젯밤 아홉 시에 하고 있던 중인 일이라 과거진행 was watching입니다."),
+  ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "I ___ TV at nine last night, so I didn't hear the phone.", ["was watching", "watched", "watch", "am watching"], 0, "어젯밤 아홉 시에 하고 있던 중인 일이라 과거진행 was watching입니다."),
   ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "She ___ when I got home.", ["was cooking", "cooked", "cooks", "is cooking"], 0, "집에 도착한 순간에 요리하고 있던 중이라 과거진행입니다."),
   ("bunpo", "빈칸에 알맞은 말을 고르세요", "g1", "They ___ soccer at three.", ["were playing", "played", "was playing", "play"], 0, "주어 They에는 were를 씁니다. 과거 세 시에 하고 있던 일입니다."),
   ("bunpo", "빈칸에 알맞은 말을 고르세요", "g2", "What ___ you doing at eight last night?", ["were", "did", "was", "are"], 0, "과거진행 의문문은 was/were + 주어 + -ing입니다. 주어 you라서 were입니다."),

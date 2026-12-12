@@ -2704,7 +2704,7 @@
       "t": "g",
       "id": "u06g1"
      },
-     "prompt": "I ___ TV at nine last night.",
+     "prompt": "I ___ TV at nine last night, so I didn't hear the phone.",
      "ipa": "",
      "options": [
       "was watching",
@@ -6460,7 +6460,7 @@
       "t": "g",
       "id": "u16g2"
      },
-     "prompt": "She ___ finish the work on time.",
+     "prompt": "It was difficult, but she ___ finish the work on time.",
      "ipa": "",
      "options": [
       "was able to",
