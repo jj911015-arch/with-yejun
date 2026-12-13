@@ -1,7 +1,7 @@
 {
-  "version": 11,
-  "updatedAt": "2026-12-13",
-  "note": "홍주리 님의 냉장고·냉동고 재료 목록 (2026-12-13 냉장고 사진·채팅 반영 · 단백이 구운맛 1개 간식 섭취 차감)",
+  "version": 12,
+  "updatedAt": "2026-12-14",
+  "note": "홍주리 님의 냉장고·냉동고 재료 목록 (2026-12-13 냉장고 사진·채팅 반영 · 2026-12-14 아침 머드스콘 게릴라 스콘·단백이 구운맛·스테비아 대추방울토마토 섭취 차감)",
   "items": [
     {
       "id": "fridge-yopro-1",
@@ -24,7 +24,7 @@
       "name": "단백이 구운맛",
       "en": "Baked Egg White Snack",
       "place": "fridge",
-      "qty": "22개",
+      "qty": "21개",
       "memo": "가농바이오 단백이 구운맛 (개당 64g) · 새 봉지 20개입",
       "src": "seed",
       "nutri": {
@@ -72,7 +72,7 @@
       "name": "스테비아 대추방울토마토",
       "en": "Stevia Cherry Tomatoes",
       "place": "fridge",
-      "qty": "1kg",
+      "qty": "900g",
       "memo": "1kg 팩 소비기한 2026.12.16까지 · 포장지 영양성분 기준",
       "src": "seed",
       "nutri": {
@@ -250,7 +250,7 @@
       "name": "머드스콘 게릴라 스콘",
       "en": "Mud Scone Guerrilla Special",
       "place": "freezer",
-      "qty": "4개",
+      "qty": "3개",
       "memo": "게릴라 제품 평균치 기준 (맛 알려주시면 수정 가능)",
       "src": "seed",
       "nutri": {
