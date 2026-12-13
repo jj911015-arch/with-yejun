@@ -774,7 +774,8 @@ input[type="number"].field-num:focus{outline:2px solid #BFDBFE;outline-offset:1p
 
 /* ---------- 🗣 원어민 표현 200 · 2탄 (Day 32–60) ---------- */
 /* 공부 상단 서브탭이 3개가 되어 글자를 조금 줄입니다 (오늘의 학습·로드맵·원어민 표현). */
-.seg.study-top button{font-size:12.5px;padding:0 6px;line-height:1.25;word-break:keep-all;white-space:nowrap}
+.seg.study-top button{font-size:12px;padding:0 4px;line-height:1.2;word-break:keep-all;white-space:nowrap;overflow:hidden}
+.seg.study-top .ico{font-size:13px;margin-right:4px;vertical-align:-1px}
 .ne-hero{background:linear-gradient(135deg,#3B82F6 0%,#2563EB 58%,#1D4ED8 100%);border:0;color:#fff;box-shadow:0 10px 24px rgba(37,99,235,.22);padding:16px}
 .ne-hero-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
 .ne-hero-top b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.2px}
@@ -8540,9 +8541,9 @@ const STUDY_TABS = ['studytoday', 'exercises', 'n3', 'nativeexp', 'words', 'gram
    발음·발음기호 학습은 없앴습니다. 그 자리에 유닛별 Exercises 연습을 두었습니다. */
 function studyTopNav() {
   const tabs = [
-    ['studytoday', '📖 오늘의 학습'],
-    ['n3', '📘 그래머 로드맵'],
-    ['nativeexp', '🗣 원어민 표현']
+    ['studytoday', '<span class="ico">📖</span>오늘의 학습'],
+    ['n3', '<span class="ico">📘</span>그래머 로드맵'],
+    ['nativeexp', '<span class="ico">🗣</span>원어민 표현']
   ];
   const cur = (currentTab === 'n3' || currentTab === 'nativeexp') ? currentTab : 'studytoday';
   return '<div class="seg study-top" role="tablist" aria-label="공부 영역">' +
