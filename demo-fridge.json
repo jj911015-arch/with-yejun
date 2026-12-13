@@ -1,7 +1,7 @@
 {
-  "version": 9,
+  "version": 10,
   "updatedAt": "2026-12-13",
-  "note": "홍주리 님의 냉장고·냉동고 재료 목록 (2026-12-12 채팅 등록)",
+  "note": "홍주리 님의 냉장고·냉동고 재료 목록 (2026-12-13 냉장고 사진·채팅 반영)",
   "items": [
     {
       "id": "fridge-yopro-1",
@@ -24,8 +24,8 @@
       "name": "단백이 구운맛",
       "en": "Baked Egg White Snack",
       "place": "fridge",
-      "qty": "3개",
-      "memo": "가농바이오 단백이 구운맛 (개당 64g)",
+      "qty": "23개",
+      "memo": "가농바이오 단백이 구운맛 (개당 64g) · 새 봉지 20개입",
       "src": "seed",
       "nutri": {
         "kcal": 30,
@@ -52,19 +52,68 @@
       }
     },
     {
-      "id": "fridge-stevia-tomato",
-      "name": "스테비아 토마토",
-      "en": "Stevia Cherry Tomatoes",
+      "id": "fridge-pepsizero-lime-500-3",
+      "name": "펩시제로 라임 500ml",
+      "en": "Pepsi Zero Lime 500ml",
       "place": "fridge",
-      "qty": "500g",
-      "memo": "간식·샐러드용",
+      "qty": "3병",
+      "memo": "펩시 제로 슈거 라임향 페트병",
       "src": "seed",
       "nutri": {
-        "kcal": 18,
-        "carb": 4,
-        "protein": 0.9,
-        "fat": 0.2,
-        "serving": "100g",
+        "kcal": 0,
+        "carb": 0,
+        "protein": 0,
+        "fat": 0,
+        "serving": "1병(500ml)"
+      }
+    },
+    {
+      "id": "fridge-stevia-tomato",
+      "name": "스테비아 대추방울토마토",
+      "en": "Stevia Cherry Tomatoes",
+      "place": "fridge",
+      "qty": "1kg",
+      "memo": "1kg 팩 소비기한 2026.12.16까지 · 포장지 영양성분 기준",
+      "src": "seed",
+      "nutri": {
+        "kcal": 27,
+        "carb": 5,
+        "protein": 1.0,
+        "fat": 0,
+        "serving": "100g"
+      }
+    },
+    {
+      "id": "fridge-washed-apple-3",
+      "name": "세척 사과 (소포장)",
+      "en": "Washed Apple",
+      "place": "fridge",
+      "qty": "3개",
+      "memo": "개별 소포장 사과",
+      "src": "seed",
+      "nutri": {
+        "kcal": 95,
+        "carb": 25,
+        "protein": 0.5,
+        "fat": 0.3,
+        "serving": "1개(약 180g)",
+        "est": true
+      }
+    },
+    {
+      "id": "fridge-egg-4",
+      "name": "계란",
+      "en": "Eggs",
+      "place": "fridge",
+      "qty": "4알 (1팩)",
+      "memo": "4구 팩 계란",
+      "src": "seed",
+      "nutri": {
+        "kcal": 72,
+        "carb": 0.4,
+        "protein": 6.3,
+        "fat": 4.8,
+        "serving": "1알(약 50g)",
         "est": true
       }
     },
