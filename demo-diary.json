@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "note": "with예준 — 매일 영어 일기 첨삭본. original(내가 쓴 그대로) → v1(원문 살린 교정) → v2(원어민 회화). 각 버전은 앱의 🔊 버튼으로 바로 들을 수 있습니다.",
   "entries": {
     "2026-12-12": {
@@ -13,6 +13,12 @@
       "v1": "Today, I went to BEXCO to visit a handmade fair. I spent a lot of money, so maybe I'll become a beggar—haha. Still, buying things makes me happy! And I ate again and again today. Tomorrow, I'll be a good dieter, really!",
       "v2": "I went to a handmade fair at BEXCO today. I ended up spending way too much money—I'm basically broke now, lol. Still, retail therapy makes me happy! And yes, I ate a ton again today, but tomorrow I'm seriously going back on my diet, for real!",
       "tip": "돈을 쓰다는 send가 아니라 spend → spent, 목적(~하러)은 to visit, 회화에서 '거지 됐어'는 I'm broke를 많이 써요."
+    },
+    "2026-12-14": {
+      "original": "Today it was cold but i went to the pilates studio and took a bike tomarrow i wish lose my weight",
+      "v1": "Today it was cold, but I went to the pilates studio and rode a bike. Tomorrow, I hope to lose weight!",
+      "v2": "It was super cold today, but I still made it to pilates and got some cycling in. Fingers crossed I see the scale go down tomorrow!",
+      "tip": "자전거를 타다는 take a bike 대신 ride a bike(과거형 rode a bike)를 쓰고, 내일은 tomorrow예요! 앞으로 바라는 일에는 wish보다 hope(I hope to lose weight)가 자연스러워요."
     }
   }
 }
