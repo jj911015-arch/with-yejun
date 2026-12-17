@@ -736,6 +736,12 @@ input[type="number"].field-num:focus{outline:2px solid #BFDBFE;outline-offset:1p
 .wt-row .bi{font-size:10px;color:var(--ink-2);background:var(--surface-2);border:1px solid var(--line);border-radius:99px;padding:2px 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .wt-row .sp{flex:1}
 .wt-row .mini-btn{flex:none;padding:0 9px;height:26px}
+/* 최근 기록 더보기 / 접기 */
+.wt-more{display:flex;align-items:center;justify-content:center;gap:5px;width:100%;margin-top:10px;min-height:34px;padding:0 12px;border-radius:10px;font-size:11.5px;font-weight:600;color:var(--ink-2);background:var(--surface-2);border:1px solid var(--line);font-variant-numeric:tabular-nums}
+.wt-more:active{background:var(--primary-soft);border-color:#BFDBFE;color:var(--primary)}
+.wt-more .car{font-size:10px;color:var(--ink-3)}
+.wt-more:active .car{color:var(--primary)}
+#wtHistory{scroll-margin-top:78px}
 /* 목표까지 진행률 · 목표 수정 */
 .wt-goal{margin-top:11px}
 .wt-goal-bar{height:9px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden}
@@ -6721,6 +6727,8 @@ let weightDraft = null;
 let weightDelAsk = false;
 let weightChartRange = 12;   /* 12주 | 0(전체) */
 let weightChartSel = '';      /* 선택한 주 시작일(빈 값 = 최근 주) */
+let weightShowAll = false;    /* 최근 기록: 최근 8일만 | 전체 펼침 */
+const WT_RECENT_N = 8;        /* 접힌 상태에서 보여 줄 최근 기록 수 */
 
 function wtNum(v) { const n = Number(v); return (v === '' || v === null || v === undefined || !isFinite(n)) ? null : n; }
 function wtDateStr(v) { return /^\d{4}-\d{2}-\d{2}$/.test(String(v || '')) ? String(v) : ''; }
@@ -6963,7 +6971,11 @@ function weightViewHTML() {
   const synced = ws.syncedAt ? new Date(ws.syncedAt) : null;
   const rangeLabel = weightChartRange ? '최근 ' + weightChartRange + '주' : '전체';
   const wd = ['일', '월', '화', '수', '목', '금', '토'];
-  const dates = weightEntries().slice(-8).reverse();
+  const listed = weightEntries();
+  const listedN = listed.length;
+  /* 접힌 상태에서는 최근 8일만, [기록 더보기]를 누르면 전체를 최신순으로 펼칩니다. */
+  const moreN = Math.max(0, listedN - WT_RECENT_N);
+  const dates = (weightShowAll ? listed : listed.slice(-WT_RECENT_N)).slice().reverse();
 
   const rows = dates.map(function (e) {
     const d = parseDkey(e.date);
@@ -7043,9 +7055,16 @@ function weightViewHTML() {
 
     '</div></div>' +
 
-    '<div class="section-title"><h2>최근 기록</h2><span class="hint">' + weightEntries().length + '일</span></div>' +
+    '<div class="section-title" id="wtHistory"><h2>최근 기록</h2><span class="hint">' +
+      (moreN > 0 ? (weightShowAll ? '전체 ' + listedN + '일' : '최근 ' + WT_RECENT_N + '일') : listedN + '일') +
+    '</span></div>' +
     '<div class="card tight">' +
       (rows || '<div class="empty">아직 체중 기록이 없어요.</div>') +
+      (moreN > 0
+        ? '<button class="wt-more" data-wmore="1" aria-expanded="' + (weightShowAll ? 'true' : 'false') + '">' +
+            (weightShowAll ? '접기' : '기록 더보기 (총 ' + listedN + '일)') +
+            '<span class="car">' + (weightShowAll ? '▴' : '▾') + '</span></button>'
+        : '') +
       '<p class="menu-eff">' + (synced
         ? '마지막 동기화 · ' + (synced.getMonth() + 1) + '월 ' + synced.getDate() + '일 ' + pad2(synced.getHours()) + ':' + pad2(synced.getMinutes()) + ' (v' + (ws.seedVersion || 0) + ')'
         : '채팅에서 넘겨준 체중 기록을 아직 받지 않았어요') +
@@ -7371,6 +7390,14 @@ function onWeightClick(e) {
   if (dot) { weightChartSel = dot.dataset.wdot; renderRoutine(); return true; }
   const rng = t.closest('[data-wtrange]');
   if (rng) { weightChartRange = Number(rng.dataset.wtrange) || 0; renderRoutine(); return true; }
+  /* 최근 기록 더보기 / 접기 — 다시 그린 뒤 목록 머리로 올려 어디서부터 보는지 잃지 않게 합니다. */
+  if (t.closest('[data-wmore]')) {
+    weightShowAll = !weightShowAll;
+    renderRoutine();
+    const head = document.getElementById('wtHistory');
+    if (head && head.scrollIntoView) { try { head.scrollIntoView({ block: 'start' }); } catch (err) {} }
+    return true;
+  }
   if (t.closest('[data-wadd]')) { openWeightEntry(); return true; }
   const we = t.closest('[data-wedit]');
   if (we) { openWeightEntry(we.dataset.wedit); return true; }
