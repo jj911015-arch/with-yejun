@@ -6161,6 +6161,23 @@ function applyDietSeed(data) {
     const cur = ds.days[k];
     if (!cur) { ds.days[k] = seed; changed++; return; }
     const del = cur.del || [];
+    /* GitHub 식단에 del 목록으로 표시된 항목(섭취 안 한 것으로 정정)은 이 기기에 남아 있어도 걷어냅니다.
+       앱에서 직접 넣은 항목(src === 'user')은 건드리지 않습니다. */
+    const seedDel = Array.isArray(seed.del) ? seed.del : [];
+    if (seedDel.length) {
+      DIET_MEALS.forEach(function (m) {
+        if (!Array.isArray(cur.meals[m.k])) return;
+        for (let i = cur.meals[m.k].length - 1; i >= 0; i--) {
+          const it = cur.meals[m.k][i];
+          if (seedDel.indexOf(it.id) >= 0 && it.src !== 'user') {
+            cur.meals[m.k].splice(i, 1);
+            if (del.indexOf(it.id) < 0) del.push(it.id);
+            changed++;
+          }
+        }
+      });
+      cur.del = del;
+    }
     DIET_MEALS.forEach(function (m) {
       if (!Array.isArray(cur.meals[m.k])) cur.meals[m.k] = [];
       const at = {};
